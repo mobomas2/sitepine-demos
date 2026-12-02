@@ -2,665 +2,651 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>عيادات زيان لطب الأسنان — الرياض | زراعة الأسنان والتقويم والتجميل</title>
 <meta name="description" content="عيادات زيان لطب الأسنان في الرياض: زراعة الأسنان، فينير الأسنان وابتسامة هوليوود، التقويم الشفاف وتقويم الأسنان. تعرّف على خدماتنا وخطوات زراعة الأسنان واحجز موعدك عبر واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --accent:#1565c0; --accent2:#42a5f5; --accent-dark:#0d47a1; --accent-deep:#072f6b;
-  --ink:#1a2f45; --muted:#5b7289; --bg:#edf4fa; --card:#ffffff; --line:#d5e5f2;
-  --wa:#22c15e; --gold:#c9a24d;
-  --sh:0 18px 40px -18px rgba(13,71,161,.28); --sh-sm:0 8px 22px -10px rgba(13,71,161,.22);
+  --bg:#fbfcfe; --bg2:#f0f5fa; --card:#ffffff;
+  --ink:#12283f; --mut:#5a6d82; --faint:#8ba0b5;
+  --acc:#1565c0; --acc-d:#0d47a1; --acc-t:rgba(21,101,192,.07);
+  --line:rgba(18,40,63,.09);
+  --hero-ink:#eef5fc;
+  --r:22px;
+  --sh:0 24px 60px -24px rgba(18,40,63,.18);
+  --ease:cubic-bezier(.22,.61,.21,1);
 }
-*{margin:0;box-sizing:border-box}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'IBM Plex Sans Arabic',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16.5px;overflow-x:hidden}
-::selection{background:var(--accent);color:#fff}
-a{-webkit-tap-highlight-color:transparent}
-#progress{position:fixed;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent-dark));width:0;z-index:60}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
+section{padding-block:clamp(84px,11vw,128px)}
+::selection{background:var(--acc);color:#fff}
 
-.nav{position:sticky;top:10px;z-index:50;margin:12px auto 0;max-width:1060px;padding:0 14px}
-.nav-in{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);box-shadow:var(--sh-sm);border-radius:999px;padding:8px 10px 8px 18px}
-.nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--accent-deep);font-size:17.5px;white-space:nowrap}
-.nav .brand .mk{width:36px;height:36px;flex:none;border-radius:12px;background:linear-gradient(150deg,var(--accent2),var(--accent-dark));display:flex;align-items:center;justify-content:center}
-.nav .links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
-.nav .links::-webkit-scrollbar{display:none}
-.nav .links a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:999px;white-space:nowrap;transition:.25s}
-.nav .links a:hover{background:#e3effa;color:var(--accent-dark)}
-.nav .ncta{flex:none;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 18px;border-radius:999px;box-shadow:0 8px 18px -8px rgba(18,140,90,.6)}
-@media(max-width:760px){.nav .links{display:none}}
-.wrap{max-width:1060px;margin:0 auto;padding:0 14px 40px}
+#progress{position:fixed;top:0;right:0;height:2px;width:100%;background:var(--acc);transform-origin:100% 50%;transform:scaleX(0);z-index:90}
 
-/* الهيرو */
-.hero{position:relative;margin-top:16px;border-radius:28px;overflow:hidden;color:#fff;background:linear-gradient(155deg,#1976d2 0%,var(--accent-dark) 55%,var(--accent-deep) 100%);box-shadow:var(--sh)}
-.hero .mesh{position:absolute;inset:0;background:
-  radial-gradient(560px 300px at 88% -10%,rgba(120,200,255,.4),transparent 60%),
-  radial-gradient(520px 320px at 6% 115%,rgba(201,162,77,.22),transparent 60%);animation:mesh 14s ease-in-out infinite alternate}
-@keyframes mesh{from{transform:scale(1)}to{transform:scale(1.12) translateY(-14px)}}
-.hero .sky{position:absolute;bottom:0;left:0;right:0;opacity:.16;pointer-events:none}
-.hero-in{position:relative;padding:52px 44px 120px;text-align:center}
-.kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#e2f0fd;font-size:13.5px;font-weight:700;padding:5px 14px;border-radius:999px}
-.kicker i{width:7px;height:7px;border-radius:50%;background:#90caf9;box-shadow:0 0 0 5px rgba(144,202,249,.25);animation:pulse 2.2s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(144,202,249,.35)}50%{box-shadow:0 0 0 7px rgba(144,202,249,.12)}}
-.hero h1{font-size:clamp(29px,5.2vw,44px);line-height:1.5;font-weight:800;margin-top:18px}
-.hero h1 .hl{color:#a9d6ff;position:relative;white-space:nowrap}
-.hero h1 .hl::after{content:"";position:absolute;right:0;left:0;bottom:4px;height:9px;background:rgba(201,162,77,.45);border-radius:99px;z-index:-1}
-.hero .lead{margin:14px auto 0;font-size:17.5px;color:#dcecfb;max-width:37em}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:700;font-size:16.5px;padding:14px 28px;border-radius:999px;text-decoration:none;box-shadow:0 14px 28px -10px rgba(10,120,70,.6);transition:.25s;border:1px solid rgba(255,255,255,.25)}
-.btn:hover{transform:translateY(-2px)}
-.btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.45);color:#fff;box-shadow:none}
-.hero .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:24px}
-.hero .chips span{display:inline-flex;align-items:center;gap:7px;background:rgba(4,32,68,.35);border:1px solid rgba(255,255,255,.22);color:#eaf4fe;font-size:13.5px;font-weight:600;padding:6px 13px;border-radius:999px}
-@media(max-width:560px){.hero-in{padding:40px 22px 110px}}
-
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
-.metric{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px;text-align:center;box-shadow:var(--sh-sm);position:relative;overflow:hidden}
-.metric::before{content:"";position:absolute;top:0;right:0;left:0;height:4px;background:linear-gradient(90deg,var(--accent2),var(--gold))}
-.metric .num{font-size:34px;font-weight:800;color:var(--accent-dark);line-height:1.2}
-.metric .num small{font-size:19px;color:var(--accent)}
-.metric .lbl{color:var(--muted);font-size:14px;font-weight:600;margin-top:2px;line-height:1.6}
-@media(max-width:760px){.metrics{grid-template-columns:1fr 1fr}}
-
-section.blk{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 30px;margin-top:16px;box-shadow:var(--sh-sm)}
-@media(max-width:560px){section.blk{padding:26px 20px}}
-.shead{display:flex;align-items:flex-start;gap:14px;margin-bottom:8px}
-.shead .ic{flex:none;width:48px;height:48px;border-radius:15px;background:linear-gradient(150deg,#e1effc,#cfe6fa);display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
-.shead h2{font-size:23px;font-weight:800;color:var(--accent-deep);line-height:1.5}
-.shead p{color:var(--muted);font-size:15px;margin-top:2px}
-p+p{margin-top:10px}
-.lede{font-size:17px}
-.lede::first-letter{font-size:1.7em;font-weight:800;color:var(--accent);line-height:1}
-
-/* قائمة الخدمات الكبيرة — Hover List */
-.hlist{margin-top:10px;border-top:1px solid var(--line)}
-.hrow{border-bottom:1px solid var(--line);transition:.3s}
-.hrow .hd{width:100%;font-family:inherit;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:18px;text-align:right;padding:20px 8px;color:var(--ink);transition:.3s}
-.hrow .no{font-size:15px;font-weight:800;color:var(--accent2);min-width:38px}
-.hrow .tt{font-size:clamp(19px,3.4vw,25px);font-weight:800;transition:.3s}
-.hrow .tg{margin-inline-start:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--accent-dark);background:#e3effa;border:1px solid var(--line);padding:3px 11px;border-radius:999px}
-.hrow .arw{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.35s;color:var(--accent-dark)}
-.hrow.open .arw{transform:rotate(180deg);background:var(--accent);color:#fff}
-.hrow.open .tt,.hrow .hd:hover .tt{color:var(--accent-dark);transform:translateX(-4px)}
-.hrow .bd{max-height:0;overflow:hidden;transition:max-height .55s ease}
-.hrow .bd-in{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;padding:2px 8px 24px 64px}
-@media(max-width:760px){.hrow .bd-in{grid-template-columns:1fr;padding-left:8px}}
-.hrow .bd-in p{color:var(--muted);font-size:15.5px}
-.hrow .pts{list-style:none}
-.hrow .pts li{padding:5px 24px 5px 0;position:relative;font-size:15px}
-.hrow .pts li::before{content:"";position:absolute;right:2px;top:14px;width:8px;height:8px;border-radius:3px;background:var(--gold);transform:rotate(45deg)}
-.hrow .more{display:inline-block;margin-top:10px;color:var(--accent-dark);font-weight:700;text-decoration:none;font-size:15px}
-.hrow .more:hover{text-decoration:underline}
-
-/* أجزاء الزرعة — شريط تفاعلي */
-.parts{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin-top:12px}
-@media(max-width:760px){.parts{grid-template-columns:1fr}}
-.parts .diagram{background:linear-gradient(180deg,#f2f8fd,#e4f0fa);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;justify-content:center}
-.part{transition:.45s}.part.dim{opacity:.28}
-.pchips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.pchips button{font-family:inherit;cursor:pointer;border:1px solid var(--line);background:#f2f8fd;color:var(--ink);font-weight:700;font-size:15px;padding:9px 18px;border-radius:999px;transition:.25s}
-.pchips button.on{background:linear-gradient(150deg,var(--accent2),var(--accent-dark));color:#fff;border-color:transparent;box-shadow:var(--sh-sm)}
-.ppane h3{font-size:18.5px;color:var(--accent-dark);margin-bottom:5px}
-.ppane p{color:var(--muted);font-size:15.5px}
-
-/* مقارنة */
-.cmp-wrap{overflow-x:auto;border-radius:16px;margin-top:14px}
-.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.cmp th,.cmp td{padding:13px 14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top;background:#fff}
-.cmp thead th{background:var(--accent-deep);color:#fff}
-.cmp thead th.hot{background:linear-gradient(150deg,var(--accent2),var(--accent-dark))}
-.cmp tbody th{background:#f2f8fd;color:var(--accent-deep);font-weight:700;white-space:nowrap}
-.cmp td.hot{background:#eef6fd;font-weight:600}
-.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none}
-.yes{color:var(--accent-dark);font-weight:700}.mid{color:#a07d1f;font-weight:700}
-
-/* خطوات */
-.steps{position:relative;margin-top:14px}
-.steps::before{content:"";position:absolute;top:14px;bottom:14px;inset-inline-start:35px;width:3px;border-radius:99px;background:repeating-linear-gradient(180deg,var(--line) 0 7px,transparent 7px 14px)}
-.steps .fill{position:absolute;top:14px;inset-inline-start:35px;width:3px;border-radius:99px;background:linear-gradient(180deg,var(--accent2),var(--accent-dark));height:0;transition:height 1.4s ease}
-.step{position:relative;margin-bottom:12px}
-.step .node{position:absolute;top:16px;inset-inline-start:14px;width:45px;height:45px;border-radius:50%;background:#fff;border:2px solid var(--line);color:var(--accent-dark);font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;z-index:2;transition:.4s}
-.step.lit .node{background:linear-gradient(150deg,var(--accent2),var(--accent-dark));color:#fff;border-color:transparent;box-shadow:0 10px 20px -8px rgba(13,71,161,.55)}
-.step .card{margin-inline-start:76px;background:#fbfdff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.3s}
-.step.open .card{border-color:var(--accent2);box-shadow:var(--sh-sm)}
-.step .hd{width:100%;font-family:inherit;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:10px;text-align:right;padding:17px 20px;font-size:17px;font-weight:700;color:var(--ink)}
-.step .hd .dur{margin-inline-start:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--accent-dark);background:#e3effa;border:1px solid var(--line);padding:3px 11px;border-radius:999px}
-.step .hd .arw,.fq .hd .arw{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.35s;color:var(--accent-dark)}
-.step.open .hd .arw,.fq.open .hd .arw{transform:rotate(180deg);background:var(--accent);color:#fff}
-.step .bd,.fq .bd{max-height:0;overflow:hidden;transition:max-height .5s ease}
-.step .bd-in{padding:0 20px 18px;color:var(--muted);font-size:15.5px}
-.step .bd-in b{color:var(--ink)}
-@media(max-width:560px){.step .card{margin-inline-start:64px}.steps::before,.steps .fill{inset-inline-start:29px}.step .node{inset-inline-start:8px}}
-
-/* لوحتان */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-@media(max-width:760px){.duo{grid-template-columns:1fr}}
-.panel{border-radius:18px;padding:22px;border:1px solid var(--line)}
-.panel.good{background:linear-gradient(170deg,#eef6fd,#e0eefa)}
-.panel.wait{background:linear-gradient(170deg,#fdf6ec,#faf0dd)}
-.panel h3{font-size:17.5px;margin-bottom:10px}
-.panel.good h3{color:var(--accent-dark)}.panel.wait h3{color:#8a6414}
-.panel ul{list-style:none}
-.panel li{padding:8px 30px 8px 0;position:relative;font-size:15.5px;border-bottom:1px dashed rgba(26,47,69,.12)}
-.panel li:last-child{border-bottom:none}
-.panel.good li::before{content:"✓";position:absolute;right:0;top:8px;width:21px;height:21px;border-radius:50%;background:var(--accent);color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.panel.wait li::before{content:"!";position:absolute;right:0;top:8px;width:21px;height:21px;border-radius:50%;background:var(--gold);color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.note{color:var(--muted);font-size:14.5px;margin-top:14px;background:#f7fbfe;border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
-
-/* بنتو */
-.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
-@media(max-width:860px){.bento{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.bento{grid-template-columns:1fr}}
-.bento .cell{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fbfdff;transition:.3s}
-.bento .cell:hover{transform:translateY(-4px);box-shadow:var(--sh-sm);border-color:var(--accent2)}
-.bento .cell.big{grid-column:span 2;background:linear-gradient(160deg,var(--accent-dark),var(--accent-deep));color:#fff;border:none}
-@media(max-width:480px){.bento .cell.big{grid-column:span 1}}
-.bento .ic{width:44px;height:44px;border-radius:13px;background:#e3effa;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.bento .cell.big .ic{background:rgba(255,255,255,.16)}
-.bento b{display:block;font-size:16.5px;color:var(--accent-deep)}
-.bento .cell.big b{color:#fff}
-.bento span{color:var(--muted);font-size:14.5px;line-height:1.75;display:block;margin-top:3px}
-.bento .cell.big span{color:#d3e7fa}
-
-/* مانيفيستو */
-.manifesto{margin-top:16px;border-radius:26px;overflow:hidden;position:relative;color:#fff;background:linear-gradient(150deg,#0d47a1,#072f6b);padding:44px 30px;text-align:center;box-shadow:var(--sh)}
-.manifesto::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
-.manifesto::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at 50% -20%,rgba(120,200,255,.32),transparent 65%)}
-.manifesto .fr{position:relative;z-index:1;font-size:clamp(21px,3.6vw,28px);font-weight:700;line-height:1.9;max-width:26em;margin:0 auto}
-.manifesto .fr .w{opacity:.15;filter:blur(2.5px);transition:opacity .5s,filter .5s}
-.manifesto .fr .w.on{opacity:1;filter:blur(0)}
-.manifesto small{position:relative;z-index:1;display:block;margin-top:14px;color:#a9d6ff;font-size:14px}
-
-/* أسئلة */
-.faq{margin-top:8px}
-.fq{border:1px solid var(--line);border-radius:16px;margin-bottom:10px;background:#fbfdff;overflow:hidden;transition:.3s}
-.fq.open{border-color:var(--accent2);box-shadow:var(--sh-sm)}
-.fq .hd{width:100%;font-family:inherit;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:right;padding:16px 20px;font-size:16.5px;font-weight:700;color:var(--ink)}
-.fq .hd .qm{flex:none;width:30px;height:30px;border-radius:10px;background:#e3effa;color:var(--accent-dark);display:flex;align-items:center;justify-content:center;font-weight:800}
-.fq .hd .arw{margin-inline-start:auto}
-.fq .bd-in{padding:0 20px 18px;color:var(--muted);font-size:15.5px}
-
-/* تواصل — عمود قنوات */
-.contact{margin-top:16px;border-radius:26px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh-sm);padding:38px 30px;position:relative;overflow:hidden}
-.contact::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(21,101,192,.14) 1.4px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 75%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 75%)}
-.contact .grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-@media(max-width:760px){.contact .grid{grid-template-columns:1fr}}
-.contact h2{font-size:clamp(24px,4vw,32px);font-weight:800;color:var(--accent-deep);line-height:1.5}
-.contact .sub{color:var(--muted);margin-top:8px}
-.contact .row{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px dashed var(--line)}
-.contact .row:last-child{border-bottom:none}
-.contact .row .ic{flex:none;width:44px;height:44px;border-radius:13px;background:#e3effa;display:flex;align-items:center;justify-content:center}
-.contact .row b{display:block;color:var(--accent-deep);font-size:16px}
-.contact .row span,.contact .row a{color:var(--muted);font-size:15.5px;text-decoration:none}
-.contact .row a:hover{color:var(--accent-dark)}
-.contact .halo{position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(66,165,245,.22),transparent 65%);top:-120px;inset-inline-end:-100px;pointer-events:none}
-
-footer{margin-top:16px;background:var(--accent-deep);color:#cbdef2;border-radius:26px 26px 0 0;padding:40px 30px 0;overflow:hidden}
-footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:26px;position:relative;z-index:1}
-@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
-footer h4{color:#fff;font-size:16px;margin-bottom:10px}
-footer a{color:#cbdef2;text-decoration:none;display:block;font-size:14.5px;padding:3px 0;transition:.2s}
-footer a:hover{color:#90caf9}
-footer p{font-size:14.5px;line-height:1.9}
-footer .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:13px;margin-top:12px}
-footer .wm{font-size:clamp(70px,15vw,150px);font-weight:800;line-height:.95;text-align:center;color:rgba(255,255,255,.07);transform:translateY(28%);user-select:none}
-footer .demo{position:relative;z-index:1;text-align:center;font-size:13px;color:#93b4d6;border-top:1px solid rgba(255,255,255,.14);padding:14px 10px 18px;margin-top:-8px;background:var(--accent-deep)}
-
-.sticky{position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:55}
-.sticky a{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(160deg,rgba(34,193,94,.93),rgba(18,140,74,.93));backdrop-filter:blur(8px);color:#fff;font-weight:700;padding:13px 28px;border-radius:999px;text-decoration:none;box-shadow:0 16px 34px -10px rgba(18,140,90,.65),inset 0 1px 0 rgba(255,255,255,.5);font-size:16.5px;white-space:nowrap;border:1px solid rgba(255,255,255,.4);transition:.25s}
-.sticky a:hover{transform:translateY(-2px)}
-
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
-@media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
-  html{scroll-behavior:auto}
-  .rv{opacity:1;transform:none}
-  .manifesto .fr .w{opacity:1;filter:none}
+header{position:fixed;inset-inline:0;top:0;z-index:80;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(251,252,254,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.brand .mark{width:38px;height:38px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:700;flex:none}
+.brand small{display:block;font-size:11.5px;font-weight:500;color:var(--mut);letter-spacing:.02em}
+header:not(.scrolled) .brand small{color:rgba(238,245,252,.75)}
+header:not(.scrolled) .brand{color:var(--hero-ink)}
+.nav-links{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--mut)}
+header:not(.scrolled) .nav-links{color:rgba(238,245,252,.85)}
+.nav-links a{position:relative;padding-block:4px}
+.nav-links a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--acc);transition:width .35s var(--ease)}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;font-weight:600;font-size:15.5px;padding:13px 26px;border-radius:999px;border:1px solid var(--acc);transition:background .3s,transform .3s,box-shadow .3s;white-space:nowrap}
+.btn:hover{background:var(--acc-d);border-color:var(--acc-d);transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(21,101,192,.5)}
+.btn.sm{padding:9px 20px;font-size:14.5px}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+@media(max-width:920px){.nav-links{display:none}}
+@media(max-width:560px){
+  .nav{height:64px}
+  .brand{font-size:16px;white-space:nowrap}
+  .brand small{display:none}
+  .brand .mark{width:34px;height:34px;font-size:16px;border-radius:10px}
+  .btn.sm{padding:8px 16px;font-size:13.5px}
+  .hero-meta{padding-inline-end:84px}
+  .foot-bar .wrap{padding-inline-end:88px}
 }
 
-/* ===== وسائط حقيقية: صور وفيديو ===== */
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:19px}
-.vidwrap{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line);margin-top:16px}
-.vidwrap video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0a0a0a}
-.vidwrap .vtag{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(4,28,33,.74);color:#fff;font-size:13px;font-weight:700;padding:6px 13px;border-radius:999px;backdrop-filter:blur(4px);z-index:2}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:152px;gap:12px;margin-top:12px}
-.gal figure{position:relative;border-radius:18px;overflow:hidden;margin:0;border:1px solid var(--line);box-shadow:var(--sh-sm)}
-.gal figure.big{grid-column:span 2;grid-row:span 2}
-.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gal figure:hover img{transform:scale(1.06)}
-.gal figcaption{position:absolute;bottom:0;right:0;left:0;padding:24px 13px 9px;background:linear-gradient(transparent,rgba(4,24,29,.8));color:#fff;font-size:13px;font-weight:700;z-index:2}
-@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:128px}.gal figure.big{grid-column:span 2}}
+.hero{position:relative;min-height:96svh;display:flex;flex-direction:column;justify-content:flex-end;color:var(--hero-ink);overflow:hidden;background:#081a2e;padding-block:0}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,20,38,.94) 0%,rgba(6,20,38,.68) 38%,rgba(6,20,38,.40) 68%,rgba(6,20,38,.50) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:150px}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;letter-spacing:.04em;color:#bcd9f7;border:1px solid rgba(188,217,247,.35);background:rgba(8,26,46,.35);backdrop-filter:blur(8px);padding:7px 16px;border-radius:999px}
+.hero .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#5ea9ef;flex:none}
+.hero h1{font-size:clamp(37px,6.2vw,66px);line-height:1.22;font-weight:700;letter-spacing:-.015em;max-width:800px;margin-top:26px}
+.hero h1 .thin{display:block;font-weight:300;color:#cfe4fa}
+.hero p.sub{max-width:580px;font-size:clamp(16.5px,2vw,19px);font-weight:300;color:rgba(238,245,252,.88);margin-top:22px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:36px}
+.hero-link{font-weight:600;font-size:15.5px;color:#bcd9f7;display:inline-flex;gap:8px;align-items:center;padding:13px 6px;border-bottom:1px solid rgba(188,217,247,.4)}
+.hero-meta{position:relative;z-index:2;margin-top:64px;border-top:1px solid rgba(238,245,252,.18);padding-block:22px;display:flex;flex-wrap:wrap;gap:12px 34px;font-size:14.5px;color:rgba(238,245,252,.82);font-weight:500}
+.hero-meta span{display:inline-flex;align-items:center;gap:10px}
+.hero-meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:#5ea9ef;flex:none}
+
+.stats{border-bottom:1px solid var(--line);padding-block:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:52px}
+.stat .num{font-size:clamp(34px,4vw,46px);font-weight:600;color:var(--acc);line-height:1.1}
+.stat .num .plus{font-size:.62em;font-weight:500}
+.stat .lbl{color:var(--mut);font-size:15px;margin-top:8px;max-width:210px;line-height:1.6}
+@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr;gap:34px 20px}}
+
+.shead{max-width:660px;margin-bottom:clamp(44px,6vw,64px)}
+.shead .kick{display:flex;align-items:center;gap:12px;color:var(--acc);font-weight:600;font-size:14px;letter-spacing:.05em;margin-bottom:16px}
+.shead .kick::before{content:"";width:34px;height:1.5px;background:var(--acc)}
+.shead h2{font-size:clamp(29px,4.2vw,44px);line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.shead p{color:var(--mut);margin-top:16px;font-size:17.5px;font-weight:300}
+.alt{background:var(--bg2)}
+
+.video-frame{border-radius:28px;overflow:hidden;box-shadow:var(--sh);position:relative;background:#081a2e}
+.video-frame video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.video-cap{display:flex;justify-content:space-between;gap:14px;align-items:baseline;margin-top:16px;color:var(--mut);font-size:14.5px}
+.video-cap b{color:var(--ink);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.gallery figure{border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s var(--ease)}
+.gallery figure:hover img{transform:scale(1.045)}
+.gallery figcaption{padding:14px 18px;font-size:14.5px;color:var(--mut);font-weight:500}
+.gallery figure.wide{grid-column:span 2}
+.gallery figure.wide img{aspect-ratio:16/8.4}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;gap:14px}.gallery figure.wide{grid-column:span 2}.gallery figcaption{padding:11px 13px;font-size:13px}}
+
+/* services — hover list */
+.svc{border-top:1px solid var(--line)}
+.svc-item{border-bottom:1px solid var(--line)}
+.svc-item>button{font-family:inherit;width:100%;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:clamp(16px,3.4vw,34px);text-align:right;padding-block:30px;color:var(--ink)}
+.svc-item .no{font-size:15px;font-weight:700;color:var(--faint);letter-spacing:.06em;flex:none;transition:color .3s}
+.svc-item.open .no,.svc-item>button:hover .no{color:var(--acc)}
+.svc-item .nm{font-size:clamp(21px,3vw,29px);font-weight:600;flex:1;line-height:1.4}
+.svc-item .tg{font-size:13.5px;font-weight:600;color:var(--acc);background:var(--acc-t);padding:4px 14px;border-radius:999px;white-space:nowrap}
+.svc-item .plus{width:36px;height:36px;flex:none;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-weight:300;font-size:20px;color:var(--acc);transition:transform .45s var(--ease),background .3s;line-height:1}
+.svc-item.open .plus{transform:rotate(45deg);background:var(--acc-t)}
+.svc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+.svc-panel>div{overflow:hidden}
+.svc-item.open .svc-panel{grid-template-rows:1fr}
+.svc-body{padding:0 0 34px;padding-inline-start:clamp(44px,7vw,68px);max-width:760px}
+.svc-body p{color:var(--mut);font-weight:300;font-size:17px}
+.svc-body ul{list-style:none;margin-top:18px}
+.svc-body li{display:flex;gap:12px;padding-block:11px;border-top:1px solid var(--line);font-size:16px}
+.svc-body li svg{width:19px;height:19px;flex:none;margin-top:5px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc-body .go{display:inline-flex;gap:8px;margin-top:20px;font-weight:600;color:var(--acc);font-size:15.5px}
+@media(max-width:560px){.svc-item .tg{display:none}}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.tabs button{font-family:inherit;font-size:15.5px;font-weight:600;color:var(--mut);background:transparent;border:1px solid var(--line);padding:11px 24px;border-radius:999px;cursor:pointer;transition:all .3s}
+.tabs button:hover{border-color:var(--acc);color:var(--acc)}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.tab-grid{display:grid;grid-template-columns:300px 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.diagram{display:grid;place-items:center}
+.diagram svg{width:min(210px,58vw);height:auto}
+.diagram .part{fill:#fff;stroke:#c2d2e2;stroke-width:1.6;transition:fill .45s var(--ease),stroke .45s var(--ease)}
+.diagram .part.on{fill:var(--acc-t);stroke:var(--acc)}
+.tab-panel h3{font-size:clamp(23px,3vw,30px);font-weight:600;margin-bottom:14px}
+.tab-panel p{color:var(--mut);font-weight:300;font-size:17.5px;max-width:600px}
+@media(max-width:820px){.tab-grid{grid-template-columns:1fr}}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:24px;background:var(--card);margin-top:clamp(48px,7vw,72px)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:15.5px}
+th,td{padding:18px 22px;text-align:right;vertical-align:top}
+thead th{font-size:14px;letter-spacing:.02em;color:var(--mut);font-weight:600;border-bottom:1px solid var(--line);background:var(--bg)}
+thead th.hl{color:var(--acc);background:var(--acc-t)}
+tbody th{font-weight:600;color:var(--ink);white-space:nowrap}
+tbody td{color:var(--mut);font-weight:300}
+tbody tr+tr th,tbody tr+tr td{border-top:1px solid var(--line)}
+tbody td.hl{background:var(--acc-t);color:var(--ink);font-weight:400}
+.note{color:var(--faint);font-size:14.5px;margin-top:20px;max-width:760px}
+
+.steps{position:relative;max-width:820px}
+.steps::before{content:"";position:absolute;top:14px;bottom:14px;inset-inline-start:27px;width:1px;background:var(--line)}
+.step{position:relative;padding-inline-start:84px;padding-block:26px}
+.step .dot{position:absolute;inset-inline-start:0;top:20px;width:56px;height:56px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:19px;color:var(--acc);z-index:1;transition:all .35s}
+.alt .step .dot{background:var(--bg2)}
+.step.open .dot{background:var(--acc);border-color:var(--acc);color:#fff}
+.step button.head{font-family:inherit;background:none;border:0;cursor:pointer;text-align:right;width:100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;padding:0;color:var(--ink)}
+.step .t{font-size:clamp(20px,2.6vw,25px);font-weight:600}
+.step .tag{font-size:13.5px;font-weight:600;color:var(--acc);background:var(--acc-t);padding:3px 13px;border-radius:999px}
+.step .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+.step .panel>div{overflow:hidden}
+.step.open .panel{grid-template-rows:1fr}
+.step .panel p{color:var(--mut);font-weight:300;padding-top:12px;max-width:640px}
+@media(max-width:560px){.step{padding-inline-start:70px}.step .dot{width:46px;height:46px;font-size:16px;top:24px}.steps::before{inset-inline-start:22px}}
+
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.fit-card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(26px,3.4vw,40px)}
+.fit-card h3{font-size:21px;font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.fit-card h3 .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:17px}
+.fit-card.yes h3 .ic{background:var(--acc-t);color:var(--acc)}
+.fit-card.wait h3 .ic{background:rgba(190,130,30,.12);color:#b07d1e}
+.fit-card ul{list-style:none}
+.fit-card li{display:flex;gap:12px;padding-block:14px;font-size:16px;font-weight:300;color:#33505e}
+.fit-card li+li{border-top:1px solid var(--line)}
+.fit-card li svg{width:19px;height:19px;flex:none;margin-top:5px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fit-card.yes li svg{stroke:var(--acc)}
+.fit-card.wait li svg{stroke:#b07d1e}
+@media(max-width:820px){.fit-grid{grid-template-columns:1fr}}
+
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.care{border-top:2px solid var(--line);padding-top:24px;position:relative}
+.care::before{content:"";position:absolute;top:-7px;inset-inline-start:0;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.care h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.care p{color:var(--mut);font-weight:300;font-size:15.5px}
+@media(max-width:900px){.care-grid{grid-template-columns:1fr}}
+@media(min-width:521px) and (max-width:900px){.care-grid{grid-template-columns:1fr 1fr}}
+
+.manifesto{text-align:center;max-width:880px;margin-inline:auto}
+.manifesto p{font-size:clamp(25px,4.2vw,40px);line-height:1.6;font-weight:500;letter-spacing:-.01em}
+.manifesto .w{opacity:.13;transition:opacity .5s var(--ease)}
+.manifesto.on .w{opacity:1}
+.manifesto .sig{margin-top:30px;color:var(--acc);font-weight:600;font-size:15px;letter-spacing:.04em}
+
+.faq{max-width:840px}
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-item button{font-family:inherit;width:100%;background:none;border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;text-align:right;padding-block:25px;color:var(--ink);font-size:clamp(17px,2.2vw,19.5px);font-weight:600}
+.faq-item .plus{width:34px;height:34px;flex:none;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-weight:300;font-size:20px;color:var(--acc);transition:transform .45s var(--ease),background .3s;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--acc-t)}
+.faq-item .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.faq-item .panel>div{overflow:hidden}
+.faq-item.open .panel{grid-template-rows:1fr}
+.faq-item .panel p{color:var(--mut);font-weight:300;padding-bottom:26px;max-width:680px}
+
+.cta-panel{border-radius:32px;background:linear-gradient(135deg,var(--acc-d),var(--acc));color:#fff;text-align:center;padding:clamp(52px,8vw,84px) clamp(24px,6vw,80px);position:relative;overflow:hidden}
+.cta-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 300px at 85% -10%,rgba(255,255,255,.22),transparent 65%)}
+.cta-panel h2{position:relative;font-size:clamp(28px,4.4vw,44px);font-weight:600;line-height:1.35}
+.cta-panel p{position:relative;color:rgba(255,255,255,.85);font-weight:300;max-width:520px;margin:16px auto 30px}
+.cta-panel .btn{position:relative;background:#fff;color:var(--acc-d);border-color:#fff}
+.cta-panel .btn:hover{background:rgba(255,255,255,.92);box-shadow:0 16px 34px -14px rgba(0,0,0,.35)}
+.chan{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;margin-top:38px;padding-top:30px;border-top:1px solid rgba(255,255,255,.25);font-size:15.5px}
+.chan div{display:flex;gap:10px;align-items:center;color:rgba(255,255,255,.92)}
+.chan svg{width:19px;height:19px;stroke:#9cc8f5;flex:none;fill:none;stroke-width:1.8}
+.chan b{font-weight:600}
+.chan .ltr{direction:ltr;unicode-bidi:embed}
+
+footer{background:#081a2e;color:#c2d4e4;padding-top:clamp(64px,8vw,88px);overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px;padding-bottom:56px}
+footer .brand{color:#fff}
+footer .brand small{color:#7d97b1}
+.foot-about{color:#8fa8bf;font-weight:300;font-size:15.5px;max-width:340px;margin-top:18px}
+.foot-loc{margin-top:18px;font-size:15px;color:#c2d4e4;display:flex;gap:9px;align-items:center}
+.foot-loc svg{width:17px;height:17px;stroke:#5ea9ef;flex:none;fill:none;stroke-width:1.8}
+footer h4{color:#fff;font-size:16px;font-weight:600;margin-bottom:18px}
+.foot-links{list-style:none;display:grid;gap:12px;font-size:15px}
+.foot-links a{color:#8fa8bf;transition:color .3s}
+.foot-links a:hover{color:#fff}
+.foot-word{font-size:clamp(72px,15vw,180px);font-weight:700;line-height:.95;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(160,200,240,.22);user-select:none;transform:translateY(16%)}
+.foot-bar{border-top:1px solid rgba(194,212,228,.14);padding-block:20px;font-size:13.5px;color:#7d97b1;position:relative;background:#081a2e}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+.wa-fab{position:fixed;bottom:max(20px,env(safe-area-inset-bottom));left:20px;width:57px;height:57px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:70;box-shadow:0 12px 30px -8px rgba(18,140,70,.55);transition:transform .3s var(--ease)}
+.wa-fab:hover{transform:translateY(-3px) scale(1.04)}
+.wa-fab svg{width:29px;height:29px;fill:#fff}
+
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+[data-rv].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  [data-rv]{opacity:1;transform:none}
+  .manifesto .w{opacity:1}
+}
 </style>
 </head>
 <body>
 <div id="progress"></div>
 
-<nav class="nav"><div class="nav-in">
-  <div class="brand"><span class="mk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M7 4.5C8.8 3.2 15.2 3.2 17 4.5c1.4 1 1.2 3-.2 3.8-1.2.7-2.6-.4-4.8-.4s-3.6 1.1-4.8.4C5.8 7.5 5.6 5.5 7 4.5Z" fill="#fff" stroke="none" opacity=".9"/><path d="M9 12.5c.5 3 1 5 1.8 6.3.4.8 2 0 2.4-1M15 12.5c-.5 3-1 5-1.8 6.3" opacity=".8"/></svg></span>عيادات زيان لطب الأسنان</div>
-  <div class="links">
-    <a href="#media">جولة العيادة</a>
-    <a href="#services">خدماتنا</a><a href="#implant">زراعة الأسنان</a><a href="#steps">الخطوات</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a>
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <span class="mark">ز</span>
+      <span>عيادات زيان لطب الأسنان<small>الرياض — المملكة العربية السعودية</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#media">جولة العيادة</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#implant">زراعة الأسنان</a>
+      <a href="#steps">الخطوات</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn sm" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener">احجز موعدك</a>
   </div>
-  <a class="ncta" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9.">احجز موعدك</a>
-</div></nav>
+</header>
 
-<div class="wrap">
-
-  <!-- الهيرو -->
-  <header class="hero">
-    <img class="hero-bg" src="media/hero.jpg" alt="" aria-hidden="true" style="opacity:.22">
-    <div class="mesh"></div>
-    <svg class="sky" viewBox="0 0 1200 190" preserveAspectRatio="none" aria-hidden="true" width="100%" height="190">
-      <path fill="#ffffff" d="M0 190V120h60v-30h45v30h55V70h50v50h60V95h40V55h55v65h65V85h45v35h60V60h50v60h55V90h45v30h60V75h50v45h55V100h40v20h60v70H0Z"/>
-      <path fill="#ffffff" opacity=".55" d="M545 120V40l14 14 14-14v80h-28Z"/>
-    </svg>
-    <div class="hero-in">
-      <span class="kicker"><i></i> عيادات زيان — الرياض</span>
-      <h1>رعاية متكاملة لأسنانك وابتسامتك<br><span class="hl">في قلب الرياض</span></h1>
-      <p class="lead">من زراعة الأسنان إلى تقويمها وتجميلها — أربع خدمات متكاملة تحت سقف واحد. تعرّف على كل خدمة بالتفصيل، واحجز موعدك مباشرة عبر واتساب.</p>
-      <div class="ctas">
-        <a class="btn" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9.">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-          احجز موعدك عبر واتساب</a>
-        <a class="btn ghost" href="#services">استكشف خدماتنا</a>
-      </div>
-      <div class="chips">
-        <span>طريق الأمير محمد بن عبدالعزيز</span>
-        <span>٤ خدمات متكاملة</span>
-        <span>حجز فوري عبر واتساب</span>
-      </div>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media"><img src="media/hero.jpg" alt="إحدى غرف العلاج في عيادات زيان بالرياض"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">عيادات زيان — الرياض</span>
+    <h1>رعاية متكاملة لأسنانك وابتسامتك<span class="thin">في قلب الرياض</span></h1>
+    <p class="sub">من زراعة الأسنان إلى تقويمها وتجميلها — أربع خدمات متكاملة تحت سقف واحد. تعرّف على كل خدمة بالتفصيل، واحجز موعدك مباشرة عبر واتساب.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>احجز موعدك عبر واتساب</a>
+      <a class="hero-link" href="#services">استكشف خدماتنا <span aria-hidden="true">↓</span></a>
     </div>
-  </header>
-
-  <!-- أرقام -->
-  <div class="metrics">
-    <div class="metric rv"><div class="num"><span data-count="4">٠</span></div><div class="lbl">خدمات رئيسية تحت سقف واحد</div></div>
-    <div class="metric rv d1"><div class="num"><span data-count="3">٠</span></div><div class="lbl">أجزاء تتكوّن منها زرعة الأسنان</div></div>
-    <div class="metric rv d2"><div class="num"><span data-count="5">٠</span></div><div class="lbl">خطوات واضحة لرحلة الزراعة</div></div>
-    <div class="metric rv d3"><div class="num"><span data-count="2">٠</span><small>+ شهر</small></div><div class="lbl">حدٌّ أدنى تقريبي لفترة التحام العظم</div></div>
   </div>
+  <div class="wrap" style="position:relative;z-index:2;width:100%">
+    <div class="hero-meta">
+      <span>طريق الأمير محمد بن عبدالعزيز</span>
+      <span>٤ خدمات متكاملة</span>
+      <span>حجز فوري عبر واتساب</span>
+    </div>
+  </div>
+</section>
 
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat" data-rv><div class="num"><span data-count="4">٠</span></div><div class="lbl">خدمات رئيسية تحت سقف واحد</div></div>
+    <div class="stat" data-rv style="--d:.08s"><div class="num"><span data-count="3">٠</span></div><div class="lbl">أجزاء تتكوّن منها زرعة الأسنان</div></div>
+    <div class="stat" data-rv style="--d:.16s"><div class="num"><span data-count="5">٠</span></div><div class="lbl">خطوات واضحة لرحلة الزراعة</div></div>
+    <div class="stat" data-rv style="--d:.24s"><div class="num"><span data-count="2">٠</span><span class="plus">+</span></div><div class="lbl">شهر — حدٌّ أدنى تقريبي لفترة التحام العظم</div></div>
+  </div>
+</div>
 
-  <!-- وسائط حقيقية -->
-  <section class="blk" id="media">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-9 8"/></svg></span>
-      <div><h2>جولة داخل العيادة</h2><p>غرف علاج مجهزة وفريق يعمل على راحتك من أول زيارة</p></div>
+<!-- MEDIA -->
+<section id="media">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">جولة داخل العيادة</div>
+      <h2>غرف علاج مجهزة وفريق يعمل على راحتك من أول زيارة</h2>
     </div>
-    <div class="vidwrap rv">
-      <video src="media/clinic.mp4" poster="media/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="فريق العيادة أثناء العمل"></video>
-      <span class="vtag">فريق العيادة أثناء العمل</span>
+    <div class="video-frame" data-rv>
+      <video autoplay muted loop playsinline preload="metadata" poster="media/poster.jpg">
+        <source src="media/clinic.mp4" type="video/mp4">
+      </video>
     </div>
-    <div class="gal">
-      <figure class="big rv"><img src="media/g5.jpg" alt="شرح خطة العلاج للمراجع" loading="lazy"><figcaption>شرح خطة العلاج للمراجع</figcaption></figure>
-      <figure class=" rv"><img src="media/g2.jpg" alt="كرسي علاج حديث ومريح" loading="lazy"><figcaption>كرسي علاج حديث ومريح</figcaption></figure>
-      <figure class=" rv"><img src="media/g3.jpg" alt="تجهيزات وأدوات حديثة" loading="lazy"><figcaption>تجهيزات وأدوات حديثة</figcaption></figure>
-      <figure class=" rv"><img src="media/g4.jpg" alt="فحص بمساعدة فريق العيادة" loading="lazy"><figcaption>فحص بمساعدة فريق العيادة</figcaption></figure>
-      <figure class=" rv"><img src="media/g1.jpg" alt="إحدى غرف العلاج في العيادة" loading="lazy"><figcaption>إحدى غرف العلاج في العيادة</figcaption></figure>
+    <div class="video-cap" data-rv><b>فريق العيادة أثناء العمل</b><span>تصوير فعلي من داخل العيادة</span></div>
+    <div class="gallery">
+      <figure class="wide" data-rv><img src="media/g1.jpg" alt="شرح خطة العلاج للمراجع" loading="lazy"><figcaption>شرح خطة العلاج للمراجع</figcaption></figure>
+      <figure data-rv style="--d:.08s"><img src="media/g2.jpg" alt="كرسي علاج حديث ومريح" loading="lazy"><figcaption>كرسي علاج حديث ومريح</figcaption></figure>
+      <figure data-rv><img src="media/g3.jpg" alt="تجهيزات وأدوات حديثة" loading="lazy"><figcaption>تجهيزات وأدوات حديثة</figcaption></figure>
+      <figure data-rv style="--d:.08s"><img src="media/g4.jpg" alt="فحص بمساعدة فريق العيادة" loading="lazy"><figcaption>فحص بمساعدة فريق العيادة</figcaption></figure>
+      <figure data-rv style="--d:.16s"><img src="media/g5.jpg" alt="إحدى غرف العلاج في العيادة" loading="lazy"><figcaption>إحدى غرف العلاج في العيادة</figcaption></figure>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- خدماتنا — قائمة كبيرة تفاعلية -->
-  <section class="blk" id="services">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
-      <div><h2>خدماتنا</h2><p>اضغط على أي خدمة لعرض تفاصيلها</p></div>
+<!-- SERVICES -->
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">خدماتنا</div>
+      <h2>أربع خدمات متكاملة تحت سقف واحد</h2>
+      <p>اضغط على أي خدمة لعرض تفاصيلها.</p>
     </div>
-    <div class="hlist">
-      <div class="hrow open rv">
-        <button class="hd"><span class="no">٠١</span><span class="tt">زراعة الأسنان</span><span class="tg">تعويض ثابت</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-        <div class="bd"><div class="bd-in">
-          <div><p>تعويض ثابت للأسنان المفقودة بغرسة تيتانيوم تلتحم مع عظم الفك، يبدو ويعمل كالسنّ الطبيعي — دون المساس بالأسنان المجاورة ودون أطقم متحركة.</p>
-          <a class="more" href="#implant">كل ما تريد معرفته عن الزراعة ↓</a></div>
-          <ul class="pts"><li>لسنٍّ واحد أو عدة أسنان</li><li>يمكن أن تحمل جسراً ثابتاً</li><li>عناية كالأسنان الطبيعية</li></ul>
-        </div></div>
+    <div class="svc" data-rv>
+      <div class="svc-item open">
+        <button aria-expanded="true"><span class="no">٠١</span><span class="nm">زراعة الأسنان</span><span class="tg">تعويض ثابت</span><span class="plus">+</span></button>
+        <div class="svc-panel"><div><div class="svc-body">
+          <p>تعويض ثابت للأسنان المفقودة بغرسة تيتانيوم تلتحم مع عظم الفك، يبدو ويعمل كالسنّ الطبيعي — دون المساس بالأسنان المجاورة ودون أطقم متحركة.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>لسنٍّ واحد أو عدة أسنان</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يمكن أن تحمل جسراً ثابتاً</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>عناية كالأسنان الطبيعية</li>
+          </ul>
+          <a class="go" href="#implant">كل ما تريد معرفته عن الزراعة <span aria-hidden="true">↓</span></a>
+        </div></div></div>
       </div>
-      <div class="hrow rv">
-        <button class="hd"><span class="no">٠٢</span><span class="tt">فينير الأسنان وابتسامة هوليوود</span><span class="tg">تجميل الابتسامة</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-        <div class="bd"><div class="bd-in">
-          <div><p>قشور رقيقة تُصنع خصيصاً لكل سنّ لتحسين لون الأسنان وشكلها وتناسق الابتسامة، وتُصمَّم بما يلائم ملامح وجهك لا بقالب جاهز.</p></div>
-          <ul class="pts"><li>لون أصفى ومظهر طبيعي</li><li>يعالج الفراغات البسيطة والحواف المتكسرة</li><li>يتم عادةً خلال ٢ – ٣ زيارات</li></ul>
-        </div></div>
+      <div class="svc-item">
+        <button aria-expanded="false"><span class="no">٠٢</span><span class="nm">فينير الأسنان وابتسامة هوليوود</span><span class="tg">تجميل الابتسامة</span><span class="plus">+</span></button>
+        <div class="svc-panel"><div><div class="svc-body">
+          <p>قشور رقيقة تُصنع خصيصاً لكل سنّ لتحسين لون الأسنان وشكلها وتناسق الابتسامة، وتُصمَّم بما يلائم ملامح وجهك لا بقالب جاهز.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>لون أصفى ومظهر طبيعي</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يعالج الفراغات البسيطة والحواف المتكسرة</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يتم عادةً خلال ٢ – ٣ زيارات</li>
+          </ul>
+        </div></div></div>
       </div>
-      <div class="hrow rv">
-        <button class="hd"><span class="no">٠٣</span><span class="tt">التقويم الشفاف</span><span class="tg">تقويم غير مرئي تقريباً</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-        <div class="bd"><div class="bd-in">
-          <div><p>قوالب شفافة متسلسلة تُحرّك الأسنان تدريجياً نحو الاصطفاف الصحيح، شبه غير مرئية أثناء الحديث، ويمكن إزالتها عند الأكل والتنظيف.</p></div>
-          <ul class="pts"><li>يُنزع عند الأكل والفرشاة</li><li>مريح في العمل والمناسبات</li><li>يُستبدل القالب كل فترة بحسب الخطة</li></ul>
-        </div></div>
+      <div class="svc-item">
+        <button aria-expanded="false"><span class="no">٠٣</span><span class="nm">التقويم الشفاف</span><span class="tg">تقويم غير مرئي تقريباً</span><span class="plus">+</span></button>
+        <div class="svc-panel"><div><div class="svc-body">
+          <p>قوالب شفافة متسلسلة تُحرّك الأسنان تدريجياً نحو الاصطفاف الصحيح، شبه غير مرئية أثناء الحديث، ويمكن إزالتها عند الأكل والتنظيف.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يُنزع عند الأكل والفرشاة</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>مريح في العمل والمناسبات</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يُستبدل القالب كل فترة بحسب الخطة</li>
+          </ul>
+        </div></div></div>
       </div>
-      <div class="hrow rv">
-        <button class="hd"><span class="no">٠٤</span><span class="tt">تقويم الأسنان</span><span class="tg">للأطفال والبالغين</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-        <div class="bd"><div class="bd-in">
-          <div><p>تصحيح اصطفاف الأسنان وإطباق الفكّين بأجهزة تقويم ثابتة، بخطة متابعة منتظمة من أول تقييم حتى المثبّت النهائي.</p></div>
-          <ul class="pts"><li>يعالج الازدحام والفراغات ومشاكل الإطباق</li><li>متابعة دورية لضبط الخطة</li><li>يناسب المراهقين والبالغين</li></ul>
-        </div></div>
+      <div class="svc-item">
+        <button aria-expanded="false"><span class="no">٠٤</span><span class="nm">تقويم الأسنان</span><span class="tg">للأطفال والبالغين</span><span class="plus">+</span></button>
+        <div class="svc-panel"><div><div class="svc-body">
+          <p>تصحيح اصطفاف الأسنان وإطباق الفكّين بأجهزة تقويم ثابتة، بخطة متابعة منتظمة من أول تقييم حتى المثبّت النهائي.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يعالج الازدحام والفراغات ومشاكل الإطباق</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>متابعة دورية لضبط الخطة</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>يناسب المراهقين والبالغين</li>
+          </ul>
+        </div></div></div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- زراعة الأسنان بعمق -->
-  <section class="blk" id="implant">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><path d="M12 3v3M8.5 6.5c0 4 1 5.5 1 9M15.5 6.5c0 4-1 5.5-1 9M9.8 10h4.4M9.6 13h4.8M10 16.2h4"/><path d="M7 4.5C8.8 3.2 15.2 3.2 17 4.5c1.4 1 1.2 3-.2 3.8-1.2.7-2.6-.4-4.8-.4s-3.6 1.1-4.8.4C5.8 7.5 5.6 5.5 7 4.5Z"/></svg></span>
-      <div><h2>زراعة الأسنان: ما هي؟</h2><p>جذرٌ صناعي ثابت يحمل سنّاً يشبه الطبيعي</p></div>
+<!-- IMPLANT -->
+<section id="implant">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">زراعة الأسنان: ما هي؟</div>
+      <h2>جذرٌ صناعي ثابت يحمل سنّاً يشبه الطبيعي</h2>
+      <p>زراعة الأسنان هي تعويض جذر السنّ المفقود بغرسة صغيرة من التيتانيوم تُثبَّت داخل عظم الفك، ثم يُركَّب عليها تاجٌ يشبه السنّ الطبيعي في الشكل والوظيفة. على عكس الجسور والأطقم المتحركة، لا تعتمد الزرعة على الأسنان المجاورة، وتساعد في الحفاظ على عظم الفك، وتتيح الأكل والحديث بثقة وراحة. اضغط على كل جزء لتتعرّف على دوره:</p>
     </div>
-    <p class="lede rv">زراعة الأسنان هي تعويض جذر السنّ المفقود بغرسة صغيرة من التيتانيوم تُثبَّت داخل عظم الفك، ثم يُركَّب عليها تاجٌ يشبه السنّ الطبيعي في الشكل والوظيفة.</p>
-    <p class="rv">على عكس الجسور والأطقم المتحركة، لا تعتمد الزرعة على الأسنان المجاورة، وتساعد في الحفاظ على عظم الفك، وتتيح الأكل والحديث بثقة وراحة. اضغط على كل جزء لتتعرّف على دوره:</p>
-
-    <div class="parts rv">
-      <div class="diagram">
-        <svg width="200" height="250" viewBox="0 0 200 250" fill="none" aria-hidden="true">
-          <rect x="18" y="150" width="164" height="86" rx="14" fill="#f3d9c8"/>
-          <path d="M18 118c26 10 54 15 82 15s56-5 82-15v36c-26 10-54 15-82 15s-56-5-82-15v-36Z" fill="#f2a7bb"/>
-          <g class="part" id="part-crown">
-            <path d="M52 26c16-13 34-17 48-17s32 4 48 17c11 9 10 24-1 32-8 6-17 4-26 1-8-3-14-4-21-4s-13 1-21 4c-9 3-18 5-26-1-11-8-12-23-1-32Z" fill="#1565c0"/>
-          </g>
-          <g class="part dim" id="part-abutment">
-            <path d="M82 66h36l-5 17H87l-5-17Z" fill="#c9a24d"/>
-          </g>
-          <g class="part dim" id="part-implant">
-            <path d="M86 88h28l-3.5 108c-.5 10-3.5 14-10.5 14S90 206 89.5 196L86 88Z" fill="#42a5f5"/>
-            <path d="M87 108h26M88 130h24M89.5 152h21M91 174h18" stroke="#0d47a1" stroke-width="3" stroke-linecap="round" opacity=".5"/>
-          </g>
+    <div class="tabs" role="tablist" data-rv>
+      <button class="on" data-tab="0" role="tab">الغرسة</button>
+      <button data-tab="1" role="tab">الدعامة</button>
+      <button data-tab="2" role="tab">التاج</button>
+    </div>
+    <div class="tab-grid" data-rv>
+      <div class="diagram" aria-hidden="true">
+        <svg viewBox="0 0 200 300">
+          <path class="part" data-part="2" d="M55 28 Q100 8 145 28 L138 96 Q100 112 62 96 Z"/>
+          <path class="part" data-part="1" d="M78 104 L122 104 L116 138 L84 138 Z"/>
+          <path class="part" data-part="0" d="M84 146 L116 146 L104 262 Q100 274 96 262 Z"/>
+          <path d="M86 178 L114 172 M88 206 L112 200 M91 234 L109 229" stroke="#c2d2e2" stroke-width="2.4" fill="none" stroke-linecap="round"/>
         </svg>
       </div>
-      <div>
-        <div class="pchips" role="tablist" aria-label="أجزاء الزرعة">
-          <button class="on" data-part="crown" data-pane="zp-crown">التاج</button>
-          <button data-part="abutment" data-pane="zp-abutment">الدعامة</button>
-          <button data-part="implant" data-pane="zp-implant">الغرسة</button>
-        </div>
-        <div class="ppane" id="zp-crown">
-          <h3>التاج — السنّ الذي تراه</h3>
-          <p>الجزء الظاهر من الزرعة، ويُصنع عادةً من السيراميك أو الزيركون ليطابق لون أسنانك الطبيعية وشكلها، ويتحمّل المضغ مثلها تماماً.</p>
-        </div>
-        <div class="ppane" id="zp-abutment" hidden>
-          <h3>الدعامة — حلقة الوصل</h3>
-          <p>قطعة صغيرة تُثبَّت فوق الغرسة بعد اكتمال الالتحام، تصل بينها وبين التاج وتنقل إليه قوى المضغ.</p>
-        </div>
-        <div class="ppane" id="zp-implant" hidden>
-          <h3>الغرسة — الجذر الصناعي</h3>
-          <p>برغي صغير من التيتانيوم يُثبَّت داخل عظم الفك تحت التخدير الموضعي، ويلتحم مع العظم تدريجياً ليصبح قاعدة ثابتة للسنّ الجديد.</p>
-        </div>
-      </div>
+      <div class="tab-panel" id="tabPanel"></div>
     </div>
-
-    <div class="cmp-wrap rv">
-      <table class="cmp">
-        <thead><tr><th>وجه المقارنة</th><th class="hot">زراعة الأسنان</th><th>الجسر الثابت</th><th>الطقم المتحرك</th></tr></thead>
+    <div class="tbl-wrap" data-rv>
+      <table>
+        <thead><tr><th>وجه المقارنة</th><th class="hl">زراعة الأسنان</th><th>الجسر الثابت</th><th>الطقم المتحرك</th></tr></thead>
         <tbody>
-          <tr><th>الثبات في الفم</th><td class="hot"><span class="yes">ثابت</span> كالسنّ الطبيعي</td><td>ثابت، يعتمد على الأسنان المجاورة</td><td><span class="mid">متحرك</span> ويُزال يومياً</td></tr>
-          <tr><th>الأسنان المجاورة</th><td class="hot"><span class="yes">لا تُمسّ</span></td><td>تُبرَد لتكون دعامات للجسر</td><td><span class="yes">لا تُمسّ</span> عادةً</td></tr>
-          <tr><th>الحفاظ على عظم الفك</th><td class="hot"><span class="yes">يساعد في الحفاظ عليه</span></td><td>لا يمنع ضمور العظم</td><td>لا يمنع ضمور العظم</td></tr>
-          <tr><th>العناية اليومية</th><td class="hot">فرشاة وخيط كالأسنان الطبيعية</td><td>تنظيف خاص أسفل الجسر</td><td>إزالة وتنظيف خارج الفم</td></tr>
+          <tr><th>الثبات في الفم</th><td class="hl">ثابت كالسنّ الطبيعي</td><td>ثابت، يعتمد على الأسنان المجاورة</td><td>متحرك ويُزال يومياً</td></tr>
+          <tr><th>الأسنان المجاورة</th><td class="hl">لا تُمسّ</td><td>تُبرَد لتكون دعامات للجسر</td><td>لا تُمسّ عادةً</td></tr>
+          <tr><th>الحفاظ على عظم الفك</th><td class="hl">يساعد في الحفاظ عليه</td><td>لا يمنع ضمور العظم تحت السنّ المفقود</td><td>لا يمنع ضمور العظم</td></tr>
+          <tr><th>العناية اليومية</th><td class="hl">فرشاة وخيط كالأسنان الطبيعية</td><td>تنظيف خاص أسفل الجسر</td><td>إزالة وتنظيف خارج الفم</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note rv">مقارنة تعريفية عامة؛ فالخيار الأنسب لحالتك يحدّده الطبيب بعد الفحص والتصوير.</p>
-  </section>
+    <p class="note" data-rv>مقارنة تعريفية عامة؛ فالخيار الأنسب لحالتك يحدّده الطبيب بعد الفحص والتصوير.</p>
+  </div>
+</section>
 
-  <!-- خطوات الزراعة -->
-  <section class="blk" id="steps">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><path d="M4 19V5a1 1 0 0 1 1-1h13v16H5a1 1 0 0 1-1-1Z"/><path d="M8 8h6M8 12h6"/></svg></span>
-      <div><h2>خطوات زراعة الأسنان</h2><p>رحلة واضحة من التقييم حتى المتابعة</p></div>
+<!-- STEPS -->
+<section id="steps" class="alt">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">خطوات زراعة الأسنان</div>
+      <h2>رحلة واضحة من التقييم حتى المتابعة</h2>
+      <p>اضغط على أي خطوة لعرض تفاصيلها.</p>
     </div>
-    <div class="steps" id="stepsBox">
-      <div class="fill" id="stepsFill"></div>
+    <div class="steps" data-rv>
       <div class="step open">
-        <span class="node">١</span>
-        <div class="card">
-          <button class="hd">التقييم والتخطيط <span class="dur">الزيارة الأولى</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="bd"><div class="bd-in">فحص شامل وتصوير لتحديد موضع الغرسة وحالة العظم ووضع خطة العلاج وجدولها الزمني.</div></div>
-        </div>
+        <span class="dot">١</span>
+        <button class="head" aria-expanded="true"><span class="t">التقييم والتخطيط</span><span class="tag">الزيارة الأولى</span></button>
+        <div class="panel"><div><p>فحص شامل وتصوير لتحديد موضع الغرسة وحالة العظم ووضع خطة العلاج وجدولها الزمني.</p></div></div>
       </div>
       <div class="step">
-        <span class="node">٢</span>
-        <div class="card">
-          <button class="hd">غرس الزرعة <span class="dur">جلسة واحدة عادةً</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="bd"><div class="bd-in">إجراء جراحي بسيط تحت <b>التخدير الموضعي</b> تُثبَّت فيه الغرسة داخل عظم الفك، مع مسكّنات عند الحاجة وانزعاج بسيط يزول خلال أيام لدى معظم المرضى.</div></div>
-        </div>
+        <span class="dot">٢</span>
+        <button class="head" aria-expanded="false"><span class="t">غرس الزرعة</span><span class="tag">جلسة واحدة عادةً</span></button>
+        <div class="panel"><div><p>إجراء جراحي بسيط تحت التخدير الموضعي تُثبَّت فيه الغرسة داخل عظم الفك، مع مسكّنات عند الحاجة وانزعاج بسيط يزول خلال أيام لدى معظم المرضى.</p></div></div>
       </div>
       <div class="step">
-        <span class="node">٣</span>
-        <div class="card">
-          <button class="hd">فترة الالتحام <span class="dur">شهرين إلى عدة أشهر</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="bd"><div class="bd-in">يلتحم العظم مع الغرسة تدريجياً لتصبح قاعدة ثابتة، مع متابعة دورية للتأكد من سير الالتحام كما هو مخطط.</div></div>
-        </div>
+        <span class="dot">٣</span>
+        <button class="head" aria-expanded="false"><span class="t">فترة الالتحام</span><span class="tag">شهرين إلى عدة أشهر</span></button>
+        <div class="panel"><div><p>يلتحم العظم مع الغرسة تدريجياً لتصبح قاعدة ثابتة، مع متابعة دورية للتأكد من سير الالتحام كما هو مخطط.</p></div></div>
       </div>
       <div class="step">
-        <span class="node">٤</span>
-        <div class="card">
-          <button class="hd">تركيب التاج النهائي <span class="dur">اللمسة الأخيرة</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="bd"><div class="bd-in">بعد اكتمال الالتحام تُركَّب الدعامة ثم التاج المصمَّم ليطابق لون وشكل أسنانك الطبيعية، مع ضبط الإطباق بعناية.</div></div>
-        </div>
+        <span class="dot">٤</span>
+        <button class="head" aria-expanded="false"><span class="t">تركيب التاج النهائي</span><span class="tag">اللمسة الأخيرة</span></button>
+        <div class="panel"><div><p>بعد اكتمال الالتحام تُركَّب الدعامة ثم التاج المصمَّم ليطابق لون وشكل أسنانك الطبيعية، مع ضبط الإطباق بعناية.</p></div></div>
       </div>
       <div class="step">
-        <span class="node">٥</span>
-        <div class="card">
-          <button class="hd">المتابعة والعناية <span class="dur">على المدى الطويل</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="bd"><div class="bd-in">تنظيف يومي بالفرشاة والخيط وزيارات متابعة دورية؛ ومع العناية الجيدة يمكن للزرعات أن تخدم لسنوات طويلة.</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- لمن تناسب الزراعة -->
-  <section class="blk" id="fit">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-3.6 4.2-5.5 8-5.5s6.8 1.9 8 5.5"/></svg></span>
-      <div><h2>لمن تناسب زراعة الأسنان؟</h2><p>وعلامات تستدعي التقييم أولاً</p></div>
-    </div>
-    <div class="duo">
-      <div class="panel good rv">
-        <h3>غالباً تناسبك إذا…</h3>
-        <ul>
-          <li>فقدت سنّاً واحداً أو عدة أسنان</li>
-          <li>ترغب في تعويض ثابت لا يُزال يومياً</li>
-          <li>تتمتع بصحة عامة جيدة وعظم فكٍّ كافٍ</li>
-          <li>لا ترغب في برد الأسنان السليمة المجاورة</li>
-        </ul>
-      </div>
-      <div class="panel wait rv d1">
-        <h3>قد تحتاج خطوة قبلها إذا…</h3>
-        <ul>
-          <li>كان عظم الفك ضعيفاً — قد يلزم تطعيم عظمي أولاً</li>
-          <li>وُجد التهاب لثة نشط — يُعالج قبل الغرس</li>
-          <li>كنت مصاباً بالسكري غير المنتظم أو مدخناً شرهاً — يقيّم الطبيب الحالة</li>
-        </ul>
-      </div>
-    </div>
-    <p class="note rv">إذا لم تكن الزراعة مناسبة لك، فالبدائل موجودة: الجسر الثابت أو الطقم المتحرك — ويناقشها الطبيب معك بصراحة في الاستشارة.</p>
-  </section>
-
-  <!-- لماذا زيان -->
-  <section class="blk">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg></span>
-      <div><h2>لماذا عيادات زيان؟</h2><p>أربع مزايا عملية</p></div>
-    </div>
-    <div class="bento">
-      <div class="cell big rv"><span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><b>موقع مركزي في الرياض</b><span>على طريق الأمير محمد بن عبدالعزيز — أحد الشوارع الرئيسية في المدينة — لتسهل زيارتك من أي حي.</span></div>
-      <div class="cell rv d1"><span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><b>خدمات متكاملة</b><span>زراعة وتقويم وتجميل في مكان واحد، دون تنقّل بين عيادات.</span></div>
-      <div class="cell rv d2"><span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></span><b>حجز فوري عبر واتساب</b><span>راسلنا في أي وقت وسنردّ عليك لتأكيد موعدك دون انتظار.</span></div>
-    </div>
-  </section>
-
-  <!-- مانيفيستو -->
-  <div class="manifesto rv">
-    <p class="fr" data-focus>ابتسامة صحية تبدأ من مكان واحد يجمع الخبرة والوضوح والاهتمام بكل تفصيل.</p>
-    <small>عيادات زيان لطب الأسنان — الرياض</small>
-  </div>
-
-  <!-- الأسئلة -->
-  <section class="blk" id="faq">
-    <div class="shead rv">
-      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 0 1 12 7.8c1.4 0 2.5 1 2.5 2.2 0 1.7-2.3 2-2.3 3.5"/><circle cx="12.2" cy="17" r=".4" fill="#1565c0"/></svg></span>
-      <div><h2>الأسئلة الشائعة</h2><p>عن الزراعة وخدماتنا</p></div>
-    </div>
-    <div class="faq">
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>هل زراعة الأسنان مؤلمة؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">تتم العملية تحت التخدير الموضعي، ويصف معظم المرضى انزعاجاً بسيطاً بعدها يزول خلال أيام مع المسكّنات العادية.</div></div></div>
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>كم تستغرق رحلة الزراعة كاملة؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">عادةً من شهرين إلى عدة أشهر، وتشمل فترة التحام العظم مع الغرسة قبل تركيب التاج النهائي. يوضح لك الطبيب الجدول المتوقع لحالتك في الاستشارة.</div></div></div>
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>هل يمكن زراعة أكثر من سنٍّ في الوقت نفسه؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">نعم؛ يمكن زراعة عدة غرسات، وقد تحمل غرسات قليلة جسراً ثابتاً يعوّض عدة أسنان مفقودة متجاورة. تُحدَّد الخطة بعد التصوير والتقييم.</div></div></div>
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>ماذا لو كان عظم الفك ضعيفاً؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">في حالات كثيرة يمكن إجراء تطعيم عظمي لبناء العظم اللازم قبل الغرس أو بالتزامن معه. يقيّم الطبيب ذلك من التصوير ويشرح لك الخيارات.</div></div></div>
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>كيف أعتني بالزرعة بعد تركيبها؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">كأسنانك الطبيعية تماماً: فرشاة مرتين يومياً وخيط أسنان وزيارات متابعة دورية. العناية الجيدة هي العامل الأهم في دوام الزرعة.</div></div></div>
-      <div class="fq rv"><button class="hd"><span class="qm">؟</span>كيف أحجز موعداً؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">راسلنا عبر واتساب من الزر الأخضر في هذه الصفحة، وحدّد الخدمة التي تهمك؛ سنردّ عليك لتأكيد الموعد المناسب.</div></div></div>
-    </div>
-  </section>
-
-  <!-- تواصل -->
-  <div class="contact" id="contact">
-    <div class="halo"></div>
-    <div class="grid">
-      <div class="rv">
-        <h2>زورونا في الرياض<br>أو راسلونا الآن</h2>
-        <p class="sub">فريقنا جاهز للإجابة عن استفساراتك حول أي خدمة من خدماتنا وحجز موعدك.</p>
-        <a class="btn" style="margin-top:20px" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9.">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-          ابدأ المحادثة على واتساب</a>
-      </div>
-      <div class="rv d1">
-        <div class="row"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>العنوان</b><span>طريق الأمير محمد بن عبدالعزيز، الرياض، المملكة العربية السعودية</span></div></div>
-        <div class="row"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1565c0"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></span><div><b>واتساب</b><a href="https://wa.me/966554418872" dir="ltr">+966 55 441 8872</a></div></div>
-        <div class="row"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><div><b>خدماتنا</b><span>زراعة الأسنان — فينير الأسنان — التقويم الشفاف — تقويم الأسنان</span></div></div>
+        <span class="dot">٥</span>
+        <button class="head" aria-expanded="false"><span class="t">المتابعة والعناية</span><span class="tag">على المدى الطويل</span></button>
+        <div class="panel"><div><p>تنظيف يومي بالفرشاة والخيط وزيارات متابعة دورية؛ ومع العناية الجيدة يمكن للزرعات أن تخدم لسنوات طويلة.</p></div></div>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- فوتر -->
-  <footer>
-    <div class="cols">
+<!-- FIT -->
+<section id="fit">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">لمن تناسب زراعة الأسنان؟</div>
+      <h2>وعلامات تستدعي التقييم أولاً</h2>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-card yes" data-rv>
+        <h3><span class="ic">✓</span>غالباً تناسبك إذا…</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>فقدت سنّاً واحداً أو عدة أسنان</li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>ترغب في تعويض ثابت لا يُزال يومياً</li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>تتمتع بصحة عامة جيدة وعظم فكٍّ كافٍ</li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>لا ترغب في برد الأسنان السليمة المجاورة</li>
+        </ul>
+      </div>
+      <div class="fit-card wait" data-rv style="--d:.1s">
+        <h3><span class="ic">◷</span>قد تحتاج خطوة قبلها إذا…</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5l3 2"/></svg>كان عظم الفك ضعيفاً — قد يلزم تطعيم عظمي أولاً</li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5l3 2"/></svg>وُجد التهاب لثة نشط — يُعالج قبل الغرس</li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5l3 2"/></svg>كنت مصاباً بالسكري غير المنتظم أو مدخناً شرهاً — يقيّم الطبيب الحالة</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note" data-rv>إذا لم تكن الزراعة مناسبة لك، فالبدائل موجودة: الجسر الثابت أو الطقم المتحرك — ويناقشها الطبيب معك بصراحة في الاستشارة.</p>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">لماذا عيادات زيان؟</div>
+      <h2>أربع مزايا عملية</h2>
+    </div>
+    <div class="care-grid">
+      <div class="care" data-rv><h3>موقع مركزي في الرياض</h3><p>على طريق الأمير محمد بن عبدالعزيز — أحد الشوارع الرئيسية في المدينة — لتسهل زيارتك من أي حي.</p></div>
+      <div class="care" data-rv style="--d:.08s"><h3>خدمات متكاملة</h3><p>زراعة وتقويم وتجميل في مكان واحد، دون تنقّل بين عيادات.</p></div>
+      <div class="care" data-rv style="--d:.16s"><h3>حجز فوري عبر واتساب</h3><p>راسلنا في أي وقت وسنردّ عليك لتأكيد موعدك دون انتظار.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section style="padding-block:clamp(90px,12vw,150px)">
+  <div class="wrap">
+    <div class="manifesto" id="manifesto">
+      <p>ابتسامة صحية تبدأ من مكان واحد يجمع الخبرة والوضوح والاهتمام بكل تفصيل.</p>
+      <div class="sig">عيادات زيان لطب الأسنان — الرياض</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="shead" data-rv>
+      <div class="kick">الأسئلة الشائعة</div>
+      <h2>عن الزراعة وخدماتنا</h2>
+    </div>
+    <div class="faq" data-rv>
+      <div class="faq-item"><button aria-expanded="false">هل زراعة الأسنان مؤلمة؟<span class="plus">+</span></button><div class="panel"><div><p>تتم العملية تحت التخدير الموضعي، ويصف معظم المرضى انزعاجاً بسيطاً بعدها يزول خلال أيام مع المسكّنات العادية.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">كم تستغرق رحلة الزراعة كاملة؟<span class="plus">+</span></button><div class="panel"><div><p>عادةً من شهرين إلى عدة أشهر، وتشمل فترة التحام العظم مع الغرسة قبل تركيب التاج النهائي. يوضح لك الطبيب الجدول المتوقع لحالتك في الاستشارة.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">هل يمكن زراعة أكثر من سنٍّ في الوقت نفسه؟<span class="plus">+</span></button><div class="panel"><div><p>نعم؛ يمكن زراعة عدة غرسات، وقد تحمل غرسات قليلة جسراً ثابتاً يعوّض عدة أسنان مفقودة متجاورة. تُحدَّد الخطة بعد التصوير والتقييم.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">ماذا لو كان عظم الفك ضعيفاً؟<span class="plus">+</span></button><div class="panel"><div><p>في حالات كثيرة يمكن إجراء تطعيم عظمي لبناء العظم اللازم قبل الغرس أو بالتزامن معه. يقيّم الطبيب ذلك من التصوير ويشرح لك الخيارات.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">كيف أعتني بالزرعة بعد تركيبها؟<span class="plus">+</span></button><div class="panel"><div><p>كأسنانك الطبيعية تماماً: فرشاة مرتين يومياً وخيط أسنان وزيارات متابعة دورية. العناية الجيدة هي العامل الأهم في دوام الزرعة.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">كيف أحجز موعداً؟<span class="plus">+</span></button><div class="panel"><div><p>راسلنا عبر واتساب من الزر الأخضر في هذه الصفحة، وحدّد الخدمة التي تهمك؛ سنردّ عليك لتأكيد الموعد المناسب.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-panel" data-rv>
+      <h2>زورونا في الرياض — أو راسلونا الآن</h2>
+      <p>فريقنا جاهز للإجابة عن استفساراتك حول أي خدمة من خدماتنا وحجز موعدك.</p>
+      <a class="btn" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>ابدأ المحادثة على واتساب</a>
+      <div class="chan">
+        <div><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.4-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg><span><b>العنوان:</b> طريق الأمير محمد بن عبدالعزيز، الرياض، المملكة العربية السعودية</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><b>واتساب:</b> <span class="ltr">+966 55 441 8872</span></span></div>
+      </div>
+    </div>
+    <p class="note" style="text-align:center;margin-inline:auto" data-rv>خدماتنا: زراعة الأسنان — فينير الأسنان — التقويم الشفاف — تقويم الأسنان</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
       <div>
-        <h4>عيادات زيان لطب الأسنان</h4>
-        <p>عيادات طب أسنان في الرياض تجمع زراعة الأسنان وتقويمها وتجميلها تحت سقف واحد، بخطوات واضحة من أول استشارة حتى المتابعة.</p>
-        <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#90caf9" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> طريق الأمير محمد بن عبدالعزيز — الرياض</span>
+        <a class="brand" href="#"><span class="mark">ز</span><span>عيادات زيان لطب الأسنان<small>ZAYAN DENTAL — RIYADH</small></span></a>
+        <p class="foot-about">عيادات طب أسنان في الرياض تجمع زراعة الأسنان وتقويمها وتجميلها تحت سقف واحد، بخطوات واضحة من أول استشارة حتى المتابعة.</p>
+        <div class="foot-loc"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.4-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg>طريق الأمير محمد بن عبدالعزيز — الرياض</div>
       </div>
       <div>
         <h4>خدماتنا</h4>
-        <a href="#implant">زراعة الأسنان</a>
-        <a href="#services">فينير الأسنان وابتسامة هوليوود</a>
-        <a href="#services">التقويم الشفاف</a>
-        <a href="#services">تقويم الأسنان</a>
+        <ul class="foot-links">
+          <li><a href="#implant">زراعة الأسنان</a></li>
+          <li><a href="#services">فينير الأسنان وابتسامة هوليوود</a></li>
+          <li><a href="#services">التقويم الشفاف</a></li>
+          <li><a href="#services">تقويم الأسنان</a></li>
+        </ul>
       </div>
       <div>
         <h4>روابط سريعة</h4>
-        <a href="#steps">خطوات الزراعة</a>
-        <a href="#faq">الأسئلة الشائعة</a>
-        <a href="https://wa.me/966554418872">حجز عبر واتساب</a>
+        <ul class="foot-links">
+          <li><a href="#steps">خطوات الزراعة</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+          <li><a href="https://wa.me/966554418872" target="_blank" rel="noopener">حجز عبر واتساب</a></li>
+        </ul>
       </div>
     </div>
-    <div class="wm" aria-hidden="true">زيان</div>
-    <div class="demo">صفحة نموذجية للعرض — ليست الموقع الرسمي للعيادة</div>
-  </footer>
+    <div class="foot-word" aria-hidden="true">زيان</div>
+  </div>
+  <div class="foot-bar">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;width:100%">
+      <span>عيادات زيان لطب الأسنان — الرياض</span>
+      <span>صفحة نموذجية للعرض — ليست الموقع الرسمي للعيادة</span>
+    </div>
+  </div>
+</footer>
 
-</div>
-
-<div class="sticky">
-  <a href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9.">
-    <svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-    احجز عبر واتساب</a>
-</div>
+<!-- WhatsApp: exactly one sticky button -->
+<a class="wa-fab" href="https://wa.me/966554418872?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9." target="_blank" rel="noopener" aria-label="احجز عبر واتساب">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
 
 <script>
 (function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var bar = document.getElementById('progress');
+  var hdr=document.getElementById('hdr'),prog=document.getElementById('progress');
   function onScroll(){
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
-    stepProgress();
+    var y=window.scrollY||0;
+    hdr.classList.toggle('scrolled',y>40);
+    var h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(h>0?y/h:0)+')';
   }
-  window.addEventListener('scroll', onScroll, {passive:true});
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:.12});
-  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('[data-rv]').forEach(function(el){io.observe(el)});
 
-  var arDigits = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
-  function toAr(n){ return String(n).replace(/\d/g, function(d){ return arDigits[d]; }); }
-  var cio = new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if(!e.isIntersecting) return;
-      var el = e.target, target = +el.getAttribute('data-count'); cio.unobserve(el);
-      if(reduce){ el.textContent = toAr(target); return; }
-      var t0 = null;
-      function tick(t){
-        if(!t0) t0 = t;
-        var p = Math.min((t - t0) / 1300, 1);
-        el.textContent = toAr(Math.round(target * (1 - Math.pow(1 - p, 3))));
-        if(p < 1) requestAnimationFrame(tick);
-      }
-      requestAnimationFrame(tick);
-    });
-  }, {threshold:.5});
-  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+  var fmt=function(n){return n.toLocaleString('ar-EG')};
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,end=parseFloat(el.dataset.count),t0=null;
+    function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1300,1);el.textContent=fmt(Math.round(end*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(tick)}
+    requestAnimationFrame(tick);
+  })},{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
 
-  function accordion(scope, itemSel){
-    document.querySelectorAll(scope + ' ' + itemSel).forEach(function(item){
-      var hd = item.querySelector('.hd'), bd = item.querySelector('.bd');
-      if(item.classList.contains('open')) bd.style.maxHeight = bd.scrollHeight + 'px';
-      hd.addEventListener('click', function(){
-        var open = item.classList.toggle('open');
-        bd.style.maxHeight = open ? bd.scrollHeight + 'px' : '0px';
+  /* implant tabs */
+  var PARTS=[
+    {t:'الغرسة — الجذر الصناعي',p:'برغي صغير من التيتانيوم يُثبَّت داخل عظم الفك تحت التخدير الموضعي، ويلتحم مع العظم تدريجياً ليصبح قاعدة ثابتة للسنّ الجديد.'},
+    {t:'الدعامة — حلقة الوصل',p:'قطعة صغيرة تُثبَّت فوق الغرسة بعد اكتمال الالتحام، تصل بينها وبين التاج وتنقل إليه قوى المضغ.'},
+    {t:'التاج — السنّ الذي تراه',p:'الجزء الظاهر من الزرعة، ويُصنع عادةً من السيراميك أو الزيركون ليطابق لون أسنانك الطبيعية وشكلها، ويتحمّل المضغ مثلها تماماً.'}
+  ];
+  var panel=document.getElementById('tabPanel');
+  var btns=document.querySelectorAll('.tabs button');
+  var parts=document.querySelectorAll('.diagram .part');
+  function setTab(i){
+    btns.forEach(function(b,j){b.classList.toggle('on',j===i)});
+    parts.forEach(function(pt){pt.classList.toggle('on',+pt.dataset.part===i)});
+    var d=PARTS[i];
+    panel.innerHTML='<h3>'+d.t+'</h3><p>'+d.p+'</p>';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setTab(+b.dataset.tab)})});
+  setTab(0);
+
+  function acc(sel,itemSel){
+    document.querySelectorAll(sel).forEach(function(item){
+      var head=item.querySelector('button');
+      head.addEventListener('click',function(){
+        var open=item.classList.contains('open');
+        document.querySelectorAll(sel+'.open').forEach(function(o){o.classList.remove('open');var b=o.querySelector('button');if(b)b.setAttribute('aria-expanded','false')});
+        if(!open){item.classList.add('open');head.setAttribute('aria-expanded','true')}
       });
-    });
-  }
-  accordion('#stepsBox', '.step');
-  accordion('.faq', '.fq');
-  accordion('.hlist', '.hrow');
-
-  var stepsBox = document.getElementById('stepsBox'), fill = document.getElementById('stepsFill');
-  function stepProgress(){
-    if(!stepsBox) return;
-    var r = stepsBox.getBoundingClientRect(), vh = window.innerHeight;
-    var total = r.height - 28;
-    var done = Math.min(Math.max(vh * .72 - r.top - 14, 0), total);
-    fill.style.height = done + 'px';
-    stepsBox.querySelectorAll('.step').forEach(function(s){
-      s.classList.toggle('lit', s.getBoundingClientRect().top < vh * .72);
     });
   }
+  acc('.step');acc('.faq-item');acc('.svc-item');
 
-  /* أجزاء الزرعة */
-  document.querySelectorAll('.pchips button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('.pchips button').forEach(function(b){ b.classList.remove('on'); });
-      btn.classList.add('on');
-      var part = btn.getAttribute('data-part');
-      ['crown','abutment','implant'].forEach(function(k){
-        document.getElementById('part-' + k).classList.toggle('dim', k !== part);
-      });
-      ['zp-crown','zp-abutment','zp-implant'].forEach(function(id){
-        document.getElementById(id).hidden = id !== btn.getAttribute('data-pane');
-      });
-    });
-  });
-
-  document.querySelectorAll('[data-focus]').forEach(function(el){
-    var words = el.textContent.trim().split(/\s+/);
-    el.innerHTML = words.map(function(w){ return '<span class="w">' + w + '</span>'; }).join(' ');
-    var spans = el.querySelectorAll('.w');
-    var fio = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting) return;
-        fio.unobserve(el);
-        if(reduce){ spans.forEach(function(s){ s.classList.add('on'); }); return; }
-        spans.forEach(function(s, i){ setTimeout(function(){ s.classList.add('on'); }, i * 110); });
-      });
-    }, {threshold:.5});
-    fio.observe(el);
-  });
-
-  onScroll();
+  var man=document.getElementById('manifesto');
+  if(man){
+    var p=man.querySelector('p');
+    p.innerHTML=p.textContent.trim().split(/\s+/).map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+    var words=man.querySelectorAll('.w');
+    var mio=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){words.forEach(function(w,i){setTimeout(function(){w.style.opacity='1'},i*45)});mio.disconnect()}
+    })},{threshold:.35});
+    mio.observe(man);
+  }
 })();
 </script>
 </body>
