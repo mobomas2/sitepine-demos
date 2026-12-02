@@ -4,149 +4,697 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فينير الأسنان وابتسامة هوليوود في جدة | عيادات لافيدا</title>
-<meta name="description" content="فينير الأسنان وتصميم ابتسامة هوليوود في قسم طب الأسنان بعيادات لافيدا في جدة: ما هو الفينير، خطوات العلاج، ولمن يناسب. احجز استشارتك عبر واتساب.">
+<meta name="description" content="فينير الأسنان وتصميم ابتسامة هوليوود في قسم طب الأسنان بعيادات لافيدا في جدة: أنواع الفينير، عناصر تصميم الابتسامة، خطوات العلاج، والأسئلة الشائعة. احجز استشارتك عبر واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--accent:#9a7b2d;--accent-dark:#6e571d;--ink:#2b2620;--muted:#7a7264;--bg:#faf8f4;--card:#ffffff;--line:#ece4d2;--wa:#25d366}
-  *{margin:0;box-sizing:border-box}
-  body{font-family:'IBM Plex Sans Arabic',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16.5px}
-  .wrap{max-width:760px;margin:0 auto;padding:0 18px 110px}
-  header.top{padding:28px 0 6px;text-align:center}
-  header.top .logo{font-size:26px;font-weight:700;color:var(--ink);letter-spacing:.06em}
-  header.top .logo span{color:var(--accent)}
-  header.top .sub{color:var(--muted);font-size:14.5px;margin-top:2px;letter-spacing:.04em}
-  .hero{background:linear-gradient(160deg,#3a332a 0%,#211c15 100%);color:#fff;border-radius:20px;padding:36px 24px 32px;margin-top:16px;text-align:center;border:1px solid var(--accent)}
-  .hero .kicker{color:#d8bc6a;font-size:14px;letter-spacing:.14em;font-weight:600}
-  .hero h1{font-size:29px;line-height:1.5;font-weight:700;margin-top:8px}
-  .hero p{margin-top:10px;font-size:16.5px;color:#e9e2d2}
-  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:700;font-size:16.5px;padding:13px 26px;border-radius:999px;text-decoration:none;margin-top:20px;box-shadow:0 10px 24px -8px rgba(18,140,90,.55)}
-  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px;margin-top:18px}
-  h2{font-size:21px;font-weight:700;color:var(--accent-dark);margin-bottom:10px}
-  p+p{margin-top:8px}
-  ol.steps{list-style:none;counter-reset:step;margin-top:6px}
-  ol.steps li{counter-increment:step;position:relative;padding:10px 52px 10px 0;border-bottom:1px dashed var(--line)}
-  ol.steps li:last-child{border-bottom:none}
-  ol.steps li::before{content:counter(step);position:absolute;right:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:16px}
-  ol.steps b{display:block;font-size:16.5px}
-  ol.steps span{color:var(--muted);font-size:15px}
-  ul.check{list-style:none;margin-top:4px}
-  ul.check li{padding:7px 26px 7px 0;position:relative;border-bottom:1px dashed var(--line)}
-  ul.check li:last-child{border-bottom:none}
-  ul.check li::before{content:"✓";position:absolute;right:0;color:var(--accent);font-weight:700}
-  .why{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
-  .why div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
-  .why b{display:block;color:var(--accent-dark);font-size:16px}
-  .why span{color:var(--muted);font-size:14.5px;line-height:1.7;display:block}
-  details{border-bottom:1px dashed var(--line);padding:10px 0}
-  details:last-child{border-bottom:none}
-  summary{font-weight:600;cursor:pointer;font-size:16.5px}
-  details p{color:var(--muted);font-size:15.5px;margin-top:6px}
-  .cta{text-align:center;background:linear-gradient(160deg,#3a332a 0%,#211c15 100%);color:#fff;border:1px solid var(--accent)}
-  .cta h2{color:#d8bc6a}
-  .cta p{color:#e9e2d2}
-  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:26px;line-height:1.8}
-  .sticky{position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:10}
-  .sticky a{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:700;padding:13px 28px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px -8px rgba(18,140,90,.6);font-size:16.5px;white-space:nowrap}
-  @media(max-width:560px){.why{grid-template-columns:1fr}.hero h1{font-size:25px}}
+:root{
+  --gold:#c9a24d; --gold2:#e6c878; --gold-dark:#8a6d24; --ink:#efe9db; --ink-dim:#b7ad97;
+  --bg:#14110c; --card:#1e1a13; --card2:#262017; --line:#3a3222; --wa:#22c15e;
+  --paper:#faf7ef; --paper-ink:#2b2517; --paper-mut:#6f6450;
+  --sh:0 22px 48px -20px rgba(0,0,0,.65); --sh-sm:0 10px 26px -12px rgba(0,0,0,.55);
+}
+*{margin:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16.5px;overflow-x:hidden}
+::selection{background:var(--gold);color:#1c170d}
+a{-webkit-tap-highlight-color:transparent}
+#progress{position:fixed;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold-dark));width:0;z-index:60}
+
+/* نافبار */
+.nav{position:sticky;top:10px;z-index:50;margin:12px auto 0;max-width:1060px;padding:0 14px}
+.nav-in{display:flex;align-items:center;gap:14px;background:rgba(24,20,13,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(201,162,77,.35);box-shadow:var(--sh-sm);border-radius:999px;padding:8px 10px 8px 18px}
+.nav .brand{font-weight:800;font-size:18px;letter-spacing:.05em;color:#fff;white-space:nowrap}
+.nav .brand span{color:var(--gold2)}
+.nav .brand small{display:block;font-size:11.5px;letter-spacing:.02em;color:var(--ink-dim);font-weight:600}
+.nav .links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.nav .links::-webkit-scrollbar{display:none}
+.nav .links a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:999px;white-space:nowrap;transition:.25s}
+.nav .links a:hover{background:rgba(201,162,77,.16);color:var(--gold2)}
+.nav .ncta{flex:none;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 18px;border-radius:999px;box-shadow:0 8px 18px -8px rgba(18,140,90,.6)}
+@media(max-width:760px){.nav .links{display:none}}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 40px}
+
+/* الهيرو */
+.hero{position:relative;margin-top:16px;border-radius:28px;overflow:hidden;color:#fff;background:linear-gradient(160deg,#2b2314 0%,#1a150d 58%,#0f0c07 100%);border:1px solid rgba(201,162,77,.45);box-shadow:var(--sh)}
+.hero .glow{position:absolute;inset:0;background:
+  radial-gradient(560px 300px at 85% -10%,rgba(230,200,120,.30),transparent 60%),
+  radial-gradient(480px 300px at 8% 115%,rgba(201,162,77,.16),transparent 60%);animation:glow 13s ease-in-out infinite alternate}
+@keyframes glow{from{transform:scale(1)}to{transform:scale(1.1) translateY(-10px)}}
+.hero .flute{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 2px,transparent 2px 16px);pointer-events:none}
+.hero-in{position:relative;padding:54px 44px 30px;text-align:center}
+.kicker{display:inline-block;color:var(--gold2);font-size:13.5px;letter-spacing:.22em;font-weight:700;border:1px solid rgba(201,162,77,.5);padding:5px 18px;border-radius:999px;background:rgba(201,162,77,.08)}
+.hero h1{font-size:clamp(30px,5.6vw,48px);line-height:1.45;font-weight:800;margin-top:20px}
+.hero h1 .hl{color:var(--gold2);position:relative;white-space:nowrap}
+.hero h1 .hl::after{content:"";position:absolute;right:0;left:0;bottom:2px;height:2px;background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+.hero .lead{margin:16px auto 0;font-size:17.5px;color:#ddd3ba;max-width:36em}
+.smilebox{margin:30px auto 4px;max-width:520px}
+.smilebox svg{width:100%;height:auto;display:block}
+.smile-curve{stroke-dasharray:640;stroke-dashoffset:640}
+.smilebox.go .smile-curve{animation:draw 2.4s ease forwards .2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sparkle{opacity:0}
+.smilebox.go .sparkle{animation:spk 1.6s ease infinite alternate}
+.smilebox.go .sparkle.s2{animation-delay:.5s}.smilebox.go .sparkle.s3{animation-delay:1s}
+@keyframes spk{from{opacity:.1;transform:scale(.7)}to{opacity:1;transform:scale(1.15)}}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:700;font-size:16.5px;padding:14px 28px;border-radius:999px;text-decoration:none;box-shadow:0 14px 28px -10px rgba(10,120,70,.6);transition:.25s;border:1px solid rgba(255,255,255,.2)}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(160deg,var(--gold2),var(--gold-dark));color:#241b05;box-shadow:0 14px 28px -12px rgba(201,162,77,.55);border-color:rgba(255,255,255,.25)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid rgba(201,162,77,.5);color:var(--gold2);box-shadow:none}
+.hero .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:24px;padding-bottom:8px}
+.hero .chips span{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.05);border:1px solid rgba(201,162,77,.35);color:#e9dfc4;font-size:13.5px;font-weight:600;padding:6px 13px;border-radius:999px}
+@media(max-width:560px){.hero-in{padding:40px 22px 24px}}
+
+/* أرقام */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px;text-align:center;box-shadow:var(--sh-sm);position:relative;overflow:hidden}
+.metric::before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold2),transparent)}
+.metric .num{font-size:34px;font-weight:800;color:var(--gold2);line-height:1.2}
+.metric .num small{font-size:18px;color:var(--gold)}
+.metric .lbl{color:var(--ink-dim);font-size:14px;font-weight:600;margin-top:2px;line-height:1.6}
+@media(max-width:760px){.metrics{grid-template-columns:1fr 1fr}}
+
+/* سكشن */
+section.blk{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 30px;margin-top:16px;box-shadow:var(--sh-sm)}
+section.blk.paper{background:var(--paper);color:var(--paper-ink);border-color:#e7ddc6}
+@media(max-width:560px){section.blk{padding:26px 20px}}
+.shead{display:flex;align-items:flex-start;gap:14px;margin-bottom:8px}
+.shead .ic{flex:none;width:48px;height:48px;border-radius:15px;background:linear-gradient(150deg,rgba(201,162,77,.28),rgba(201,162,77,.1));display:flex;align-items:center;justify-content:center;border:1px solid rgba(201,162,77,.4)}
+.paper .shead .ic{background:#f1e8d2;border-color:#e0d2ab}
+.shead h2{font-size:23px;font-weight:800;color:#fff;line-height:1.5}
+.paper .shead h2{color:var(--paper-ink)}
+.shead p{color:var(--ink-dim);font-size:15px;margin-top:2px}
+.paper .shead p{color:var(--paper-mut)}
+p+p{margin-top:10px}
+.lede{font-size:17px}
+.lede::first-letter{font-size:1.7em;font-weight:800;color:var(--gold-dark);line-height:1}
+.dim{color:var(--ink-dim)} .paper .dim{color:var(--paper-mut)}
+
+/* تبّات */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.tabs button{font-family:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-weight:700;font-size:15.5px;padding:10px 20px;border-radius:999px;transition:.25s}
+.tabs button.on{background:linear-gradient(160deg,var(--gold2),var(--gold-dark));color:#241b05;border-color:transparent;box-shadow:var(--sh-sm)}
+.typepane{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--card2)}
+.typepane h3{color:var(--gold2);font-size:18.5px;margin-bottom:6px}
+.typepane p{color:var(--ink-dim);font-size:15.5px}
+.typepane .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.typepane .tags span{font-size:13px;font-weight:700;border:1px solid rgba(201,162,77,.45);color:var(--gold2);border-radius:999px;padding:4px 12px}
+
+/* كروت ممتدة — عناصر التصميم */
+.xcards{display:flex;gap:10px;margin-top:16px}
+.xcard{flex:1;border:1px solid var(--line);border-radius:20px;background:linear-gradient(175deg,var(--card2),var(--card));padding:20px 16px;cursor:pointer;transition:flex .55s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;overflow:hidden;min-height:210px}
+.xcard:hover{border-color:rgba(201,162,77,.6)}
+.xcard.on{flex:2.7;border-color:var(--gold);box-shadow:var(--sh-sm)}
+.xcard .no{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.1em}
+.xcard h3{font-size:17.5px;color:#fff;margin:6px 0 4px;white-space:nowrap}
+.xcard p{color:var(--ink-dim);font-size:14.5px;line-height:1.8;opacity:0;transform:translateY(8px);transition:.45s .1s;min-width:210px}
+.xcard.on p{opacity:1;transform:none}
+.xcard .ic{width:42px;height:42px;border-radius:12px;background:rgba(201,162,77,.14);border:1px solid rgba(201,162,77,.35);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+@media(max-width:760px){
+  .xcards{flex-direction:column}
+  .xcard{min-height:0}
+  .xcard p{opacity:1;transform:none;min-width:0;display:none}
+  .xcard.on p{display:block}
+  .xcard h3{white-space:normal}
+}
+
+/* منتقي الدرجات */
+.shades{display:grid;grid-template-columns:280px 1fr;gap:26px;align-items:center;margin-top:12px}
+@media(max-width:760px){.shades{grid-template-columns:1fr}}
+.shade-stage{background:radial-gradient(320px 200px at 50% 30%,#2e2716,#191510);border:1px solid var(--line);border-radius:22px;padding:26px 18px;text-align:center}
+.shade-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.shade-btns button{font-family:inherit;cursor:pointer;display:flex;align-items:center;gap:9px;border:1px solid #ddd2b8;background:#fff;color:var(--paper-ink);font-weight:700;font-size:14.5px;padding:8px 14px 8px 10px;border-radius:999px;transition:.25s}
+.shade-btns button .sw{width:22px;height:22px;border-radius:50%;border:1px solid #d8cdb2;flex:none}
+.shade-btns button.on{border-color:var(--gold-dark);box-shadow:0 0 0 3px rgba(201,162,77,.3)}
+.shade-info h3{font-size:18.5px;color:var(--paper-ink)}
+.shade-info p{color:var(--paper-mut);font-size:15.5px;margin-top:4px}
+
+/* خطوات */
+.steps{position:relative;margin-top:14px}
+.steps::before{content:"";position:absolute;top:14px;bottom:14px;inset-inline-start:35px;width:3px;border-radius:99px;background:repeating-linear-gradient(180deg,var(--line) 0 7px,transparent 7px 14px)}
+.steps .fill{position:absolute;top:14px;inset-inline-start:35px;width:3px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--gold-dark));height:0;transition:height 1.4s ease}
+.step{position:relative;margin-bottom:12px}
+.step .node{position:absolute;top:16px;inset-inline-start:14px;width:45px;height:45px;border-radius:50%;background:var(--card);border:2px solid var(--line);color:var(--gold2);font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;z-index:2;transition:.4s}
+.step.lit .node{background:linear-gradient(160deg,var(--gold2),var(--gold-dark));color:#241b05;border-color:transparent;box-shadow:0 10px 20px -8px rgba(201,162,77,.55)}
+.step .card{margin-inline-start:76px;background:var(--card2);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.3s}
+.step.open .card{border-color:var(--gold);box-shadow:var(--sh-sm)}
+.step .hd{width:100%;font-family:inherit;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:10px;text-align:right;padding:17px 20px;font-size:17px;font-weight:700;color:#fff}
+.step .hd .dur{margin-inline-start:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--gold2);background:rgba(201,162,77,.12);border:1px solid rgba(201,162,77,.4);padding:3px 11px;border-radius:999px}
+.step .hd .arw,.fq .hd .arw{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.35s;color:var(--gold2)}
+.step.open .hd .arw,.fq.open .hd .arw{transform:rotate(180deg);background:var(--gold);color:#241b05}
+.step .bd,.fq .bd{max-height:0;overflow:hidden;transition:max-height .5s ease}
+.step .bd-in{padding:0 20px 18px;color:var(--ink-dim);font-size:15.5px}
+.step .bd-in b{color:var(--ink)}
+@media(max-width:560px){.step .card{margin-inline-start:64px}.steps::before,.steps .fill{inset-inline-start:29px}.step .node{inset-inline-start:8px}}
+
+/* مقارنة */
+.cmp-wrap{overflow-x:auto;border-radius:16px;margin-top:14px}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;border:1px solid #e3d8bc;border-radius:16px;overflow:hidden}
+.cmp th,.cmp td{padding:13px 14px;text-align:right;border-bottom:1px solid #eee3c8;vertical-align:top;background:#fff}
+.cmp thead th{background:#241c0c;color:#f3e7c3}
+.cmp thead th.hot{background:linear-gradient(160deg,var(--gold2),var(--gold-dark));color:#241b05}
+.cmp tbody th{background:#faf5e9;color:#6d5516;font-weight:700;white-space:nowrap}
+.cmp td.hot{background:#fdf9ee;font-weight:600}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none}
+.yes{color:#8a6d24;font-weight:700}.mid{color:#a0651f;font-weight:700}
+
+/* لوحتان */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+.panel{border-radius:18px;padding:22px;border:1px solid var(--line)}
+.panel.good{background:linear-gradient(170deg,rgba(201,162,77,.16),rgba(201,162,77,.05))}
+.panel.wait{background:linear-gradient(170deg,#2a2113,#211a10)}
+.panel h3{font-size:17.5px;margin-bottom:10px;color:var(--gold2)}
+.panel ul{list-style:none}
+.panel li{padding:8px 30px 8px 0;position:relative;font-size:15.5px;border-bottom:1px dashed rgba(201,162,77,.22);color:#e6ddc8}
+.panel li:last-child{border-bottom:none}
+.panel.good li::before{content:"✓";position:absolute;right:0;top:8px;width:21px;height:21px;border-radius:50%;background:var(--gold);color:#241b05;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.panel.wait li::before{content:"!";position:absolute;right:0;top:8px;width:21px;height:21px;border-radius:50%;background:#57503e;color:#e9dfc4;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.note{color:var(--ink-dim);font-size:14.5px;margin-top:14px;border:1px dashed rgba(201,162,77,.4);border-radius:14px;padding:12px 16px}
+
+/* عناية — بنتو صغير */
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+@media(max-width:860px){.care{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.care{grid-template-columns:1fr}}
+.care .cell{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--card2);transition:.3s}
+.care .cell:hover{transform:translateY(-4px);border-color:var(--gold)}
+.care b{display:block;color:#fff;font-size:16px;margin-bottom:3px}
+.care span{color:var(--ink-dim);font-size:14.5px;line-height:1.75;display:block}
+.care .ic{width:40px;height:40px;border-radius:12px;background:rgba(201,162,77,.14);border:1px solid rgba(201,162,77,.35);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+
+/* مانيفيستو */
+.manifesto{margin-top:16px;border-radius:26px;overflow:hidden;position:relative;color:#fff;background:linear-gradient(150deg,#2b2110,#14100a);border:1px solid rgba(201,162,77,.4);padding:44px 30px;text-align:center;box-shadow:var(--sh)}
+.manifesto::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px)}
+.manifesto::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at 50% -20%,rgba(230,200,120,.3),transparent 65%)}
+.manifesto .fr{position:relative;z-index:1;font-size:clamp(21px,3.6vw,28px);font-weight:700;line-height:1.9;max-width:26em;margin:0 auto}
+.manifesto .fr .w{opacity:.14;filter:blur(2.5px);transition:opacity .5s,filter .5s}
+.manifesto .fr .w.on{opacity:1;filter:blur(0)}
+.manifesto small{position:relative;z-index:1;display:block;margin-top:14px;color:var(--gold2);font-size:14px;letter-spacing:.08em}
+
+/* أسئلة */
+.fq{border:1px solid var(--line);border-radius:16px;margin-bottom:10px;background:var(--card2);overflow:hidden;transition:.3s}
+.fq.open{border-color:var(--gold);box-shadow:var(--sh-sm)}
+.fq .hd{width:100%;font-family:inherit;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:12px;text-align:right;padding:16px 20px;font-size:16.5px;font-weight:700;color:#fff}
+.fq .hd .qm{flex:none;width:30px;height:30px;border-radius:10px;background:rgba(201,162,77,.16);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:800}
+.fq .hd .arw{margin-inline-start:auto}
+.fq .bd-in{padding:0 20px 18px;color:var(--ink-dim);font-size:15.5px}
+
+/* CTA + فوتر */
+.cta{margin-top:16px;border-radius:26px;background:linear-gradient(160deg,#2b2314,#100d08);border:1px solid rgba(201,162,77,.5);color:#fff;text-align:center;padding:44px 26px;position:relative;overflow:hidden;box-shadow:var(--sh)}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(480px 220px at 50% -10%,rgba(230,200,120,.3),transparent 65%)}
+.cta h2{position:relative;font-size:clamp(23px,4vw,30px);font-weight:800}
+.cta h2 span{color:var(--gold2)}
+.cta p{position:relative;color:#ddd3ba;margin-top:8px}
+.cta .btn{position:relative;margin-top:22px}
+footer{margin-top:16px;background:#0d0a06;color:#cbbfa6;border-radius:26px 26px 0 0;padding:40px 30px 0;overflow:hidden;border:1px solid var(--line);border-bottom:none}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:26px;position:relative;z-index:1}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:16px;margin-bottom:10px}
+footer a{color:#cbbfa6;text-decoration:none;display:block;font-size:14.5px;padding:3px 0;transition:.2s}
+footer a:hover{color:var(--gold2)}
+footer p{font-size:14.5px;line-height:1.9}
+footer .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(201,162,77,.1);border:1px solid rgba(201,162,77,.35);border-radius:999px;padding:6px 14px;font-size:13px;margin-top:12px;color:#e9dfc4}
+footer .wm{font-size:clamp(70px,15vw,160px);font-weight:800;line-height:.95;text-align:center;color:rgba(201,162,77,.10);transform:translateY(30%);user-select:none;letter-spacing:.14em}
+footer .demo{position:relative;z-index:1;text-align:center;font-size:13px;color:#9a8d6e;border-top:1px solid rgba(201,162,77,.2);padding:14px 10px 18px;margin-top:-8px;background:#0d0a06}
+
+.sticky{position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:55}
+.sticky a{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(160deg,rgba(34,193,94,.93),rgba(18,140,74,.93));backdrop-filter:blur(8px);color:#fff;font-weight:700;padding:13px 28px;border-radius:999px;text-decoration:none;box-shadow:0 16px 34px -10px rgba(18,140,90,.6),inset 0 1px 0 rgba(255,255,255,.5);font-size:16.5px;white-space:nowrap;border:1px solid rgba(255,255,255,.4);transition:.25s}
+.sticky a:hover{transform:translateY(-2px)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  .manifesto .fr .w{opacity:1;filter:none}
+  .smile-curve{stroke-dashoffset:0}
+  .sparkle{opacity:.8}
+}
 </style>
 </head>
 <body>
+<div id="progress"></div>
+
+<nav class="nav"><div class="nav-in">
+  <div class="brand">لافيــدا <span>LAVIDA</span><small>قسم طب الأسنان — جدة</small></div>
+  <div class="links">
+    <a href="#what">ما هو الفينير؟</a><a href="#design">تصميم الابتسامة</a><a href="#steps">الخطوات</a><a href="#fit">لمن يناسب؟</a><a href="#faq">الأسئلة الشائعة</a>
+  </div>
+  <a class="ncta" href="https://wa.me/966546473333?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D9%86%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D9%88%D8%A7%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D8%A9%20%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9.">احجز استشارة</a>
+</div></nav>
+
 <div class="wrap">
 
-  <header class="top">
-    <div class="logo">لافيــدا <span>LAVIDA</span></div>
-    <div class="sub">قسم طب الأسنان — جدة</div>
+  <!-- الهيرو -->
+  <header class="hero">
+    <div class="glow"></div><div class="flute"></div>
+    <div class="hero-in">
+      <span class="kicker">تصميم الابتسامة — لافيدا جدة</span>
+      <h1>فينير الأسنان و<span class="hl">ابتسامة هوليوود</span><br>مصمَّمة حول ملامحك أنت</h1>
+      <p class="lead">قشور رقيقة تُرسم خصيصاً لابتسامتك: لون أصفى، وشكل متناسق، ومظهر طبيعي يليق بوجهك — لا قالب واحد للجميع. تعرّف على الأنواع والخطوات في قسم طب الأسنان بعيادات لافيدا.</p>
+      <div class="smilebox" id="smileBox">
+        <svg viewBox="0 0 520 190" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="toothG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e2cf"/>
+            </linearGradient>
+          </defs>
+          <path class="smile-curve" d="M40 52c60 66 140 100 220 100S420 118 480 52" stroke="#e6c878" stroke-width="3" stroke-linecap="round"/>
+          <g fill="url(#toothG)" stroke="#cbbd93" stroke-width="1.4">
+            <path d="M92 66c10 4 20 7 30 9l-3 34c-.6 7-4 10-10 9s-9-5-9-12l-8-40Z"/>
+            <path d="M128 78c10 3 20 5 30 6l-2 36c-.4 7-4 11-10 10s-10-5-10-12l-8-40Z"/>
+            <path d="M164 86c11 2 21 3 32 3l-1 38c0 7-4 11-10 11s-10-4-11-11l-10-41Z"/>
+            <path d="M202 90c12 1 23 1 35 0l0 40c0 7-4 12-11 12s-11-5-11-12l-13-40Z"/>
+            <path d="M283 90c12 1 23 1 35 0l-13 40c0 7-4 12-11 12s-11-5-11-12V90Z"/>
+            <path d="M324 89c11 0 21-1 32-3l-10 41c-1 7-5 11-11 11s-10-4-10-11l-1-38Z"/>
+            <path d="M362 84c10-1 20-3 30-6l-8 40c0 7-4 11-10 12s-10-3-10-10l-2-36Z"/>
+            <path d="M398 75c10-2 20-5 30-9l-8 40c0 7-3 11-9 12s-10-2-10-9l-3-34Z"/>
+          </g>
+          <path class="sparkle s1" d="M96 30l2.4 6.6L105 39l-6.6 2.4L96 48l-2.4-6.6L87 39l6.6-2.4L96 30Z" fill="#e6c878"/>
+          <path class="sparkle s2" d="M428 22l2 5.4 5.4 2-5.4 2-2 5.4-2-5.4-5.4-2 5.4-2 2-5.4Z" fill="#e6c878"/>
+          <path class="sparkle s3" d="M262 12l1.7 4.6 4.6 1.7-4.6 1.7L262 24.6l-1.7-4.6-4.6-1.7 4.6-1.7L262 12Z" fill="#e6c878"/>
+        </svg>
+      </div>
+      <div class="ctas">
+        <a class="btn gold" href="#design">اكتشف تصميم ابتسامتك</a>
+        <a class="btn" href="https://wa.me/966546473333?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D9%86%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D9%88%D8%A7%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D8%A9%20%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9.">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          احجز عبر واتساب</a>
+      </div>
+      <div class="chips">
+        <span>قسم طب أسنان ضمن عيادات الجلدية والتجميل</span>
+        <span>حي الزهراء — جدة</span>
+        <span>تصميم مخصص لكل وجه</span>
+      </div>
+    </div>
   </header>
 
-  <div class="hero">
-    <div class="kicker">تصميم الابتسامة</div>
-    <h1>فينير الأسنان وابتسامة هوليوود</h1>
-    <p>قشور مصمَّمة خصيصاً لابتسامتك: لون أصفى، وشكل متناسق، ومظهر طبيعي يليق بملامحك. تعرّف على خطوات العلاج في قسم طب الأسنان بعيادات لافيدا بجدة.</p>
-    <a class="btn" href="https://wa.me/966546473333?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D9%86%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D9%88%D8%A7%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D8%A9%20%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9.">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-      احجز عبر واتساب
-    </a>
+  <!-- أرقام -->
+  <div class="metrics">
+    <div class="metric rv"><div class="num"><span data-count="3">٠</span></div><div class="lbl">أنواع رئيسية لقشور الفينير</div></div>
+    <div class="metric rv d1"><div class="num"><span data-count="4">٠</span></div><div class="lbl">عناصر تُرسم بها ابتسامتك</div></div>
+    <div class="metric rv d2"><div class="num"><span data-count="3">٠</span></div><div class="lbl">زيارات كحدّ أقصى في أغلب الحالات</div></div>
+    <div class="metric rv d3"><div class="num">٠٫٥<small> مم</small></div><div class="lbl">سماكة قشرة البورسلين التقريبية</div></div>
   </div>
 
-  <section>
-    <h2>ما هو فينير الأسنان؟</h2>
-    <p>الفينير قشور رقيقة تُصنع خصيصاً لكل سنّ، وتُلصَق على السطح الأمامي للأسنان لتحسين لونها وشكلها واصطفافها البسيط. وهو الأساس الذي تقوم عليه ما يُعرف بـ«ابتسامة هوليوود».</p>
-    <p>يُصمَّم كل فينير ليتناسق مع ملامح الوجه ولون البشرة وشكل الشفاه، بهدف ابتسامة متناسقة تبدو طبيعية لا مصطنعة.</p>
+  <!-- ما هو الفينير + أنواعه -->
+  <section class="blk" id="what">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M7 4.5C8.8 3.2 15.2 3.2 17 4.5c1.4 1 1.2 3-.2 3.8-1.2.7-2.6-.4-4.8-.4s-3.6 1.1-4.8.4C5.8 7.5 5.6 5.5 7 4.5Z"/><path d="M8.5 12c.6 3.4 1.2 5.6 2 7 .5 1 2.5 1 3 0 .8-1.4 1.4-3.6 2-7"/></svg></span>
+      <div><h2>ما هو فينير الأسنان؟</h2><p>قشور رقيقة تُصنع خصيصاً لكل سنّ — وأنواعها تختلف</p></div>
+    </div>
+    <p class="lede rv">الفينير قشور رقيقة تُصنع خصيصاً لكل سنّ، وتُلصَق على السطح الأمامي للأسنان لتحسين لونها وشكلها واصطفافها البسيط. وهو الأساس الذي تقوم عليه ما يُعرف بـ«ابتسامة هوليوود».</p>
+    <p class="rv dim">يُصمَّم كل فينير ليتناسق مع ملامح الوجه ولون البشرة وشكل الشفاه، بهدف ابتسامة متناسقة تبدو طبيعية لا مصطنعة. اختر نوعاً لمعرفة الفرق:</p>
+
+    <div class="tabs rv" role="tablist" aria-label="أنواع الفينير">
+      <button class="on" data-pane="t-porc">فينير البورسلين</button>
+      <button data-pane="t-lum">اللومينير</button>
+      <button data-pane="t-comp">فينير الكومبوزيت</button>
+    </div>
+    <div class="typepane rv" id="t-porc">
+      <h3>فينير البورسلين (الخزفي)</h3>
+      <p>الخيار الأشهر لابتسامة هوليوود: قشور خزفية تُصنع في المختبر بعد أخذ القياسات، تتميّز بمظهر قريب جداً من مينا الأسنان الطبيعية ومقاومة عالية للتصبّغ. يتطلب عادةً تحضيراً بسيطاً لسطح السنّ.</p>
+      <div class="tags"><span>مظهر طبيعي جداً</span><span>مقاومة عالية للتصبّغ</span><span>يُصنع في المختبر</span></div>
+    </div>
+    <div class="typepane rv" id="t-lum" hidden>
+      <h3>اللومينير</h3>
+      <p>قشور بورسلين فائقة الرقة (نحو ٠٫٣ مم)، تُركَّب غالباً دون بردٍ يُذكر لمينا السنّ أو بتحضير minimal جداً. يناسب حالات مختارة يحدّدها الطبيب، ولا يصلح لكل حالات تغيّر اللون الشديد أو عدم الاصطفاف.</p>
+      <div class="tags"><span>الأرقّ سماكة</span><span>تحضير minimal أو بلا برد</span><span>لحالات مختارة</span></div>
+    </div>
+    <div class="typepane rv" id="t-comp" hidden>
+      <h3>فينير الكومبوزيت</h3>
+      <p>يُشكَّل مباشرة على السنّ داخل العيادة بمادة حشو تجميلية بلون الأسنان، وغالباً في جلسة واحدة. خيار أسرع وأخفّ تدخلاً، لكنه أكثر عرضة للتصبّغ مع الوقت وقد يحتاج صيانة دورية أكثر من البورسلين.</p>
+      <div class="tags"><span>جلسة واحدة غالباً</span><span>تشكيل مباشر</span><span>صيانة أكثر</span></div>
+    </div>
+    <p class="note rv">النوع الأنسب يعتمد على حالة أسنانك وهدفك من العلاج؛ تُناقش الخيارات بصراحة في الاستشارة قبل أي قرار.</p>
   </section>
 
-  <section>
-    <h2>خطوات العلاج</h2>
-    <ol class="steps">
-      <li><b>الاستشارة وتصميم الابتسامة</b><span>مناقشة هدفك من العلاج، وفحص الأسنان واللثة، وتصميم شكل الابتسامة المناسب لملامحك قبل أي إجراء.</span></li>
-      <li><b>التحضير وأخذ القياسات</b><span>تحضير بسيط جداً لسطح الأسنان عند الحاجة، ثم أخذ قياسات دقيقة تُرسَل إلى المختبر لصناعة القشور.</span></li>
-      <li><b>التجربة والتركيب النهائي</b><span>تجربة القشور والتأكد من اللون والشكل والإطباق، ثم تثبيتها نهائياً بمواد لاصقة خاصة.</span></li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>لمن يناسب الفينير؟</h2>
-    <ul class="check">
-      <li>من لديه تصبّغات أو اصفرار لا يستجيب لتبييض الأسنان</li>
-      <li>من لديه فراغات بسيطة بين الأسنان الأمامية</li>
-      <li>من لديه أسنان متكسّرة الحواف أو غير متناسقة الشكل</li>
-      <li>من يرغب في تحسين شامل لمظهر ابتسامته في فترة قصيرة نسبياً</li>
-    </ul>
-    <p style="color:var(--muted);font-size:15px;margin-top:10px">يشترط قبل العلاج سلامة الأسنان واللثة؛ فأي تسوّس أو التهاب يُعالج أولاً، ويحدّد الطبيب بعد الفحص ما إذا كان الفينير هو الخيار الأنسب لحالتك.</p>
-  </section>
-
-  <section>
-    <h2>تجربة لافيدا</h2>
-    <div class="why">
-      <div><b>تصميم يليق بك</b><span>ابتسامة تُرسم حول ملامحك أنت، لا قالب واحد للجميع.</span></div>
-      <div><b>اهتمام بالتفاصيل</b><span>من درجة اللون إلى خط الابتسامة، كل تفصيلة مدروسة.</span></div>
-      <div><b>رعاية متكاملة</b><span>قسم طب أسنان ضمن عيادات متخصصة في الجلدية والتجميل بجدة.</span></div>
-      <div><b>أجواء راقية</b><span>تجربة هادئة ومريحة من الاستشارة حتى التركيب النهائي.</span></div>
+  <!-- عناصر تصميم الابتسامة -->
+  <section class="blk" id="design">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M12 19l7-7a4.6 4.6 0 1 0-6.5-6.5L5 13v6h6l1-1Z"/><path d="M14.5 6.5l3 3"/></svg></span>
+      <div><h2>عناصر تصميم الابتسامة الأربعة</h2><p>اضغط على كل عنصر لترى كيف يؤثر في النتيجة</p></div>
+    </div>
+    <div class="xcards rv" id="xCards">
+      <div class="xcard on">
+        <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></span>
+        <div class="no">٠١</div><h3>درجة اللون</h3>
+        <p>تُختار درجة البياض بما يناسب لون بشرتك وبياض عينيك؛ فالأبيض الناصع جداً قد يبدو مصطنعاً على بعض الوجوه، بينما درجة أهدأ تمنح مظهراً طبيعياً فاخراً.</p>
+      </div>
+      <div class="xcard">
+        <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M7 4.5C8.8 3.2 15.2 3.2 17 4.5c1.4 1 1.2 3-.2 3.8-1.2.7-2.6-.4-4.8-.4s-3.6 1.1-4.8.4C5.8 7.5 5.6 5.5 7 4.5Z"/></svg></span>
+        <div class="no">٠٢</div><h3>شكل الأسنان</h3>
+        <p>طول السنّ وعرضه وانحناء حوافه تُرسم بما يوازن ملامحك: أشكال أكثر استدارة تلطّف الوجوه الحادة، وحواف أكثر استقامة تناسب ملامح أخرى.</p>
+      </div>
+      <div class="xcard">
+        <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="1.6" fill="#e6c878"/><circle cx="15" cy="12" r="1.6" fill="#e6c878"/><circle cx="10" cy="17" r="1.6" fill="#e6c878"/></svg></span>
+        <div class="no">٠٣</div><h3>التناسق والاصطفاف</h3>
+        <p>تصحيح بصري للفراغات البسيطة وعدم تساوي الأطوال والالتواءات الخفيفة، ليبدو صفّ الأسنان متناسقاً دون الحاجة إلى تقويم في كثير من الحالات.</p>
+      </div>
+      <div class="xcard">
+        <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M4 14c3 3.4 6.6 5 8 5s5-1.6 8-5"/><path d="M6 9.5C8 8 10 7.4 12 7.4s4 .6 6 2.1"/></svg></span>
+        <div class="no">٠٤</div><h3>خط الابتسامة</h3>
+        <p>انحناء حواف الأسنان العلوية يجب أن يوازي انحناء شفتك السفلية عند الابتسام؛ تفصيلة صغيرة تصنع الفرق بين ابتسامة «مُركَّبة» وابتسامة تبدو وكأنها لك منذ الأصل.</p>
+      </div>
     </div>
   </section>
 
-  <section>
-    <h2>الأسئلة الشائعة</h2>
-    <details>
-      <summary>هل يمكن إزالة الفينير لاحقاً؟</summary>
-      <p>لأن العلاج يتطلب عادةً تحضيراً بسيطاً لمينا السنّ، يُعدّ الفينير إجراءً دائماً؛ فالأسنان ستحتاج دائماً إلى قشور أو ترميم يغطيها. لذلك تُناقش الخطة جيداً في الاستشارة قبل البدء.</p>
-    </details>
-    <details>
-      <summary>كم يدوم الفينير؟</summary>
-      <p>مع العناية اليومية الجيدة وزيارات المتابعة الدورية، يمكن لقشور الفينير أن تخدم لسنوات. وتؤثر عادات مثل قضم الأجسام الصلبة أو صرير الأسنان في عمرها، فيناقشها الطبيب معك.</p>
-    </details>
-    <details>
-      <summary>هل سيبدو الفينير طبيعياً؟</summary>
-      <p>الهدف من تصميم الابتسامة هو نتيجة متناسقة مع ملامحك ولون بشرتك؛ تُختار درجة اللون وشكل الأسنان معك قبل التصنيع، ويمكن تجربة النتيجة قبل التثبيت النهائي.</p>
-    </details>
-    <details>
-      <summary>كم عدد الزيارات التي أحتاجها؟</summary>
-      <p>عادةً ما يتم العلاج خلال زيارتين إلى ثلاث زيارات: استشارة وتصميم، ثم تحضير وقياسات، ثم التركيب النهائي. يوضح لك الطبيب جدول حالتك بدقة في الاستشارة.</p>
-    </details>
+  <!-- منتقي الدرجات -->
+  <section class="blk paper">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8a6d24" stroke-width="1.9" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 9 9c0-1.7-1.3-3-3-3h-2.2a2.3 2.3 0 0 1-1.7-3.8C15.3 4.2 13.8 3 12 3Z"/><circle cx="7.5" cy="11.5" r="1.3" fill="#8a6d24"/><circle cx="11" cy="7.5" r="1.3" fill="#8a6d24"/><circle cx="15.5" cy="15" r="1.3" fill="#8a6d24"/></svg></span>
+      <div><h2>جرّب درجات البياض</h2><p>أداة إرشادية لتقريب الفكرة — الدرجة النهائية تُختار مع الطبيب على أسنانك</p></div>
+    </div>
+    <div class="shades">
+      <div class="shade-stage rv">
+        <svg viewBox="0 0 300 130" width="100%" aria-hidden="true">
+          <defs>
+            <linearGradient id="shadeGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop id="sgTop" offset="0" stop-color="#ffffff"/><stop id="sgBot" offset="1" stop-color="#efe9da"/>
+            </linearGradient>
+          </defs>
+          <g fill="url(#shadeGrad)" stroke="#c9b98f" stroke-width="1.3">
+            <path d="M38 34c9 3 18 6 27 7l-2 30c-.5 6-3.5 9-9 8s-8-4-8-10L38 34Z"/>
+            <path d="M70 43c9 2 18 4 27 5l-1 32c-.3 6-3.5 10-9 9s-9-4-9-11l-8-35Z"/>
+            <path d="M102 49c10 1 19 2 29 2l-1 34c0 6-3.5 10-9 10s-9-3.5-10-10l-9-36Z"/>
+            <path d="M136 51c9 0 19 0 28 0l-9 34c-1 6.5-4.5 10-10 10s-9-4-9-10V51Z"/>
+            <path d="M169 51c10 0 19-1 29-2l-9 36c-1 6.5-4.5 10-10 10s-9-4-9-10l-1-34Z"/>
+            <path d="M203 48c9-1 18-3 27-5l-8 35c0 7-4 10.5-9 11s-8.5-3-9-9l-1-32Z"/>
+            <path d="M235 41c9-1 18-4 27-7l-8 35c0 6-3 9.5-8 10s-8.5-2-9-8l-2-30Z"/>
+          </g>
+        </svg>
+        <div style="color:#e9dfc4;font-weight:700;margin-top:6px" id="shadeName">أبيض طبيعي — A1</div>
+      </div>
+      <div class="rv d1">
+        <div class="shade-btns" id="shadeBtns">
+          <button data-top="#ffffff" data-bot="#f2ecdc" data-name="أبيض ناصع — BL1" data-desc="أفتح الدرجات وأكثرها لفتاً للنظر؛ يناسب من يريد ابتسامة بارزة جداً، وقد يبدو مصطنعاً إن لم يوازن ملامح الوجه."><span class="sw" style="background:#ffffff"></span>BL1 ناصع</button>
+          <button data-top="#ffffff" data-bot="#efe9da" data-name="أبيض مشرق — BL2" data-desc="بياض واضح ومشرق مع لمسة دافئة خفيفة؛ توازن شائع بين الحضور والطبيعية."><span class="sw" style="background:#fdfcf6"></span>BL2 مشرق</button>
+          <button class="on" data-top="#fdfbf4" data-bot="#e9e2cf" data-name="أبيض طبيعي — A1" data-desc="أقرب الدرجات لمظهر الأسنان الطبيعية الصحية؛ خيار من يريد تحسيناً واضحاً دون أن يلاحظ أحد أنك أجريت علاجاً."><span class="sw" style="background:#f7f3e8"></span>A1 طبيعي</button>
+          <button data-top="#f7f1de" data-bot="#e3d7b8" data-name="عاجي دافئ — A2" data-desc="درجة دافئة هادئة تناسب البشرة الدافئة وتمنح ابتسامة ناعمة وراقية دون أي صخب."><span class="sw" style="background:#f3ecd9"></span>A2 عاجي</button>
+        </div>
+        <div class="shade-info" style="margin-top:16px">
+          <h3 id="shadeTitle">أبيض طبيعي — A1</h3>
+          <p id="shadeDesc">أقرب الدرجات لمظهر الأسنان الطبيعية الصحية؛ خيار من يريد تحسيناً واضحاً دون أن يلاحظ أحد أنك أجريت علاجاً.</p>
+        </div>
+        <p style="color:var(--paper-mut);font-size:14px;margin-top:12px">تسميات الدرجات هنا وفق دليل ألوان الأسنان الشائع (VITA) بصورة تقريبية، والدرجة الفعلية تُقاس على أسنانك في العيادة.</p>
+      </div>
+    </div>
   </section>
 
-  <section class="cta">
-    <h2>ابتسامتك تستحق الأفضل</h2>
+  <!-- الخطوات -->
+  <section class="blk" id="steps">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M4 19V5a1 1 0 0 1 1-1h13v16H5a1 1 0 0 1-1-1Z"/><path d="M8 8h6M8 12h6"/></svg></span>
+      <div><h2>خطوات العلاج</h2><p>من أول استشارة حتى الابتسامة النهائية</p></div>
+    </div>
+    <div class="steps" id="stepsBox">
+      <div class="fill" id="stepsFill"></div>
+      <div class="step open">
+        <span class="node">١</span>
+        <div class="card">
+          <button class="hd">الاستشارة وتصميم الابتسامة <span class="dur">الزيارة الأولى</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+          <div class="bd"><div class="bd-in">مناقشة هدفك من العلاج، وفحص الأسنان واللثة، ودراسة <b>عناصر الابتسامة الأربعة</b> على ملامحك: اللون والشكل والتناسق وخط الابتسامة، قبل أي إجراء.</div></div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="node">٢</span>
+        <div class="card">
+          <button class="hd">التحضير وأخذ القياسات <span class="dur">الزيارة الثانية</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+          <div class="bd"><div class="bd-in">تحضير بسيط جداً لسطح الأسنان عند الحاجة، ثم أخذ قياسات دقيقة تُرسَل إلى المختبر لصناعة القشور. قد تُركَّب قشور مؤقتة لحماية الأسنان ريثما تُجهَّز القشور النهائية.</div></div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="node">٣</span>
+        <div class="card">
+          <button class="hd">التجربة والتركيب النهائي <span class="dur">الزيارة الأخيرة</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+          <div class="bd"><div class="bd-in">تجربة القشور والتأكد معك من <b>اللون والشكل والإطباق</b> أمام المرآة، ثم تثبيتها نهائياً بمواد لاصقة خاصة بعد اعتمادك للنتيجة.</div></div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="node">٤</span>
+        <div class="card">
+          <button class="hd">المتابعة والعناية <span class="dur">على المدى الطويل</span><span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+          <div class="bd"><div class="bd-in">زيارة متابعة للتأكد من سلامة القشور واللثة، وإرشادات عناية يومية بسيطة تحافظ على ابتسامتك لسنوات — تجدها ملخّصة في قسم العناية أدناه.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- مقارنة -->
+  <section class="blk paper">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8a6d24" stroke-width="1.9" stroke-linecap="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0Z"/></svg></span>
+      <div><h2>الفينير أم التبييض أم التقويم الشفاف؟</h2><p>ثلاثة حلول لثلاثة أهداف مختلفة</p></div>
+    </div>
+    <div class="cmp-wrap rv">
+      <table class="cmp">
+        <thead><tr><th>وجه المقارنة</th><th class="hot">الفينير</th><th>تبييض الأسنان</th><th>التقويم الشفاف</th></tr></thead>
+        <tbody>
+          <tr><th>يعالج اللون</th><td class="hot"><span class="yes">نعم</span> — يغطي التصبّغات الشديدة أيضاً</td><td><span class="yes">نعم</span> — يفتّح لون الأسنان الطبيعية</td><td>لا</td></tr>
+          <tr><th>يعالج الشكل والفراغات</th><td class="hot"><span class="yes">نعم</span></td><td>لا</td><td>يعالج الاصطفاف لا شكل السنّ نفسه</td></tr>
+          <tr><th>يعالج الاصطفاف</th><td class="hot">حالات بسيطة فقط</td><td>لا</td><td><span class="yes">نعم</span> — هدفه الأساسي</td></tr>
+          <tr><th>المدة التقريبية</th><td class="hot">٢ – ٣ زيارات</td><td>جلسة أو جلسات منزلية</td><td><span class="mid">عدة أشهر</span> عادةً</td></tr>
+          <tr><th>دائم أم مؤقت؟</th><td class="hot">دائم — يحتاج تحضيراً للمينا</td><td>مؤقت — يحتاج إعادة دورية</td><td>دائم بعد التثبيت بالمثبّت</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:var(--paper-mut);font-size:14.5px;margin-top:12px">قد تجمع الخطة المناسبة بين حلّين، مثل تبييض الأسنان المجاورة قبل تركيب الفينير لتوحيد اللون — يحدّد الطبيب ذلك في الاستشارة.</p>
+  </section>
+
+  <!-- لمن يناسب -->
+  <section class="blk" id="fit">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-3.6 4.2-5.5 8-5.5s6.8 1.9 8 5.5"/></svg></span>
+      <div><h2>لمن يناسب الفينير؟</h2><p>ولمن قد لا يكون الخيار الأول</p></div>
+    </div>
+    <div class="duo">
+      <div class="panel good rv">
+        <h3>غالباً يناسبك إذا…</h3>
+        <ul>
+          <li>لديك تصبّغات أو اصفرار لا يستجيب لتبييض الأسنان</li>
+          <li>لديك فراغات بسيطة بين الأسنان الأمامية</li>
+          <li>لديك أسنان متكسّرة الحواف أو غير متناسقة الشكل</li>
+          <li>ترغب في تحسين شامل لمظهر ابتسامتك في فترة قصيرة نسبياً</li>
+        </ul>
+      </div>
+      <div class="panel wait rv d1">
+        <h3>قد يُنصح بحلّ آخر إذا…</h3>
+        <ul>
+          <li>كان عدم الاصطفاف شديداً — فالتقويم أنسب صحياً</li>
+          <li>وُجد تسوّس أو التهاب لثة — يُعالج أولاً قبل أي تجميل</li>
+          <li>كنت تصرّ أسنانك بشدة دون علاج — قد يُنصح بواقٍ ليلي أو خطة مختلفة</li>
+          <li>كانت بنية السنّ ضعيفة جداً — قد يكون التاج الكامل أنسب</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note rv">يشترط قبل العلاج سلامة الأسنان واللثة؛ فأي تسوّس أو التهاب يُعالج أولاً، ويحدّد الطبيب بعد الفحص ما إذا كان الفينير هو الخيار الأنسب لحالتك.</p>
+  </section>
+
+  <!-- العناية -->
+  <section class="blk">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg></span>
+      <div><h2>العناية بالفينير</h2><p>عادات بسيطة تحفظ ابتسامتك لسنوات</p></div>
+    </div>
+    <div class="care">
+      <div class="cell rv"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M6 3v7M6 3c-1.5 0-2 1-2 2.5S4.5 8 6 8M6 3c1.5 0 2 1 2 2.5S7.5 8 6 8M6 10v11M18 3c-2 0-3 2.2-3 5 0 2.3 1 3.5 3 3.5V21"/></svg></span><b>تنظيف لطيف يومي</b><span>فرشاة ناعمة ومعجون غير كاشط وخيط أسنان — الفينير يُعامل كأسنانك الطبيعية تماماً.</span></div>
+      <div class="cell rv d1"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.5l13 13"/></svg></span><b>لا تقضم الصلب</b><span>تجنّب قضم الثلج والمكسّرات القاسية وفتح العبوات بالأسنان؛ فالقشرة قوية لكنها ليست أداة.</span></div>
+      <div class="cell rv d2"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg></span><b>واقٍ ليلي عند الصرير</b><span>إن كنت تصرّ أسنانك أثناء النوم، فالواقي الليلي يحمي القشور من الضغط الزائد.</span></div>
+      <div class="cell rv"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M4 15c2.5 2.2 5.4 3.2 8 3.2s5.5-1 8-3.2"/><path d="M7 9h.01M12 7.5h.01M17 9h.01"/></svg></span><b>انتبه للملوّنات</b><span>البورسلين مقاوم للتصبّغ، لكن الإفراط في القهوة والشاي الداكن يؤثر في الأسنان الطبيعية المجاورة ويُحدث فرق لون.</span></div>
+      <div class="cell rv d1"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span><b>متابعة دورية</b><span>زيارات فحص منتظمة للتأكد من سلامة القشور واللثة حولها وتنظيف احترافي عند الحاجة.</span></div>
+      <div class="cell rv d2"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><path d="M12 3l2.1 4.9 5.3.5-3.9 3.6 1.1 5.2L12 14.5 7.4 17.2 8.5 12 4.6 8.4l5.3-.5L12 3Z"/></svg></span><b>رياضة بواقٍ واقي</b><span>عند ممارسة رياضات الاحتكاك، يحمي واقي الفم أسنانك وقشورك من الصدمات.</span></div>
+    </div>
+  </section>
+
+  <!-- مانيفيستو -->
+  <div class="manifesto rv">
+    <p class="fr" data-focus>الابتسامة الفاخرة حقاً لا تصرخ بأنها صُنعت — بل تبدو وكأنها كانت دائماً لك.</p>
+    <small>لافيدا — قسم طب الأسنان، جدة</small>
+  </div>
+
+  <!-- الأسئلة -->
+  <section class="blk" id="faq">
+    <div class="shead rv">
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 0 1 12 7.8c1.4 0 2.5 1 2.5 2.2 0 1.7-2.3 2-2.3 3.5"/><circle cx="12.2" cy="17" r=".4" fill="#e6c878"/></svg></span>
+      <div><h2>الأسئلة الشائعة</h2><p>قبل أن تحجز استشارتك</p></div>
+    </div>
+    <div class="faq">
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>هل يمكن إزالة الفينير لاحقاً؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">لأن العلاج يتطلب عادةً تحضيراً بسيطاً لمينا السنّ، يُعدّ الفينير إجراءً دائماً؛ فالأسنان ستحتاج دائماً إلى قشور أو ترميم يغطيها. لذلك تُناقش الخطة جيداً في الاستشارة قبل البدء.</div></div></div>
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>كم يدوم الفينير؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">مع العناية اليومية الجيدة وزيارات المتابعة الدورية، يمكن لقشور الفينير أن تخدم لسنوات. وتؤثر عادات مثل قضم الأجسام الصلبة أو صرير الأسنان في عمرها، فيناقشها الطبيب معك.</div></div></div>
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>هل سيبدو الفينير طبيعياً؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">الهدف من تصميم الابتسامة هو نتيجة متناسقة مع ملامحك ولون بشرتك؛ تُختار درجة اللون وشكل الأسنان معك قبل التصنيع، ويمكن تجربة النتيجة قبل التثبيت النهائي.</div></div></div>
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>كم عدد الزيارات التي أحتاجها؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">عادةً ما يتم العلاج خلال زيارتين إلى ثلاث زيارات: استشارة وتصميم، ثم تحضير وقياسات، ثم التركيب النهائي. يوضح لك الطبيب جدول حالتك بدقة في الاستشارة.</div></div></div>
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>ما الفرق بين الفينير واللومينير؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">اللومينير قشور بورسلين فائقة الرقة تُركَّب غالباً دون بردٍ يُذكر للمينا، لكنها تناسب حالات مختارة فقط؛ أما الفينير التقليدي فيمنح تحكماً أكبر في اللون والشكل. يقارن الطبيب بينهما لحالتك في الاستشارة.</div></div></div>
+      <div class="fq rv"><button class="hd"><span class="qm">؟</span>هل يؤلم تركيب الفينير؟<span class="arw"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></button><div class="bd"><div class="bd-in">التحضير بسيط وسطحي، ويُستخدم التخدير الموضعي عند الحاجة. قد يشعر بعض المرضى بحساسية مؤقتة للأطعمة الساخنة والباردة تزول عادةً خلال أيام من التركيب.</div></div></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta rv">
+    <h2>ابتسامتك تستحق <span>الأفضل</span></h2>
     <p>احجز استشارتك في قسم طب الأسنان بعيادات لافيدا، وناقش مع الطبيب تصميم الابتسامة المناسب لك.</p>
     <a class="btn" href="https://wa.me/966546473333?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D9%86%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D9%88%D8%A7%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D8%A9%20%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9.">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-      تحدث معنا على واتساب
-    </a>
-  </section>
+      تحدث معنا على واتساب</a>
+  </div>
 
+  <!-- فوتر -->
   <footer>
-    عيادات لافيدا — حي الزهراء، جدة، المملكة العربية السعودية<br>
-    صفحة نموذجية للعرض — ليست الموقع الرسمي للعيادة
+    <div class="cols">
+      <div>
+        <h4>عيادات لافيدا — LAVIDA</h4>
+        <p>عيادات متخصصة في الجلدية والتجميل بجدة، تضم قسماً لطب الأسنان يقدّم فينير الأسنان وتصميم الابتسامة بعناية فائقة بالتفاصيل.</p>
+        <span class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#e6c878" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> حي الزهراء — جدة، المملكة العربية السعودية</span>
+      </div>
+      <div>
+        <h4>قسم طب الأسنان</h4>
+        <a href="#what">فينير الأسنان</a>
+        <a href="#design">تصميم الابتسامة</a>
+        <a href="#steps">خطوات العلاج</a>
+        <a href="#fit">لمن يناسب الفينير؟</a>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="https://wa.me/966546473333">حجز عبر واتساب</a>
+        <a href="#what">أنواع الفينير</a>
+      </div>
+    </div>
+    <div class="wm" aria-hidden="true">LAVIDA</div>
+    <div class="demo">صفحة نموذجية للعرض — ليست الموقع الرسمي للعيادة</div>
   </footer>
 
 </div>
 
 <div class="sticky">
   <a href="https://wa.me/966546473333?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D9%8A%D9%86%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20%D9%88%D8%A7%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D8%A9%20%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF%20%D9%88%D8%AD%D8%AC%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9.">
-    <svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
-    احجز عبر واتساب
-  </a>
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.2.7 1.2 1.6 2.1 2.8 2.8.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+    احجز عبر واتساب</a>
 </div>
 
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    stepProgress();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  /* ابتسامة الهيرو */
+  var sb = document.getElementById('smileBox');
+  if(sb){ new IntersectionObserver(function(es, o){ es.forEach(function(e){ if(e.isIntersecting){ sb.classList.add('go'); o.disconnect(); } }); }, {threshold:.3}).observe(sb); }
+
+  /* عدّادات */
+  var arDigits = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function toAr(n){ return String(n).replace(/\d/g, function(d){ return arDigits[d]; }); }
+  var cio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      var el = e.target, target = +el.getAttribute('data-count'); cio.unobserve(el);
+      if(reduce){ el.textContent = toAr(target); return; }
+      var t0 = null;
+      function tick(t){
+        if(!t0) t0 = t;
+        var p = Math.min((t - t0) / 1300, 1);
+        el.textContent = toAr(Math.round(target * (1 - Math.pow(1 - p, 3))));
+        if(p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }, {threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  /* أكورديون */
+  function accordion(scope, itemSel){
+    document.querySelectorAll(scope + ' ' + itemSel).forEach(function(item){
+      var hd = item.querySelector('.hd'), bd = item.querySelector('.bd');
+      if(item.classList.contains('open')) bd.style.maxHeight = bd.scrollHeight + 'px';
+      hd.addEventListener('click', function(){
+        var open = item.classList.toggle('open');
+        bd.style.maxHeight = open ? bd.scrollHeight + 'px' : '0px';
+      });
+    });
+  }
+  accordion('#stepsBox', '.step');
+  accordion('.faq', '.fq');
+
+  /* مسار الخطوات */
+  var stepsBox = document.getElementById('stepsBox'), fill = document.getElementById('stepsFill');
+  function stepProgress(){
+    if(!stepsBox) return;
+    var r = stepsBox.getBoundingClientRect(), vh = window.innerHeight;
+    var total = r.height - 28;
+    var done = Math.min(Math.max(vh * .72 - r.top - 14, 0), total);
+    fill.style.height = done + 'px';
+    stepsBox.querySelectorAll('.step').forEach(function(s){
+      s.classList.toggle('lit', s.getBoundingClientRect().top < vh * .72);
+    });
+  }
+
+  /* تبّات الأنواع */
+  document.querySelectorAll('.tabs button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tabs button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      ['t-porc','t-lum','t-comp'].forEach(function(id){
+        document.getElementById(id).hidden = id !== btn.getAttribute('data-pane');
+      });
+    });
+  });
+
+  /* كروت ممتدة */
+  document.querySelectorAll('#xCards .xcard').forEach(function(card){
+    card.addEventListener('click', function(){
+      document.querySelectorAll('#xCards .xcard').forEach(function(c){ c.classList.remove('on'); });
+      card.classList.add('on');
+    });
+  });
+
+  /* منتقي الدرجات */
+  var sgTop = document.getElementById('sgTop'), sgBot = document.getElementById('sgBot'),
+      sName = document.getElementById('shadeName'), sTitle = document.getElementById('shadeTitle'), sDesc = document.getElementById('shadeDesc');
+  document.querySelectorAll('#shadeBtns button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#shadeBtns button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      sgTop.setAttribute('stop-color', btn.getAttribute('data-top'));
+      sgBot.setAttribute('stop-color', btn.getAttribute('data-bot'));
+      sName.textContent = btn.getAttribute('data-name');
+      sTitle.textContent = btn.getAttribute('data-name');
+      sDesc.textContent = btn.getAttribute('data-desc');
+    });
+  });
+
+  /* تركيز الجملة */
+  document.querySelectorAll('[data-focus]').forEach(function(el){
+    var words = el.textContent.trim().split(/\s+/);
+    el.innerHTML = words.map(function(w){ return '<span class="w">' + w + '</span>'; }).join(' ');
+    var spans = el.querySelectorAll('.w');
+    var fio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        fio.unobserve(el);
+        if(reduce){ spans.forEach(function(s){ s.classList.add('on'); }); return; }
+        spans.forEach(function(s, i){ setTimeout(function(){ s.classList.add('on'); }, i * 110); });
+      });
+    }, {threshold:.5});
+    fio.observe(el);
+  });
+
+  onScroll();
+})();
+</script>
 </body>
 </html>
