@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مشخصات خودرو | AG CARS اربیل‌گذر</title>
+<meta name="description" content="مشخصات کامل خودروهای نمایشگاه AG CARS در اربیل؛ کارشناسی پیش از خرید و تحویل در ایران. قیمت با تماس.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0b; --bg2:#101013; --card:#151519; --card2:#1a1a20;
+  --line:rgba(255,255,255,.09); --gold:#c9a24b; --gold2:#e8cb7d; --gold-dim:rgba(201,162,75,.16);
+  --text:#f5f3ee; --silver:#c7c9cf; --muted:#8f9299; --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;overflow-x:hidden;line-height:1.8}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:fixed;inset:0 0 auto 0;z-index:60;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(10,10,11,.62);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:26px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-mark{width:46px;height:46px;border:1.5px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-weight:900;font-size:1.15rem;color:var(--gold);background:linear-gradient(145deg,rgba(201,162,75,.22),rgba(201,162,75,.04));letter-spacing:1px}
+.logo-txt{line-height:1.25}
+.logo-txt b{display:block;font-size:1.02rem;letter-spacing:2.5px}
+.logo-txt span{font-size:.72rem;color:var(--muted)}
+nav.main{display:flex;gap:26px;margin-inline-start:auto;font-size:.93rem;color:var(--silver)}
+nav.main a{transition:color .25s}
+nav.main a:hover{color:var(--gold2)}
+.head-shop{display:none;margin-inline-start:auto;font-weight:700;font-size:.92rem;color:var(--gold2);border:1px solid rgba(201,162,75,.5);border-radius:999px;padding:7px 18px;white-space:nowrap}
+.subnav{position:fixed;top:72px;inset-inline:0;z-index:59;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.subnav-in{display:flex;gap:6px;align-items:center;height:44px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.subnav-in::-webkit-scrollbar{display:none}
+.subnav a{padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--silver);white-space:nowrap;transition:.25s}
+.subnav a:hover{color:var(--gold2);background:rgba(201,162,75,.1)}
+.subnav a.on{color:#171205;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:12px 26px;font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent;cursor:pointer}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#a37f2e);color:#171205;box-shadow:0 8px 28px rgba(201,162,75,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.38)}
+.btn-sm{padding:9px 20px;font-size:.88rem}
+header .btn{flex-shrink:0}
+@media(max-width:900px){nav.main{display:none}.head-shop{display:inline-block}}
+/* page head */
+.page-head{padding:200px 0 40px;position:relative;overflow:hidden}
+.page-head::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 80% 0%,rgba(201,162,75,.13),transparent 60%)}
+.page-head .kicker{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.5px}
+.page-head h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:900;margin:6px 0 10px}
+.page-head p{color:var(--silver);max-width:640px}
+.page-head .wrap{position:relative}
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;padding:8px 0 30px;position:sticky;top:116px;z-index:40;background:rgba(10,10,11,.85);backdrop-filter:blur(12px)}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--silver);border-radius:999px;padding:9px 22px;font-family:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:.25s}
+.chip:hover{border-color:rgba(201,162,75,.6);color:var(--gold2)}
+.chip.active{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;border-color:transparent;box-shadow:0 6px 20px rgba(201,162,75,.3)}
+.count-line{color:var(--muted);font-size:.88rem;padding-bottom:18px}
+.count-line b{color:var(--gold2)}
+/* cars */
+.cars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:30px}
+.car{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s,opacity .4s}
+.car:hover{transform:translateY(-6px);border-color:rgba(201,162,75,.55);box-shadow:0 26px 54px rgba(0,0,0,.5)}
+.car.hide{display:none}
+.car-media{position:relative;aspect-ratio:4/2.9;overflow:hidden}
+a.car-media{display:block;color:inherit}
+.car-body h3 a{transition:color .25s}
+.car-body h3 a:hover{color:var(--gold2)}
+.wa-btn svg{flex-shrink:0}
+.car-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.car:hover .car-media img{transform:scale(1.08)}
+.car-media::after{content:"";position:absolute;inset:auto 0 0 0;height:58%;background:linear-gradient(180deg,transparent,rgba(5,5,6,.88))}
+.badge{position:absolute;top:14px;inset-inline-start:14px;z-index:2;font-size:.74rem;font-weight:700;padding:5px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.b-avail{background:rgba(201,162,75,.92);color:#171205}
+.b-way{background:rgba(16,18,24,.72);color:#dfe5ee;border:1px solid rgba(255,255,255,.35)}
+.b-sold{background:rgba(16,16,18,.72);color:var(--gold2);border:1px solid rgba(201,162,75,.6)}
+.specs{position:absolute;z-index:2;bottom:0;inset-inline:0;display:flex;justify-content:space-between;gap:6px;padding:10px 14px;direction:ltr}
+.specs div{text-align:center;flex:1;min-width:0}
+.specs small{display:block;font-size:.56rem;letter-spacing:1.6px;color:rgba(255,255,255,.62);font-weight:500}
+.specs b{font-size:.74rem;letter-spacing:.4px;color:#fff;font-weight:700;white-space:nowrap}
+.car-body{padding:18px 20px 20px}
+.car-body h3{font-size:1.06rem;font-weight:800;margin-bottom:14px}
+.car-ctas{display:flex;gap:9px}
+.wa-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:rgba(34,193,94,.14);border:1px solid rgba(34,193,94,.45);color:#4be381;border-radius:12px;padding:10px;font-weight:700;font-size:.9rem;transition:.25s}
+.wa-btn:hover{background:rgba(34,193,94,.24);transform:translateY(-2px)}
+.icon-btn{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:var(--card2);color:var(--gold2);transition:.25s;flex-shrink:0}
+.icon-btn:hover{border-color:var(--gold);background:var(--gold-dim);transform:translateY(-2px)}
+.empty-msg{display:none;text-align:center;color:var(--muted);padding:40px 0 70px;font-size:1rem}
+@media(max-width:980px){.cars-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cars-grid{grid-template-columns:1fr}}
+/* bottom cta */
+.bottom-cta{margin:26px 0 90px;background:linear-gradient(150deg,var(--card2),var(--card));border:1px solid rgba(201,162,75,.35);border-radius:24px;padding:38px 34px;text-align:center;position:relative;overflow:hidden}
+.bottom-cta::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 220px at 50% 0%,rgba(201,162,75,.14),transparent 65%)}
+.bottom-cta h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;position:relative}
+.bottom-cta p{color:var(--silver);margin:8px 0 22px;position:relative}
+.bottom-cta .btn{position:relative}
+footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
+.foot-in{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.86rem}
+.foot-in a{color:var(--silver)}
+.foot-in a:hover{color:var(--gold2)}
+.wa-float{position:fixed;bottom:22px;inset-inline-start:22px;z-index:70;width:56px;height:56px;border-radius:50%;background:#22c15e;display:grid;place-items:center;color:#fff;box-shadow:0 12px 30px rgba(34,193,94,.4);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+
+/* car detail */
+.car-detail{padding-top:168px;padding-bottom:90px}
+.back-link{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-weight:700;margin-bottom:22px;min-height:44px;padding:6px 4px}
+.back-link:hover{text-decoration:underline}
+.cd-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:start}
+.cd-media{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.cd-media img{width:100%;aspect-ratio:4/2.9;object-fit:cover}
+.cd-info h1{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:900;margin-bottom:18px;line-height:1.4}
+.cd-specs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;direction:ltr;margin-bottom:20px}
+.cd-specs div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.cd-specs small{display:block;font-size:.58rem;letter-spacing:1.8px;color:var(--muted);font-weight:500}
+.cd-specs b{font-size:.92rem;white-space:nowrap}
+.cd-desc{color:var(--silver);line-height:2;margin-bottom:26px}
+.cd-ctas{display:flex;flex-wrap:wrap;gap:11px}
+.cd-ctas .btn{min-height:48px;justify-content:center}
+.btn-wa{background:rgba(34,193,94,.14);border:1px solid rgba(34,193,94,.5);color:#4be381}
+.btn-wa:hover{background:rgba(34,193,94,.24);transform:translateY(-2px)}
+.share-ok{color:#7fe6a8;margin-top:14px;font-size:.9rem}
+.car-missing{padding-top:210px;padding-bottom:130px;text-align:center}
+.car-missing h1{font-size:1.8rem;font-weight:800;margin-bottom:10px}
+.car-missing p{color:var(--silver);margin-bottom:26px}
+@media(max-width:900px){.cd-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.cd-specs{grid-template-columns:repeat(2,1fr)}.cd-ctas .btn{flex:1 1 42%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">AG</span>
+      <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html#services">خدمات</a>
+      <a href="shop.html">نمایشگاه</a>
+      <a href="index.html#order">ثبت سفارش</a>
+      <a href="index.html#profile">پروفایل مشتریان</a>
+      <a href="index.html#delivered">تحویل‌ها</a>
+      <a href="index.html#contact">تماس</a>
+    </nav>
+    <a class="head-shop" href="index.html">خانه</a>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap subnav-in">
+    <a href="index.html#services">خدمات</a>
+    <a href="shop.html" class="on">نمایشگاه</a>
+    <a href="index.html#order">ثبت سفارش</a>
+    <a href="index.html#profile">پروفایل مشتریان</a>
+    <a href="index.html#contact">تماس</a>
+  </div>
+</div>
+
+<main class="car-detail wrap" id="carDetail" hidden>
+  <a class="back-link" href="shop.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg> بازگشت به نمایشگاه</a>
+  <div class="cd-grid">
+    <div class="cd-media"><img id="cdImg" src="" alt=""><span class="badge" id="cdBadge"></span></div>
+    <div class="cd-info">
+      <h1 id="cdName"></h1>
+      <div class="cd-specs" id="cdSpecs"></div>
+      <p class="cd-desc" id="cdDesc"></p>
+      <div class="cd-ctas">
+        <a class="btn btn-gold" id="cdOrder" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> ثبت سفارش این خودرو</a>
+        <a class="btn btn-wa" id="cdWa" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg> واتساپ</a>
+        <a class="btn btn-ghost" id="cdTel" href="tel:+9647518685183"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg> تماس</a>
+        <button class="btn btn-ghost" id="cdShare" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg> اشتراک‌گذاری</button>
+      </div>
+      <p class="share-ok" id="shareOk" hidden>لینک این خودرو کپی شد ✓</p>
+    </div>
+  </div>
+</main>
+<div class="wrap car-missing" id="carMissing" hidden>
+  <h1>این خودرو پیدا نشد</h1>
+  <p>ممکن است از موجودی نمایشگاه خارج شده باشد.</p>
+  <a class="btn btn-gold" href="shop.html">مشاهدهٔ نمایشگاه</a>
+</div>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><a href="index.html">AG CARS | اربیل‌گذر</a> — از انتخاب در اربیل تا تحویل در ایران</span>
+    <span>تهران: <a class="ltr" href="tel:+989121132334">0912 113 23 34</a> · اربیل: <a class="ltr" href="tel:+9647518685183">+964 751 868 5183</a> · <a class="ltr" href="tel:+9647507702677">+964 750 770 2677</a></span>
+    <span>صفحهٔ نمایشی — نسخهٔ دمو</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ">
+  <svg width="27" height="27" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
+</a>
+
+<script src="cars-data.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const slug = new URLSearchParams(location.search).get('car');
+const car = slug ? carBySlug(slug) : null;
+if (car) {
+  document.title = car.name + ' ' + car.year + ' | AG CARS اربیل‌گذر';
+  $('cdImg').src = car.img;
+  $('cdImg').alt = car.alt;
+  const badge = $('cdBadge');
+  badge.className = 'badge ' + car.badge;
+  badge.textContent = car.statusFa;
+  $('cdName').textContent = car.name + ' — مدل ' + car.year;
+  $('cdSpecs').innerHTML = [['MODEL', car.model], ['YEAR', car.year], ['ENGINE', car.engine], ['KM', car.km]]
+    .map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('');
+  $('cdDesc').textContent = car.desc;
+  $('cdOrder').href = 'index.html?car=' + car.slug + '#order';
+  $('cdWa').href = 'https://wa.me/9647518685183?text=' + encodeURIComponent('سلام، دربارهٔ خودروی ' + carFullName(car) + ' از نمایشگاه AG CARS سؤال دارم.');
+  $('carDetail').hidden = false;
+  $('cdShare').addEventListener('click', async () => {
+    const url = location.href;
+    try { await navigator.clipboard.writeText(url); }
+    catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    $('shareOk').hidden = false;
+    setTimeout(() => { $('shareOk').hidden = true; }, 3000);
+  });
+} else {
+  $('carMissing').hidden = false;
+}
+</script>
+</body>
+</html>
