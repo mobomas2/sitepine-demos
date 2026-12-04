@@ -114,10 +114,10 @@ section{scroll-margin-top:128px}
 .b-avail{background:rgba(201,162,75,.92);color:#171205}
 .b-way{background:rgba(16,18,24,.72);color:#dfe5ee;border:1px solid rgba(255,255,255,.35)}
 .b-sold{background:rgba(16,16,18,.72);color:var(--gold2);border:1px solid rgba(201,162,75,.6)}
-.specs{position:absolute;z-index:2;bottom:0;inset-inline:0;display:flex;justify-content:space-between;gap:6px;padding:10px 14px;direction:ltr}
+.specs{position:absolute;z-index:2;bottom:0;inset-inline:0;display:flex;justify-content:space-between;gap:6px;padding:10px 14px}
 .specs div{text-align:center;flex:1;min-width:0}
 .specs small{display:block;font-size:.56rem;letter-spacing:1.6px;color:rgba(255,255,255,.62);font-weight:500}
-.specs b{font-size:.74rem;letter-spacing:.4px;color:#fff;font-weight:700;white-space:nowrap}
+.specs b{font-size:.72rem;color:#fff;font-weight:700;white-space:normal;line-height:1.35}
 .car-body{padding:18px 20px 20px;display:flex;align-items:center;gap:12px}
 .car-body h3{font-size:1.06rem;font-weight:800;flex:1;line-height:1.5}
 .car-ctas{display:flex;gap:8px}
@@ -275,7 +275,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
   <div class="wrap header-in">
     <a class="logo" href="index.html">
       <span class="logo-mark">AG</span>
-      <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+      <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | اربیل × ایران</span></span>
     </a>
     <nav class="main">
       <a href="#services">خدمات</a>
@@ -405,45 +405,9 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
       <h2>نمایشگاه — خودروهای منتخب اربیل</h2>
       <p>بخشی از موجودی فعلی نمایشگاه؛ قیمت هر خودرو روز و با تماس اعلام می‌شود.</p>
     </div>
-    <div class="cars-grid">
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=mercedes-amg-gt-2022"><img src="media/car-amg.jpg" alt="Mercedes-AMG GT" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>AMG GT</b></div><div><small>YEAR</small><b>2022</b></div><div><small>ENGINE</small><b>V8 4.0L</b></div><div><small>KM</small><b>18,500</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=mercedes-amg-gt-2022">مرسدس AMG GT</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=range-rover-sport-2020"><img src="media/car-rr.jpg" alt="Range Rover Sport" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>RR SPORT</b></div><div><small>YEAR</small><b>2020</b></div><div><small>ENGINE</small><b>V6 3.0L</b></div><div><small>KM</small><b>41,300</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=range-rover-sport-2020">رنجروور اسپرت</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=dodge-charger-2021"><img src="media/car-charger.jpg" alt="Dodge Charger" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>CHARGER</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>V8 5.7L</b></div><div><small>KM</small><b>32,000</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=dodge-charger-2021">داج چارجر</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=toyota-land-cruiser-2021"><img src="media/car-lc.jpg" alt="Toyota Land Cruiser" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>LAND CRUISER</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>V8 5.7L</b></div><div><small>KM</small><b>38,900</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=toyota-land-cruiser-2021">تویوتا لندکروزر</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=lexus-es-350-2023"><img src="media/car-lexus.jpg" alt="Lexus ES" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>ES 350</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>V6 3.5L</b></div><div><small>KM</small><b>11,700</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=lexus-es-350-2023">لکسوس ES</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=bmw-m4-2023"><img src="media/car-bmw.jpg" alt="BMW M4" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
-          <div class="specs"><div><small>MODEL</small><b>M4</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>I6 3.0L</b></div><div><small>KM</small><b>9,800</b></div></div>
-        </a>
-        <div class="car-body"><h3><a href="car.html?car=bmw-m4-2023">بی‌ام‌و M4</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div></div>
-      </article>
-    </div>
-    <div class="center-btn reveal"><a class="btn btn-gold" href="shop.html">ورود به نمایشگاه — همهٔ خودروها</a></div>
+    <div class="cars-grid" id="homeGrid"></div>
+    
+<div class="center-btn reveal"><a class="btn btn-gold" href="shop.html">ورود به نمایشگاه — همهٔ خودروها</a></div>
   </div>
 </section>
 
@@ -494,7 +458,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
       </div>
       <button class="btn btn-gold of-submit" type="submit"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> ثبت سفارش و ارسال در واتساپ</button>
       <p class="of-under">با فشردن این دکمه، پیام آماده در واتساپ باز می‌شود و سفارش‌تان هم‌زمان در سیستم ثبت می‌گردد.</p>
-      <p class="of-demo">نسخهٔ نمایشی — در نسخهٔ نهایی فرم مستقیم در CRM وردپرس ثبت می‌شود</p>
+      <p class="of-demo">نسخهٔ نمایشی — در نسخهٔ نهایی، فرم مستقیم در پنل مدیریت مشتریان ثبت می‌شود</p>
     </form>
     <div id="orderSuccess" class="order-success" hidden>
       <div class="ok-ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
@@ -570,7 +534,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
       <figure class="dlv reveal"><img src="media/car-charger2.jpg" alt="داج چارجر تحویل‌شده" loading="lazy"><span class="tag">تحویل شد</span><figcaption class="cap"><b>داج چارجر ۲۰۲۰</b><span>تحویل در تهران</span></figcaption></figure>
       <figure class="dlv reveal"><img src="media/car-lc-desert.jpg" alt="تویوتا لندکروزر تحویل‌شده" loading="lazy"><span class="tag">تحویل شد</span><figcaption class="cap"><b>تویوتا لندکروزر ۲۰۲۰</b><span>تحویل در تهران</span></figcaption></figure>
       <figure class="dlv reveal"><img src="media/car-rr-delivered.jpg" alt="رنجروور تحویل‌شده" loading="lazy"><span class="tag">تحویل شد</span><figcaption class="cap"><b>رنجروور ۲۰۱۹</b><span>تحویل در ایران</span></figcaption></figure>
-      <figure class="dlv reveal"><img src="media/car-lexus-delivered.jpg" alt="لکسوس تحویل‌شده" loading="lazy"><span class="tag">تحویل شد</span><figcaption class="cap"><b>لکسوس IS ۲۰۲۲</b><span>تحویل در ایران</span></figcaption></figure>
+      <figure class="dlv reveal"><img src="media/car-lexus-delivered.jpg" alt="لکسوس تحویل‌شده" loading="lazy"><span class="tag">تحویل شد</span><figcaption class="cap"><b>لکسوس آی‌اس ۲۰۲۲</b><span>تحویل در ایران</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -610,10 +574,10 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
       <div>
         <a class="logo" href="index.html" style="margin-bottom:16px">
           <span class="logo-mark">AG</span>
-          <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+          <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | اربیل × ایران</span></span>
         </a>
         <p>کارگزاری تخصصی خودروهای گذرموقت؛ از انتخاب در اربیل تا تحویل در ایران، با کارشناسی پیش از خرید، پروفایل شفاف مشتری و تمدید و پیگیری.</p>
-        <p style="margin-top:12px">بنیان‌گذار: <b style="color:var(--gold2)">طناز آگاهی</b> <span class="ltr" style="color:var(--muted)">TANAZ AGAHI</span></p>
+        <p style="margin-top:12px">بنیان‌گذار: <b style="color:var(--gold2)">طناز آگاهی</b></p>
         <p style="margin-top:8px">نمایشگاه: اربیل، خیابان ۴۰ متری نمایشگاه‌ها<br>مشاورهٔ حضوری: تهران، ولنجک</p>
       </div>
       <div>
@@ -672,8 +636,26 @@ addEventListener('scroll', () => {
        reads and merges it. In the final WordPress build this write goes
        directly into the AG CRM (ag_customer post) — see tech review. */
 const AG_WA = '9647518685183';
+/* Homepage inventory preview — selected real cars (round 4) */
+const PHONE_SVG = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>';
+const WA_SVG = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>';
+function homeSpecStrip(c) {
+  const items = [['مدل', c.modelFa], ['سال ساخت', c.yearFa], ['موتور', c.engine], ['کارکرد', c.kmFa]].filter(([, v]) => v);
+  return '<div class="specs">' + items.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join('') + '</div>';
+}
+const homeGrid = document.getElementById('homeGrid');
+if (homeGrid) {
+  homeGrid.innerHTML = [1, 35, 36, 4, 5, 7].map(n => CARS.find(c => c.n === n)).filter(Boolean).map(c => `
+      <article class="car reveal">
+        <a class="car-media" href="car.html?car=${c.slug}"><img src="${c.img}" alt="${c.name}" loading="lazy"><span class="badge ${c.badge}">${c.statusFa}</span>
+          ${homeSpecStrip(c)}
+        </a>
+        <div class="car-body"><h3><a href="car.html?car=${c.slug}">${c.name}</a></h3><div class="car-ctas"><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس">${PHONE_SVG}</a><a class="icon-btn wa" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener" aria-label="واتساپ">${WA_SVG}</a></div></div>
+      </article>`).join('');
+  homeGrid.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
 const carSel = document.getElementById('of-car');
-carSel.innerHTML = CARS.map(c => `<option value="${c.slug}">${c.name} — ${c.year}</option>`).join('')
+carSel.innerHTML = CARS.map(c => `<option value="${c.slug}">${c.name}${c.year ? ' — ' + c.yearFa : ''}</option>`).join('')
   + '<option value="other">خودروی دیگر — برایم پیدا کنید</option>';
 const preCar = new URLSearchParams(location.search).get('car');
 if (preCar && carBySlug(preCar)) {
