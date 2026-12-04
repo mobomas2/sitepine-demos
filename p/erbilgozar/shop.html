@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نمایشگاه خودرو | GZ CARS اربیل‌گذر</title>
-<meta name="description" content="موجودی نمایشگاه GZ CARS در اربیل؛ خودروهای گذرموقت با کارشناسی پیش از خرید و تحویل در ایران. قیمت با تماس.">
+<title>نمایشگاه خودرو | AZ CARS اربیل‌گذر</title>
+<meta name="description" content="موجودی نمایشگاه AZ CARS در اربیل؛ خودروهای گذرموقت با کارشناسی پیش از خرید و تحویل در ایران. قیمت با تماس.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
@@ -31,22 +31,29 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;backdrop-filter:blur(16px);-we
 nav.main{display:flex;gap:26px;margin-inline-start:auto;font-size:.93rem;color:var(--silver)}
 nav.main a{transition:color .25s}
 nav.main a:hover{color:var(--gold2)}
+.head-shop{display:none;margin-inline-start:auto;font-weight:700;font-size:.92rem;color:var(--gold2);border:1px solid rgba(201,162,75,.5);border-radius:999px;padding:7px 18px;white-space:nowrap}
+.subnav{position:fixed;top:72px;inset-inline:0;z-index:59;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.subnav-in{display:flex;gap:6px;align-items:center;height:44px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.subnav-in::-webkit-scrollbar{display:none}
+.subnav a{padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--silver);white-space:nowrap;transition:.25s}
+.subnav a:hover{color:var(--gold2);background:rgba(201,162,75,.1)}
+.subnav a.on{color:#171205;background:linear-gradient(135deg,var(--gold2),var(--gold))}
 .btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:12px 26px;font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent;cursor:pointer}
 .btn:active{transform:scale(.97)}
 .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#a37f2e);color:#171205;box-shadow:0 8px 28px rgba(201,162,75,.28)}
 .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.38)}
 .btn-sm{padding:9px 20px;font-size:.88rem}
 header .btn{flex-shrink:0}
-@media(max-width:900px){nav.main{display:none}}
+@media(max-width:900px){nav.main{display:none}.head-shop{display:inline-block}}
 /* page head */
-.page-head{padding:158px 0 40px;position:relative;overflow:hidden}
+.page-head{padding:200px 0 40px;position:relative;overflow:hidden}
 .page-head::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 80% 0%,rgba(201,162,75,.13),transparent 60%)}
 .page-head .kicker{color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.5px}
 .page-head h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:900;margin:6px 0 10px}
 .page-head p{color:var(--silver);max-width:640px}
 .page-head .wrap{position:relative}
 /* filters */
-.filters{display:flex;gap:10px;flex-wrap:wrap;padding:8px 0 30px;position:sticky;top:72px;z-index:40;background:rgba(10,10,11,.85);backdrop-filter:blur(12px)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;padding:8px 0 30px;position:sticky;top:116px;z-index:40;background:rgba(10,10,11,.85);backdrop-filter:blur(12px)}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--silver);border-radius:999px;padding:9px 22px;font-family:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:.25s}
 .chip:hover{border-color:rgba(201,162,75,.6);color:var(--gold2)}
 .chip.active{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;border-color:transparent;box-shadow:0 6px 20px rgba(201,162,75,.3)}
@@ -98,24 +105,34 @@ footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
 <header>
   <div class="wrap header-in">
     <a class="logo" href="index.html">
-      <span class="logo-mark">GZ</span>
-      <span class="logo-txt"><b class="ltr">GZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+      <span class="logo-mark">AZ</span>
+      <span class="logo-txt"><b class="ltr">AZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
     </a>
     <nav class="main">
       <a href="index.html#services">خدمات</a>
-      <a href="index.html#inventory">موجودی</a>
+      <a href="shop.html">نمایشگاه</a>
       <a href="index.html#request">ثبت سفارش</a>
-      <a href="index.html#journey">مراحل خرید</a>
+      <a href="index.html#profile">پروفایل مشتریان</a>
       <a href="index.html#delivered">تحویل‌ها</a>
-      <a href="index.html#faq">پرسش‌ها</a>
+      <a href="index.html#contact">تماس</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">مشاوره واتساپ</a>
+    <a class="head-shop" href="index.html">خانه</a>
   </div>
 </header>
 
+<div class="subnav">
+  <div class="wrap subnav-in">
+    <a href="index.html#services">خدمات</a>
+    <a href="shop.html" class="on">نمایشگاه</a>
+    <a href="index.html#request">ثبت سفارش</a>
+    <a href="index.html#profile">پروفایل مشتریان</a>
+    <a href="index.html#contact">تماس</a>
+  </div>
+</div>
+
 <div class="page-head">
   <div class="wrap">
-    <div class="kicker">نمایشگاه GZ CARS — اربیل</div>
+    <div class="kicker">نمایشگاه AZ CARS — اربیل</div>
     <h1>موجودی نمایشگاه</h1>
     <p>خودروهای موجود در اربیل، در راه و تحویل‌شده؛ همه با کارشناسی پیش از خرید. قیمت هر خودرو روز و با تماس یا واتساپ اعلام می‌شود.</p>
   </div>
@@ -132,6 +149,13 @@ footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
     <button class="chip" data-filter="lexus">لکسوس</button>
     <button class="chip" data-filter="jeep">جیپ</button>
     <button class="chip" data-filter="nissan">نیسان</button>
+    <button class="chip" data-filter="cadillac">کادیلاک</button>
+    <button class="chip" data-filter="hyundai">هیوندای</button>
+    <button class="chip" data-filter="kia">کیا</button>
+    <button class="chip" data-filter="ford">فورد</button>
+    <button class="chip" data-filter="chevrolet">شورولت</button>
+    <button class="chip" data-filter="audi">آئودی</button>
+    <button class="chip" data-filter="porsche">پورشه</button>
   </div>
   <div class="count-line" id="countLine"></div>
 
@@ -208,6 +232,114 @@ footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
       </div>
       <div class="car-body"><h3>نیسان پاترول</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
     </article>
+    <article class="car" data-brand="mercedes">
+      <div class="car-media"><img src="media/car-sclass.jpg" alt="Mercedes-Benz S-Class" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>S 580</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>V8 4.0L</b></div><div><small>KM</small><b>6,400</b></div></div>
+      </div>
+      <div class="car-body"><h3>مرسدس بنز S کلاس</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="mercedes">
+      <div class="car-media"><img src="media/car-g63.jpg" alt="Mercedes-AMG G63" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>AMG G63</b></div><div><small>YEAR</small><b>2022</b></div><div><small>ENGINE</small><b>V8 4.0L</b></div><div><small>KM</small><b>15,200</b></div></div>
+      </div>
+      <div class="car-body"><h3>مرسدس AMG G63</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="bmw">
+      <div class="car-media"><img src="media/car-x5.jpg" alt="BMW X5" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>X5</b></div><div><small>YEAR</small><b>2022</b></div><div><small>ENGINE</small><b>I6 3.0L</b></div><div><small>KM</small><b>27,600</b></div></div>
+      </div>
+      <div class="car-body"><h3>بی‌ام‌و X5</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="bmw">
+      <div class="car-media"><img src="media/car-bmw8.jpg" alt="BMW 8 Series" loading="lazy"><span class="badge b-way">در راه</span>
+        <div class="specs"><div><small>MODEL</small><b>840i</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>I6 3.0L</b></div><div><small>KM</small><b>19,300</b></div></div>
+      </div>
+      <div class="car-body"><h3>بی‌ام‌و سری ۸</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="rangerover">
+      <div class="car-media"><img src="media/car-velar.jpg" alt="Range Rover Velar" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>VELAR</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>I4 2.0L</b></div><div><small>KM</small><b>29,800</b></div></div>
+      </div>
+      <div class="car-body"><h3>رنجروور ولار</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="dodge">
+      <div class="car-media"><img src="media/car-challenger.jpg" alt="Dodge Challenger SRT" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>CHALLENGER SRT</b></div><div><small>YEAR</small><b>2020</b></div><div><small>ENGINE</small><b>V8 6.4L</b></div><div><small>KM</small><b>36,500</b></div></div>
+      </div>
+      <div class="car-body"><h3>داج چلنجر</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="toyota">
+      <div class="car-media"><img src="media/car-camry.jpg" alt="Toyota Camry" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>CAMRY</b></div><div><small>YEAR</small><b>2022</b></div><div><small>ENGINE</small><b>I4 2.5L</b></div><div><small>KM</small><b>22,100</b></div></div>
+      </div>
+      <div class="car-body"><h3>تویوتا کمری</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="toyota">
+      <div class="car-media"><img src="media/car-prado.jpg" alt="Toyota Land Cruiser Prado" loading="lazy"><span class="badge b-way">در راه</span>
+        <div class="specs"><div><small>MODEL</small><b>PRADO</b></div><div><small>YEAR</small><b>2020</b></div><div><small>ENGINE</small><b>V6 4.0L</b></div><div><small>KM</small><b>47,200</b></div></div>
+      </div>
+      <div class="car-body"><h3>تویوتا پرادو</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="lexus">
+      <div class="car-media"><img src="media/car-rx.jpg" alt="Lexus RX" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>RX 350</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>I4 2.4L</b></div><div><small>KM</small><b>8,700</b></div></div>
+      </div>
+      <div class="car-body"><h3>لکسوس RX</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="lexus">
+      <div class="car-media"><img src="media/car-lx.jpg" alt="Lexus LX" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>LX 470</b></div><div><small>YEAR</small><b>2006</b></div><div><small>ENGINE</small><b>V8 4.7L</b></div><div><small>KM</small><b>118,000</b></div></div>
+      </div>
+      <div class="car-body"><h3>لکسوس LX</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="jeep">
+      <div class="car-media"><img src="media/car-gc.jpg" alt="Jeep Grand Cherokee" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>GRAND CHEROKEE</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>V6 3.6L</b></div><div><small>KM</small><b>33,400</b></div></div>
+      </div>
+      <div class="car-body"><h3>جیپ گرند چروکی</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="cadillac">
+      <div class="car-media"><img src="media/car-escalade.jpg" alt="Cadillac Escalade" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>ESCALADE</b></div><div><small>YEAR</small><b>2022</b></div><div><small>ENGINE</small><b>V8 6.2L</b></div><div><small>KM</small><b>17,800</b></div></div>
+      </div>
+      <div class="car-body"><h3>کادیلاک اسکلید</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="hyundai">
+      <div class="car-media"><img src="media/car-tucson.jpg" alt="Hyundai Tucson" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>TUCSON</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>I4 2.0L</b></div><div><small>KM</small><b>9,600</b></div></div>
+      </div>
+      <div class="car-body"><h3>هیوندای توسان</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="kia">
+      <div class="car-media"><img src="media/car-sorento.jpg" alt="Kia Sorento" loading="lazy"><span class="badge b-way">در راه</span>
+        <div class="specs"><div><small>MODEL</small><b>SORENTO</b></div><div><small>YEAR</small><b>2024</b></div><div><small>ENGINE</small><b>I4 2.5L</b></div><div><small>KM</small><b>4,300</b></div></div>
+      </div>
+      <div class="car-body"><h3>کیا سورنتو</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="ford">
+      <div class="car-media"><img src="media/car-mustang.jpg" alt="Ford Mustang GT" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>MUSTANG GT</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>V8 5.0L</b></div><div><small>KM</small><b>26,700</b></div></div>
+      </div>
+      <div class="car-body"><h3>فورد موستانگ</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="chevrolet">
+      <div class="car-media"><img src="media/car-tahoe.jpg" alt="Chevrolet Tahoe" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>TAHOE</b></div><div><small>YEAR</small><b>2023</b></div><div><small>ENGINE</small><b>V8 5.3L</b></div><div><small>KM</small><b>13,500</b></div></div>
+      </div>
+      <div class="car-body"><h3>شورولت تاهو</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="audi">
+      <div class="car-media"><img src="media/car-q7.jpg" alt="Audi Q7" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>Q7</b></div><div><small>YEAR</small><b>2015</b></div><div><small>ENGINE</small><b>V6 3.0L</b></div><div><small>KM</small><b>68,900</b></div></div>
+      </div>
+      <div class="car-body"><h3>آئودی Q7</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
+    <article class="car" data-brand="porsche">
+      <div class="car-media"><img src="media/car-cayenne.jpg" alt="Porsche Cayenne" loading="lazy"><span class="badge b-avail">موجود در اربیل</span>
+        <div class="specs"><div><small>MODEL</small><b>CAYENNE</b></div><div><small>YEAR</small><b>2021</b></div><div><small>ENGINE</small><b>V6 3.0L</b></div><div><small>KM</small><b>21,900</b></div></div>
+      </div>
+      <div class="car-body"><h3>پورشه کاین</h3><div class="car-ctas"><a class="wa-btn" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">استعلام در واتساپ</a><a class="icon-btn" href="tel:+9647507702677" aria-label="تماس"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></a></div></div>
+    </article>
   </div>
   <div class="empty-msg" id="emptyMsg">در این برند فعلاً خودرویی ثبت نشده است؛ برای سفارش اختصاصی در واتساپ پیام دهید.</div>
 
@@ -220,7 +352,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
 
 <footer>
   <div class="wrap foot-in">
-    <span><a href="index.html">GZ CARS | اربیل‌گذر</a> — از انتخاب در اربیل تا تحویل در ایران</span>
+    <span><a href="index.html">AZ CARS | اربیل‌گذر</a> — از انتخاب در اربیل تا تحویل در ایران</span>
     <span>تهران: <a class="ltr" href="tel:+989121132334">0912 113 23 34</a> · اربیل: <a class="ltr" href="tel:+9647518685183">+964 751 868 5183</a> · <a class="ltr" href="tel:+9647507702677">+964 750 770 2677</a></span>
     <span>صفحهٔ نمایشی — نسخهٔ دمو</span>
   </div>

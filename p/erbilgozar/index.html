@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GZ CARS | اربیل‌گذر — از انتخاب در اربیل تا تحویل در ایران</title>
+<title>AZ CARS | اربیل‌گذر — از انتخاب در اربیل تا تحویل در ایران</title>
 <meta name="description" content="کارگزاری تخصصی خودروهای گذرموقت؛ انتخاب و خرید در اربیل، کارشناسی، گذرموقت و تحویل در ایران.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,6 +39,14 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;backdrop-filter:blur(16px);-we
 nav.main{display:flex;gap:26px;margin-inline-start:auto;font-size:.93rem;color:var(--silver)}
 nav.main a{position:relative;padding:6px 0;transition:color .25s}
 nav.main a:hover{color:var(--gold2)}
+.head-shop{display:none;margin-inline-start:auto;font-weight:700;font-size:.92rem;color:var(--gold2);border:1px solid rgba(201,162,75,.5);border-radius:999px;padding:7px 18px;white-space:nowrap}
+/* ---------- sub nav ---------- */
+.subnav{position:fixed;top:72px;inset-inline:0;z-index:59;background:rgba(10,10,11,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.subnav-in{display:flex;gap:6px;align-items:center;height:44px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.subnav-in::-webkit-scrollbar{display:none}
+.subnav a{padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--silver);white-space:nowrap;transition:.25s}
+.subnav a:hover{color:var(--gold2);background:rgba(201,162,75,.1)}
+.subnav a.on{color:#171205;background:linear-gradient(135deg,var(--gold2),var(--gold))}
 .btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:12px 26px;font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent;cursor:pointer}
 .btn:active{transform:scale(.97)}
 .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#a37f2e);color:#171205;box-shadow:0 8px 28px rgba(201,162,75,.28)}
@@ -47,7 +55,8 @@ nav.main a:hover{color:var(--gold2)}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
 .btn-sm{padding:9px 20px;font-size:.88rem}
 header .btn{flex-shrink:0}
-@media(max-width:900px){nav.main{display:none}}
+@media(max-width:900px){nav.main{display:none}.head-shop{display:inline-block}}
+section{scroll-margin-top:128px}
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:150px 0 84px;overflow:hidden}
 .hero-media{position:absolute;inset:-12% 0 0 0;z-index:-2;will-change:transform}
@@ -142,6 +151,23 @@ header .btn{flex-shrink:0}
 .step p{font-size:.88rem;color:var(--silver)}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* ---------- profile card ---------- */
+.profile-card{max-width:860px;margin:0 auto 54px;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid rgba(201,162,75,.35);border-radius:22px;padding:28px 30px;position:relative;overflow:hidden}
+.profile-card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 85% 0%,rgba(201,162,75,.12),transparent 65%)}
+.pc-head{display:flex;align-items:center;gap:16px;position:relative;margin-bottom:20px;flex-wrap:wrap}
+.pc-ava{width:54px;height:54px;border-radius:50%;background:var(--gold-dim);border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);flex-shrink:0}
+.pc-head b{font-size:1.08rem;display:block}
+.pc-head span{color:var(--muted);font-size:.84rem}
+.pc-badge{margin-inline-start:auto;background:rgba(201,162,75,.92);color:#171205;font-weight:800;font-size:.78rem;padding:5px 14px;border-radius:999px}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative;margin-bottom:20px}
+.pc-grid div{border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:rgba(255,255,255,.02)}
+.pc-grid small{display:block;color:var(--muted);font-size:.74rem;margin-bottom:2px}
+.pc-grid b{font-size:.95rem}
+.pc-stages{display:flex;gap:8px;flex-wrap:wrap;position:relative}
+.pc-stages span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--muted);display:inline-flex;gap:7px;align-items:center}
+.pc-stages span.done{border-color:rgba(201,162,75,.55);color:var(--gold2);background:var(--gold-dim)}
+.pc-stages span.now{border-color:var(--gold);color:#171205;background:linear-gradient(135deg,var(--gold2),var(--gold));font-weight:800}
+@media(max-width:640px){.pc-grid{grid-template-columns:1fr}.profile-card{padding:22px 18px}}
 /* ---------- timeline ---------- */
 .timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-top:8px}
 .timeline::before{content:"";position:absolute;top:27px;inset-inline:6%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55}
@@ -195,20 +221,30 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
 <header>
   <div class="wrap header-in">
     <a class="logo" href="index.html">
-      <span class="logo-mark">GZ</span>
-      <span class="logo-txt"><b class="ltr">GZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+      <span class="logo-mark">AZ</span>
+      <span class="logo-txt"><b class="ltr">AZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
     </a>
     <nav class="main">
       <a href="#services">خدمات</a>
-      <a href="#inventory">موجودی</a>
+      <a href="shop.html">نمایشگاه</a>
       <a href="#request">ثبت سفارش</a>
-      <a href="#journey">مراحل خرید</a>
+      <a href="#profile">پروفایل مشتریان</a>
       <a href="#delivered">تحویل‌ها</a>
-      <a href="#faq">پرسش‌ها</a>
+      <a href="#contact">تماس</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">مشاوره واتساپ</a>
+    <a class="head-shop" href="shop.html">نمایشگاه</a>
   </div>
 </header>
+
+<div class="subnav">
+  <div class="wrap subnav-in">
+    <a href="#services">خدمات</a>
+    <a href="shop.html">نمایشگاه</a>
+    <a href="#request">ثبت سفارش</a>
+    <a href="#profile">پروفایل مشتریان</a>
+    <a href="#contact">تماس</a>
+  </div>
+</div>
 
 <!-- HERO -->
 <div class="hero">
@@ -218,17 +254,10 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
     </video>
   </div>
   <div class="wrap">
-    <span class="kicker ltr">GZ CARS | ERBIL × IRAN</span>
     <h1>از انتخاب در <em>اربیل</em><br>تا تحویل در <em>ایران</em></h1>
     <p>کارگزاری تخصصی خودروهای گذرموقت؛ خودرو را در اربیل انتخاب می‌کنید و ما کارشناسی، خرید، امور گذرموقت و تحویل در ایران را — شفاف و مرحله‌به‌مرحله — انجام می‌دهیم.</p>
     <div class="hero-ctas">
       <a class="btn btn-gold" href="shop.html">مشاهده موجودی نمایشگاه</a>
-      <a class="btn btn-ghost" href="https://wa.me/qr/AASKF52E4AUBL1" target="_blank" rel="noopener">مشاوره در واتساپ</a>
-    </div>
-    <div class="hero-meta">
-      <span><b>نمایشگاه</b> اربیل</span>
-      <span><b>مشاوره حضوری</b> تهران</span>
-      <span><b>تحویل</b> در سراسر ایران</span>
     </div>
   </div>
   <div class="scroll-hint"></div>
@@ -250,8 +279,8 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
 <section id="services">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">خدمات ما</div>
-      <h2>همهٔ مسیر، با یک تیم</h2>
+      <div class="kicker">۰۱ · خدمات</div>
+      <h2>خدمات — همهٔ مسیر، با یک تیم</h2>
       <p>از انتخاب خودرو در نمایشگاه اربیل تا تحویل در ایران و تمدیدهای بعدی؛ هر خدمت را مستقیم با ما هماهنگ می‌کنید.</p>
     </div>
     <div class="svc-grid">
@@ -319,8 +348,8 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
 <section id="inventory" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">موجودی نمایشگاه</div>
-      <h2>خودروهای منتخب اربیل</h2>
+      <div class="kicker">۰۲ · نمایشگاه</div>
+      <h2>نمایشگاه — خودروهای منتخب اربیل</h2>
       <p>بخشی از موجودی فعلی نمایشگاه؛ قیمت هر خودرو روز و با تماس اعلام می‌شود.</p>
     </div>
     <div class="cars-grid">
@@ -369,7 +398,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
 <section id="request" class="request">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">سفارش اختصاصی</div>
+      <div class="kicker">۰۳ · ثبت سفارش</div>
       <h2>ثبت سفارش</h2>
       <p>خودروی موردنظرت در موجودی نیست؟ درخواستت را در واتساپ ثبت کن؛ از جستجو و کارشناسی در اربیل تا تحویل در ایران، بقیهٔ مسیر با ماست.</p>
     </div>
@@ -388,13 +417,32 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
   </div>
 </section>
 
-<!-- JOURNEY / CUSTOMER PROFILE -->
-<section id="journey">
+<!-- CUSTOMER PROFILES -->
+<section id="profile">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">پروفایل مشتری</div>
-      <h2>پرونده‌ات، شفاف و مرحله‌به‌مرحله</h2>
-      <p>برای هر مشتری یک پروفایل اختصاصی ساخته می‌شود و هر پنج مرحله با سند و گزارش در آن ثبت می‌شود؛ همیشه می‌دانی خودرویت کجای مسیر است.</p>
+      <div class="kicker">۰۴ · پروفایل مشتریان</div>
+      <h2>پروفایل مشتریان — برای هر مشتری، یک پروفایل کامل از بیعانه تا تحویل</h2>
+      <p>از لحظهٔ ثبت سفارش، برای هر مشتری یک پروفایل اختصاصی ساخته می‌شود؛ رسید بیعانه، گزارش کارشناسی، مدارک خرید، وضعیت ارسال و تحویل نهایی — همه با سند و گزارش در همان پروفایل ثبت می‌شود تا همیشه بدانید خودرویتان کجای مسیر است.</p>
+    </div>
+    <div class="profile-card reveal">
+      <div class="pc-head">
+        <span class="pc-ava"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <div><b>پروفایل مشتری — نمونه</b><span>پروندهٔ شمارهٔ <span class="ltr">AZ-1042</span></span></div>
+        <span class="pc-badge">مرحلهٔ فعلی: ارسال</span>
+      </div>
+      <div class="pc-grid">
+        <div><small>خودرو</small><b>داج چارجر ۲۰۲۱</b></div>
+        <div><small>مبدأ</small><b>نمایشگاه اربیل</b></div>
+        <div><small>تحویل</small><b>تهران — با مدارک کامل</b></div>
+      </div>
+      <div class="pc-stages">
+        <span class="done">✓ رسید بیعانه</span>
+        <span class="done">✓ کارشناسی</span>
+        <span class="done">✓ خرید</span>
+        <span class="now">ارسال — در حال انجام</span>
+        <span>تحویل در ایران</span>
+      </div>
     </div>
     <div class="timeline">
       <div class="tl-item reveal"><div class="tl-dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6z"/><path d="M14 3v6h6M9 15l2 2 4-4"/></svg></div><div><h3>رسید بیعانه</h3><p>ثبت رسمی بیعانه و صدور رسید در پروفایل شما</p></div></div>
@@ -457,8 +505,8 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
     <div class="foot-grid">
       <div>
         <a class="logo" href="index.html" style="margin-bottom:16px">
-          <span class="logo-mark">GZ</span>
-          <span class="logo-txt"><b class="ltr">GZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
+          <span class="logo-mark">AZ</span>
+          <span class="logo-txt"><b class="ltr">AZ CARS</b><span>اربیل‌گذر | ERBIL × IRAN</span></span>
         </a>
         <p>کارگزاری تخصصی خودروهای گذرموقت؛ از انتخاب در اربیل تا تحویل در ایران، با کارشناسی پیش از خرید، پروفایل شفاف مشتری و تمدید و پیگیری.</p>
         <p style="margin-top:12px">بنیان‌گذار: <b style="color:var(--gold2)">طناز آگاهی</b> <span class="ltr" style="color:var(--muted)">TANAZ AGAHI</span></p>
@@ -477,6 +525,7 @@ footer{background:#070708;border-top:1px solid var(--line);padding:70px 0 0}
         <a class="li" href="shop.html">نمایشگاه خودرو</a>
         <a class="li" href="#services">خدمات</a>
         <a class="li" href="#request">ثبت سفارش</a>
+        <a class="li" href="#profile">پروفایل مشتریان</a>
         <a class="li" href="https://instagram.com/erbilgozar" target="_blank" rel="noopener">اینستاگرام اصلی: <span class="ltr">@erbilgozar</span></a>
         <a class="li" href="https://instagram.com/erbilgozar.cars" target="_blank" rel="noopener">اینستاگرام نمایشگاه: <span class="ltr">@erbilgozar.cars</span></a>
       </div>
