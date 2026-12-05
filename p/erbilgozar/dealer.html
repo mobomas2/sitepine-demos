@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پنل مدیریت خودروها | اربیل‌گذر</title>
+<meta name="description" content="پنل مدیریت خودروهای نمایشگاه اربیل‌گذر — افزودن خودرو، انتشار در سایت، مدیریت موجودی">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0b; --card:#151519; --card2:#1a1a20; --line:rgba(255,255,255,.09);
+  --gold:#c9a24b; --gold2:#e8cb7d; --gold-dim:rgba(201,162,75,.14);
+  --text:#f5f3ee; --silver:#c7c9cf; --muted:#8f9299;
+  --green:#3ecf7a; --green-dim:rgba(62,207,122,.13);
+  --red:#ff7a7a; --red-dim:rgba(255,122,122,.10);
+  --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.7;min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:18px 14px 48px}
+
+/* ---------- header ---------- */
+.head{background:linear-gradient(150deg,#1c1a13,#101013 55%,#0c0c0e);border:1px solid rgba(201,162,75,.35);border-radius:var(--radius);padding:26px 22px 22px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.head h1{font-size:30px;font-weight:900;color:var(--gold2);line-height:1.3}
+.head p{color:var(--silver);font-size:15px;margin-top:2px}
+.head .pill{display:inline-block;margin-top:14px;border:1px solid rgba(201,162,75,.5);background:rgba(201,162,75,.08);color:var(--gold2);border-radius:999px;padding:7px 16px;font-size:13px}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;margin-top:16px}
+.card h2{font-size:20px;font-weight:800}
+.card .sub{color:var(--muted);font-size:13.5px;margin-top:2px}
+
+/* upload zone */
+.drop{display:block;margin-top:16px;border:2px dashed rgba(201,162,75,.45);border-radius:16px;background:var(--card2);padding:26px 14px;text-align:center;cursor:pointer;transition:border-color .2s}
+.drop:hover{border-color:var(--gold)}
+.drop .plus{width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:var(--gold);color:#141310;display:flex;align-items:center;justify-content:center}
+.drop b{display:block;font-size:16.5px}
+.drop span{color:var(--muted);font-size:13px}
+.drop input{display:none}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.thumbs:empty{display:none}
+.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.thumbs .vchip{display:inline-flex;align-items:center;height:64px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--silver);font-size:12px}
+
+/* form */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.field label{display:block;font-size:13px;color:var(--silver);margin-bottom:6px;font-weight:500}
+.field input{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;font-size:16px;outline:none;transition:border-color .2s}
+.field input:focus{border-color:var(--gold)}
+.field input::placeholder{color:#5d6066;font-size:13.5px}
+.err{display:none;color:var(--red);font-size:13px;margin-top:12px}
+.err.on{display:block}
+.publish{width:100%;margin-top:16px;background:var(--gold);color:#141310;border:none;border-radius:14px;padding:15px;font-size:17px;font-weight:800;transition:background .2s}
+.publish:hover{background:var(--gold2)}
+.okmsg{display:none;margin-top:12px;background:var(--green-dim);border:1px solid rgba(62,207,122,.4);color:var(--green);border-radius:12px;padding:10px 14px;font-size:13.5px;text-align:center}
+.okmsg.on{display:block}
+
+/* iQ steps */
+.steps{margin-top:16px;display:flex;flex-direction:column;gap:14px}
+.step{display:flex;align-items:center;gap:12px;font-size:15px}
+.step .num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--gold-dim);border:1px solid rgba(201,162,75,.5);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.step a{color:var(--gold2);text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:16px;background:var(--green-dim);border:1px solid rgba(62,207,122,.35);color:#bdf0d2;border-radius:14px;padding:13px 16px;font-size:14px;text-align:center}
+
+/* my cars */
+.car-row{display:flex;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.car-row:last-child{border-bottom:none;padding-bottom:2px}
+.car-row img{width:68px;height:52px;object-fit:cover;border-radius:10px;flex:0 0 auto;border:1px solid var(--line)}
+.car-row .info{flex:1;min-width:0}
+.car-row .info b{display:block;font-size:15px;line-height:1.5}
+.car-row .info small{color:var(--muted);font-size:12px;display:block}
+.badge{display:inline-block;margin-top:4px;font-size:11.5px;padding:2px 10px;border-radius:999px;background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,122,.4)}
+.badge.sold{background:var(--gold-dim);color:var(--gold2);border-color:rgba(201,162,75,.5)}
+.car-row .acts{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.abtn{border-radius:10px;padding:6px 11px;font-size:12.5px;font-weight:700;background:transparent;transition:background .2s;white-space:nowrap}
+.abtn.sold{border:1px solid rgba(201,162,75,.65);color:var(--gold2)}
+.abtn.sold:hover{background:var(--gold-dim)}
+.abtn.del{border:1px solid rgba(255,122,122,.45);color:var(--red)}
+.abtn.del:hover{background:var(--red-dim)}
+.empty{color:var(--muted);font-size:14px;text-align:center;padding:18px 0 6px}
+
+.foot{margin-top:22px;text-align:center;color:var(--muted);font-size:12.5px}
+.foot a{color:var(--gold2)}
+.demo-note{margin-top:10px;font-size:12px;color:#5d6066;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== header (reference layout) ===== -->
+  <header class="head">
+    <h1>اربیل‌گذر</h1>
+    <p>پنل مدیریت خودروها</p>
+    <span class="pill">این لینک فقط مال شماست — رمز و وارد شدن نمی‌خواد</span>
+  </header>
+
+  <!-- ===== add own car ===== -->
+  <section class="card">
+    <h2>افزودن خودروی جدید</h2>
+    <p class="sub">برای خودروهای خودتون — عکس و فیلمش رو دارید</p>
+
+    <label class="drop" id="dropZone">
+      <span class="plus">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      <b>عکس و فیلم خودرو</b>
+      <span>بزن و از گالری گوشی انتخاب کن</span>
+      <input type="file" id="fileInput" accept="image/*,video/*" multiple>
+    </label>
+    <div class="thumbs" id="thumbs"></div>
+
+    <div class="grid">
+      <div class="field">
+        <label for="fName">نام خودرو</label>
+        <input id="fName" type="text" placeholder="مثلاً: تویوتا لندکروزر ۲۰۲۲">
+      </div>
+      <div class="field">
+        <label for="fPrice">قیمت (دلار)</label>
+        <input id="fPrice" type="text" inputmode="numeric" placeholder="۵۹٬۰۰۰">
+      </div>
+      <div class="field">
+        <label for="fKm">کارکرد (کیلومتر)</label>
+        <input id="fKm" type="text" inputmode="numeric" placeholder="۱۷٬۰۰۰">
+      </div>
+      <div class="field">
+        <label for="fCity">شهر</label>
+        <input id="fCity" type="text" value="اربیل">
+      </div>
+    </div>
+    <p class="err" id="formErr">نام خودرو رو بنویسید تا منتشر بشه.</p>
+    <button class="publish" id="publishBtn" type="button">انتشار در سایت</button>
+    <p class="okmsg" id="okMsg">خودرو منتشر شد و در نمایشگاه سایت قرار گرفت ✓</p>
+  </section>
+
+  <!-- ===== add from iQ Cars ===== -->
+  <section class="card">
+    <h2>افزودن از iQ Cars</h2>
+    <p class="sub">خودرویی رو اون‌جا دیدی و خوشت اومد؟ بیارش تو سایتت</p>
+    <div class="steps">
+      <div class="step"><span class="num">۱</span><span>آگهی رو تو <a href="https://iqcars.net" target="_blank" rel="noopener">iQ Cars</a> باز کن</span></div>
+      <div class="step"><span class="num">۲</span><span>دکمهٔ «افزودن به سایت» رو بزن</span></div>
+      <div class="step"><span class="num">۳</span><span>خودرو با عکس و مشخصاتش میاد تو سایتت</span></div>
+    </div>
+    <div class="note">هیچی لازم نیست بنویسی — عکس و مشخصاتش خودش میاد</div>
+  </section>
+
+  <!-- ===== my cars ===== -->
+  <section class="card">
+    <h2>خودروهای من</h2>
+    <p class="sub">قیمت‌ها فقط برای خودتان است و در سایت نمایش داده نمی‌شود.</p>
+    <div id="myCars"></div>
+  </section>
+
+  <p class="foot"><a href="index.html">بازگشت به سایت</a> · <a href="panel.html">پنل مدیریت مشتریان</a></p>
+  <p class="demo-note">نسخهٔ نمایشی — در نسخهٔ نهایی، همین پنل با همین سادگی روی سایت اصلی شما کار می‌کند و هر خودرویی که این‌جا منتشر کنید همان لحظه در نمایشگاه سایت دیده می‌شود.</p>
+</div>
+
+<script>
+/* =====================================================================
+   AG dealer car panel (demo) — mirrors the WordPress model:
+   dealer publishes a car -> stored record -> appears in the showroom
+   (shop.html merges localStorage key ag_dealer_cars into CARS).
+   In production this is the ag_car record behind the dealer's
+   private link (no login — the link itself is the key).
+   Price is an internal dealer field only: per the locked AG model
+   it is NEVER rendered on the public site (price by call).
+   ===================================================================== */
+const KEY = 'ag_dealer_cars';
+const faDigits = s => String(s).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+const toEn = s => String(s || '').replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^0-9]/g, '');
+const faNum = n => Number(n).toLocaleString('fa-IR');
+
+function seed() {
+  return [
+    { id: 1, name: 'مرسدس بنز کروک', price: '', km: '', city: 'اربیل', img: 'media/car-amggt.jpg', status: 'avail' },
+    { id: 2, name: 'مرسدس مایباخ ۲۰۲۲', price: '59000', km: '17000', city: 'اربیل', img: 'media/car-maybach.jpg', status: 'avail' }
+  ];
+}
+function load() {
+  try {
+    const arr = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (Array.isArray(arr)) return arr;
+  } catch (e) {}
+  const s = seed();
+  localStorage.setItem(KEY, JSON.stringify(s));
+  return s;
+}
+function save(cars) { localStorage.setItem(KEY, JSON.stringify(cars)); }
+
+let cars = load();
+let pendingImg = '';
+
+const myCars = document.getElementById('myCars');
+function render() {
+  if (!cars.length) {
+    myCars.innerHTML = '<p class="empty">هنوز خودرویی اضافه نکردید — از فرم بالا اولین خودرو رو منتشر کنید.</p>';
+    return;
+  }
+  myCars.innerHTML = cars.map(c => `
+    <div class="car-row">
+      <img src="${c.img || 'media/car-maybach.jpg'}" alt="${c.name}">
+      <div class="info">
+        <b>${c.name}</b>
+        <small>${c.city || 'اربیل'}${c.km ? ' · کارکرد ' + faNum(c.km) + ' کیلومتر' : ''}${c.price ? ' · ' + faNum(c.price) + ' دلار' : ''}</small>
+        <span class="badge ${c.status === 'sold' ? 'sold' : ''}">${c.status === 'sold' ? 'فروخته شد' : 'منتشر شده'}</span>
+      </div>
+      <div class="acts">
+        <button class="abtn sold" data-act="toggle" data-id="${c.id}">${c.status === 'sold' ? 'موجود شد' : 'فروخته شد'}</button>
+        <button class="abtn del" data-act="del" data-id="${c.id}">حذف</button>
+      </div>
+    </div>`).join('');
+}
+myCars.addEventListener('click', e => {
+  const btn = e.target.closest('button[data-act]');
+  if (!btn) return;
+  const id = Number(btn.dataset.id);
+  const car = cars.find(c => c.id === id);
+  if (!car) return;
+  if (btn.dataset.act === 'toggle') {
+    car.status = car.status === 'sold' ? 'avail' : 'sold';
+  } else if (btn.dataset.act === 'del') {
+    if (!confirm('«' + car.name + '» حذف بشه؟')) return;
+    cars = cars.filter(c => c.id !== id);
+  }
+  save(cars); render();
+});
+
+/* ---- photo picker: preview + downscale so the demo store stays light ---- */
+const fileInput = document.getElementById('fileInput');
+const thumbs = document.getElementById('thumbs');
+fileInput.addEventListener('change', () => {
+  thumbs.innerHTML = '';
+  pendingImg = '';
+  [...fileInput.files].forEach(f => {
+    if (f.type.startsWith('image/')) {
+      const url = URL.createObjectURL(f);
+      const img = document.createElement('img');
+      img.src = url; img.alt = '';
+      thumbs.appendChild(img);
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const im = new Image();
+        im.onload = () => {
+          const scale = Math.min(1, 1000 / im.width);
+          const cv = document.createElement('canvas');
+          cv.width = Math.round(im.width * scale);
+          cv.height = Math.round(im.height * scale);
+          cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
+          if (!pendingImg) pendingImg = cv.toDataURL('image/jpeg', 0.82);
+        };
+        im.src = ev.target.result;
+      };
+      reader.readAsDataURL(f);
+    } else {
+      const chip = document.createElement('span');
+      chip.className = 'vchip';
+      chip.textContent = 'فیلم انتخاب شد: ' + f.name;
+      thumbs.appendChild(chip);
+    }
+  });
+});
+
+/* ---- publish ---- */
+document.getElementById('publishBtn').addEventListener('click', () => {
+  const name = document.getElementById('fName').value.trim();
+  const err = document.getElementById('formErr');
+  const ok = document.getElementById('okMsg');
+  if (!name) { err.classList.add('on'); ok.classList.remove('on'); return; }
+  err.classList.remove('on');
+  const car = {
+    id: Date.now(),
+    name,
+    price: toEn(document.getElementById('fPrice').value),
+    km: toEn(document.getElementById('fKm').value),
+    city: document.getElementById('fCity').value.trim() || 'اربیل',
+    img: pendingImg,
+    status: 'avail'
+  };
+  cars.unshift(car);
+  try { save(cars); } catch (e) { car.img = ''; save(cars); }
+  render();
+  document.getElementById('fName').value = '';
+  document.getElementById('fPrice').value = '';
+  document.getElementById('fKm').value = '';
+  fileInput.value = ''; thumbs.innerHTML = ''; pendingImg = '';
+  ok.classList.add('on');
+  setTimeout(() => ok.classList.remove('on'), 5000);
+});
+
+render();
+</script>
+</body>
+</html>

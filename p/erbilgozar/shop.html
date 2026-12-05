@@ -218,6 +218,28 @@ footer{background:#070708;border-top:1px solid var(--line);padding:26px 0}
 
 <script src="cars-data.js"></script>
 <script>
+/* Dealer-panel cars (dealer.html) merge into the showroom — demo store:
+   same-origin localStorage. Price is internal to the panel and is never
+   carried into the public schema (locked model: price by call). */
+try {
+  (JSON.parse(localStorage.getItem('ag_dealer_cars') || '[]')).forEach(d => {
+    if (!d || !d.name) return;
+    const km = d.km ? Number(d.km) : null;
+    CARS.push({
+      n: 9000 + (Number(d.id) % 100000), slug: 'dealer-' + d.id,
+      brand: 'dealer', brandFa: 'نمایشگاه', name: d.name, modelFa: '',
+      year: null, yearFa: '', engine: '', km: km, kmUnit: 'km',
+      kmFa: km ? km.toLocaleString('fa-IR') + ' کیلومتر' : '', kmKm: km,
+      color: '', fuel: '', gearbox: '', body: '',
+      status: d.status === 'sold' ? 'sold' : 'avail',
+      statusFa: d.status === 'sold' ? 'فروخته شد' : 'موجود در اربیل',
+      badge: d.status === 'sold' ? 'b-sold' : 'b-avail',
+      ig: '', img: d.img || 'media/car-maybach.jpg', desc: ''
+    });
+  });
+} catch (e) {}
+</script>
+<script>
 const grid = document.getElementById('carsGrid');
 const WA_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>';
 const PHONE_ICON = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>';
