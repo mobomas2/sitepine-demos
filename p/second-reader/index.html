@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Reader — Academic Editing</title>
+<meta name="description" content="Deep editing and reference verification for scholarly manuscripts. We develop and deeply edit your draft — never write from scratch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBFAF6;
+    --paper-dim:#F3F0E8;
+    --ink:#20242B;
+    --ink-soft:#4A4F58;
+    --navy:#1E3350;
+    --navy-dark:#16273E;
+    --rule:#DCD6C8;
+    --rule-soft:#E7E2D6;
+    --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans:"Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-size:18px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--navy);color:var(--paper);}
+
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px;}
+  .measure{max-width:68ch;}
+
+  /* ---------- header ---------- */
+  header{border-bottom:1px solid var(--rule);}
+  .header-in{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:22px 0 18px;flex-wrap:wrap;}
+  .wordmark{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap;}
+  .wordmark span{display:block;font-family:var(--sans);font-weight:500;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px;}
+  nav{display:flex;gap:26px;flex-wrap:wrap;}
+  nav a{font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;}
+  nav a:hover{color:var(--navy);}
+  nav a.nav-cta{color:var(--navy);border-bottom:1px solid var(--navy);padding-bottom:2px;}
+
+  /* ---------- generic section ---------- */
+  section{padding:72px 0;}
+  section + section{border-top:1px solid var(--rule-soft);}
+  .label{font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--navy);margin-bottom:22px;}
+  h2{font-size:32px;font-weight:600;line-height:1.25;letter-spacing:-.01em;margin-bottom:20px;}
+  p.lede{font-size:19.5px;color:var(--ink-soft);}
+
+  /* ---------- hero ---------- */
+  .hero{padding:88px 0 80px;}
+  .hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:600;line-height:1.16;letter-spacing:-.015em;max-width:20ch;}
+  .hero .sub{margin-top:26px;font-size:20px;line-height:1.6;color:var(--ink-soft);max-width:60ch;}
+  .hero .principle{margin-top:22px;font-size:18px;font-style:italic;color:var(--ink);}
+  .cta-row{margin-top:38px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+  .btn{display:inline-block;background:var(--navy);color:#fff;font-family:var(--sans);font-size:14.5px;font-weight:600;letter-spacing:.04em;text-decoration:none;padding:15px 30px;border:1px solid var(--navy);cursor:pointer;}
+  .btn:hover{background:var(--navy-dark);}
+  .cta-note{font-family:var(--sans);font-size:13px;color:var(--ink-soft);}
+
+  /* ---------- problem / method lists ---------- */
+  .items{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:14px;border-top:1px solid var(--rule);}
+  .item{padding:28px 28px 8px 0;}
+  .item + .item{border-left:1px solid var(--rule-soft);padding-left:28px;}
+  .item .num{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--navy);display:block;margin-bottom:12px;}
+  .item h3{font-size:20.5px;font-weight:600;line-height:1.35;margin-bottom:10px;}
+  .item p{font-size:16.5px;line-height:1.6;color:var(--ink-soft);}
+
+  /* ---------- sample : word track-changes mockup ---------- */
+  .view-toggle{display:inline-flex;border:1px solid var(--rule);background:#fff;margin:6px 0 18px;}
+  .view-toggle button{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.03em;color:var(--ink-soft);background:none;border:none;padding:10px 18px;cursor:pointer;}
+  .view-toggle button + button{border-left:1px solid var(--rule-soft);}
+  .view-toggle button.active{background:var(--navy);color:#fff;font-weight:600;}
+
+  .word{border:1px solid #C9C4B8;background:#E9E6DF;box-shadow:0 1px 2px rgba(32,36,43,.08),0 10px 34px rgba(32,36,43,.07);}
+  .word-title{background:#2B579A;color:#fff;font-family:var(--sans);display:flex;align-items:center;gap:10px;padding:8px 12px;}
+  .word-title .wlogo{background:#fff;color:#2B579A;font-weight:700;font-size:12px;width:19px;height:19px;line-height:19px;text-align:center;font-family:var(--serif);}
+  .word-title .fname{font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .word-title .wcontrols{margin-left:auto;font-size:12px;letter-spacing:.55em;color:#D7E3F4;white-space:nowrap;}
+  .word-ribbon{background:#F3F2F1;border-bottom:1px solid #D8D4CC;font-family:var(--sans);}
+  .ribbon-tabs{display:flex;gap:2px;padding:6px 10px 0;flex-wrap:wrap;}
+  .ribbon-tabs span{font-size:12.5px;color:var(--ink-soft);padding:4px 9px 6px;}
+  .ribbon-tabs span.on{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 #2B579A;}
+  .ribbon-tools{display:flex;align-items:center;gap:8px;padding:8px 12px 10px;flex-wrap:wrap;}
+  .rbox{font-size:12px;color:var(--ink);background:#fff;border:1px solid #D8D4CC;padding:4px 9px;}
+  .rbtn{font-size:12.5px;color:var(--ink-soft);padding:4px 7px;font-weight:600;}
+  .rsep{width:1px;height:18px;background:#D8D4CC;}
+  .tc-on{font-size:12px;font-weight:600;color:#fff;background:#2B579A;padding:5px 11px;letter-spacing:.02em;}
+  .tc-sub{font-size:11px;color:var(--ink-soft);}
+  .word-body{display:grid;grid-template-columns:1fr 252px;gap:0;}
+  .word-page{background:#fff;margin:22px 0 22px 22px;padding:42px 44px;box-shadow:0 1px 4px rgba(32,36,43,.18);}
+  .word-page p{font-size:16.8px;line-height:1.75;color:#1A1A1A;}
+  .word-page .doc-title{font-family:var(--sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8A8578;margin-bottom:18px;}
+  .view-pane{display:none;}
+  .word[data-view="original"] .view-original{display:block;}
+  .word[data-view="track"] .view-track{display:block;}
+  .word[data-view="final"] .view-final{display:block;}
+  .view-track p{border-left:3px solid rgba(178,44,34,.5);padding-left:15px;margin-left:-18px;}
+  .view-track del{color:#B02A22;text-decoration:line-through;text-decoration-thickness:1px;}
+  .view-track ins{color:#B02A22;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;}
+  .view-track sup.mk{color:#B02A22;font-size:10.5px;font-weight:700;margin-left:1px;}
+  .word-markup{padding:22px 18px 22px 16px;display:none;}
+  .word[data-view="track"] .word-markup{display:block;}
+  .balloon{background:#FDF3F2;border:1px solid #E4C7C4;border-left:3px solid #B02A22;padding:12px 14px;margin-bottom:14px;}
+  .balloon .who{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B02A22;margin-bottom:5px;}
+  .balloon .who span{color:var(--ink-soft);font-weight:500;letter-spacing:.02em;text-transform:none;}
+  .balloon p{font-family:var(--sans);font-size:12.8px;line-height:1.55;color:var(--ink);}
+  .sample-note{margin-top:18px;font-family:var(--sans);font-size:13px;color:var(--ink-soft);}
+
+  /* ---------- sample : basis panel ---------- */
+  .basis{margin-top:44px;border:1px solid var(--rule);background:#fff;padding:34px 36px;}
+  .basis h3{font-size:23px;font-weight:600;margin-bottom:10px;}
+  .basis .basis-intro{font-size:17px;color:var(--ink-soft);max-width:62ch;}
+  .basis-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:40px;margin-top:24px;align-items:start;}
+  .profile-rows{border-top:1px solid var(--rule);}
+  .prow{display:grid;grid-template-columns:172px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--rule-soft);}
+  .prow .k{font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);padding-top:3px;}
+  .prow .v{font-size:16px;line-height:1.55;color:var(--ink);}
+  .prow .v em{font-style:italic;}
+  .basis figure{margin:0;}
+  .basis figure img{width:100%;height:auto;display:block;border:1px solid var(--rule-soft);}
+  .basis figcaption{font-family:var(--sans);font-size:12px;color:var(--ink-soft);margin-top:9px;line-height:1.5;}
+
+  /* ---------- pricing ---------- */
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px;}
+  .tier{border:1px solid var(--rule);background:#fff;padding:30px 28px;}
+  .tier h3{font-size:19px;font-weight:600;line-height:1.4;min-height:2.8em;}
+  .price{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--navy);margin:14px 0 4px;}
+  .price small{font-size:15px;font-weight:400;color:var(--ink-soft);}
+  .tier .incl{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule-soft);font-size:15.5px;line-height:1.6;color:var(--ink-soft);}
+  .pricing-note{margin-top:18px;font-family:var(--sans);font-size:13px;color:var(--ink-soft);}
+
+  /* ---------- confidentiality ---------- */
+  .conf p{max-width:68ch;font-size:18.5px;color:var(--ink-soft);}
+  .conf p strong{color:var(--ink);font-weight:600;}
+
+  /* ---------- form ---------- */
+  .form-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start;}
+  form .field{margin-bottom:22px;}
+  form label{display:block;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:8px;}
+  form label .opt{font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink-soft);}
+  input[type="email"],textarea{
+    width:100%;font-family:var(--sans);font-size:16px;color:var(--ink);
+    background:#fff;border:1px solid var(--rule);padding:13px 14px;border-radius:0;
+  }
+  input[type="email"]:focus,textarea:focus{outline:none;border-color:var(--navy);}
+  textarea{resize:vertical;min-height:96px;}
+  input[type="file"]{font-family:var(--sans);font-size:14.5px;color:var(--ink-soft);width:100%;}
+  .filebox{border:1px dashed var(--rule);background:#fff;padding:16px;}
+  .filehint{font-family:var(--sans);font-size:12.5px;color:var(--ink-soft);margin-top:8px;}
+  .filename{font-family:var(--sans);font-size:13.5px;color:var(--navy);margin-top:8px;display:none;}
+  .received{display:none;border:1px solid var(--navy);background:var(--paper-dim);padding:26px 28px;font-size:19px;font-weight:600;color:var(--navy);}
+  .aside h3{font-size:20px;font-weight:600;margin-bottom:12px;}
+  .aside p{font-size:16.5px;color:var(--ink-soft);line-height:1.6;}
+  .aside .mail{margin-top:18px;padding-top:18px;border-top:1px solid var(--rule-soft);font-size:16.5px;}
+  .aside .mail a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--navy);}
+
+  /* ---------- faq ---------- */
+  .faq-item{border-top:1px solid var(--rule);padding:24px 0 6px;max-width:68ch;}
+  .faq-item:last-child{border-bottom:1px solid var(--rule);padding-bottom:24px;}
+  .faq-item h3{font-size:19.5px;font-weight:600;margin-bottom:8px;}
+  .faq-item p{font-size:16.8px;color:var(--ink-soft);line-height:1.65;}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--rule);padding:36px 0 44px;}
+  .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline;}
+  footer .fm{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;}
+  footer p{font-family:var(--sans);font-size:12.5px;color:var(--ink-soft);}
+
+  @keyframes fadein{from{opacity:0;}to{opacity:1;}}
+  body{animation:fadein .5s ease-in;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:820px){
+    .items{grid-template-columns:1fr;}
+    .item{padding:24px 0 4px;}
+    .item + .item{border-left:none;border-top:1px solid var(--rule-soft);padding-left:0;}
+    .word-body{grid-template-columns:1fr;}
+    .word-page{margin:14px;padding:28px 22px;}
+    .view-track p{margin-left:-8px;padding-left:10px;}
+    .word-markup{padding:2px 14px 16px;}
+    .basis{padding:26px 22px;}
+    .basis-grid{grid-template-columns:1fr;gap:26px;}
+    .prow{grid-template-columns:1fr;gap:3px;}
+    .view-toggle button{padding:10px 12px;font-size:12.5px;}
+    .tiers{grid-template-columns:1fr;}
+    .tier h3{min-height:0;}
+    .form-grid{grid-template-columns:1fr;gap:36px;}
+    section{padding:54px 0;}
+    .hero{padding:60px 0 56px;}
+    h2{font-size:27px;}
+    body{font-size:17px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top">Second Reader<span>Academic Editing</span></a>
+    <nav>
+      <a href="#problem">The Problem</a>
+      <a href="#method">Method</a>
+      <a href="#sample-work">Sample</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#get-sample">Free Sample</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1 · HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <h1>Your research should be judged on its merits — never on its English.</h1>
+      <p class="sub">Second Reader profiles your writing style from your previous publications, deeply edits your manuscript within that voice, and verifies every reference it carries — so a sound paper is never rejected for its language.</p>
+      <p class="principle">We develop and deeply edit your draft — never write from scratch.</p>
+      <div class="cta-row">
+        <a class="btn" href="#get-sample">Get a free 3-page sample</a>
+        <span class="cta-note">No obligation. Returned within 48 hours.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 · THE PROBLEM -->
+  <section id="problem">
+    <div class="wrap">
+      <p class="label">The Problem</p>
+      <h2>Good science is being lost in translation.</h2>
+      <div class="items">
+        <div class="item">
+          <span class="num">01</span>
+          <h3>Rejected for language, not for science</h3>
+          <p>Reviewers return sound work with “major revision — English” or reject it outright, and the findings wait another year to be read.</p>
+        </div>
+        <div class="item">
+          <span class="num">02</span>
+          <h3>References that don’t check out</h3>
+          <p>Mismatched, incomplete, or unverifiable citations quietly undermine a manuscript’s credibility — often without the author ever knowing.</p>
+        </div>
+        <div class="item">
+          <span class="num">03</span>
+          <h3>Editing that erases your voice</h3>
+          <p>Generic editing services return fluent text that no longer sounds like you — flattened, homogenised, and disconnected from your earlier work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · METHOD -->
+  <section id="method">
+    <div class="wrap">
+      <p class="label">Method</p>
+      <h2>Three steps, in your voice.</h2>
+      <p class="lede measure">Our AI pipeline profiles your writing style from your previous publications, then edits within your voice. A human editor is accountable for every change.</p>
+      <div class="items">
+        <div class="item">
+          <span class="num">Step 1</span>
+          <h3>Style profiling</h3>
+          <p>We study your previous publications to learn your diction, sentence rhythm, and conventions — the fingerprint of your scholarly voice.</p>
+        </div>
+        <div class="item">
+          <span class="num">Step 2</span>
+          <h3>Deep editing</h3>
+          <p>Language and structure are edited together — sentences, paragraphs, and argument flow — always within the voice profiled in step one.</p>
+        </div>
+        <div class="item">
+          <span class="num">Step 3</span>
+          <h3>Reference verification</h3>
+          <p>Every reference is checked for existence, accuracy, and completeness against the published record, and corrected where it falls short.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · SAMPLE -->
+  <section id="sample-work">
+    <div class="wrap">
+      <p class="label">A Sample of the Work</p>
+      <h2>Your manuscript, returned with Track Changes.</h2>
+      <p class="lede measure" style="margin-bottom:26px;">This is exactly how an edited manuscript comes back to you: in Word, every change visible, every change yours to accept or reject. Switch the view to see the same paragraph three ways.</p>
+
+      <div class="view-toggle" role="tablist" aria-label="Sample view">
+        <button type="button" data-view-btn="original">Original</button>
+        <button type="button" data-view-btn="track" class="active">Track Changes</button>
+        <button type="button" data-view-btn="final">Final text</button>
+      </div>
+
+      <div class="word" id="wordMock" data-view="track">
+        <div class="word-title">
+          <span class="wlogo">W</span>
+          <span class="fname">Manuscript_draft.docx — Word</span>
+          <span class="wcontrols">— ▢ ✕</span>
+        </div>
+        <div class="word-ribbon">
+          <div class="ribbon-tabs">
+            <span>File</span><span>Home</span><span>Insert</span><span>Layout</span><span>References</span><span class="on">Review</span><span>View</span>
+          </div>
+          <div class="ribbon-tools">
+            <span class="rbox">Times New Roman</span>
+            <span class="rbox">12</span>
+            <span class="rbtn">B</span><span class="rbtn" style="font-style:italic;">I</span><span class="rbtn" style="text-decoration:underline;">U</span>
+            <span class="rsep"></span>
+            <span class="tc-on">Track Changes · On</span>
+            <span class="tc-sub">All Markup</span>
+          </div>
+        </div>
+        <div class="word-body">
+          <div class="word-page">
+            <p class="doc-title">Manuscript — Draft, §1 Introduction</p>
+            <div class="view-pane view-original">
+              <p>In recent years, the perovskite solar cells have attracted many attentions because of their high efficiency and low cost of fabrication. However, the stability of these devices under the humidity and heat is still a big problem that prevents their commercialization. In this study, we fabricated a novel encapsulation layer by using solution process, and the device could maintain 92% of initial efficiency after 1,000 hours exposure to ambient condition. This result suggests that our approach is very promising for solve the degradation problem, although more investigations are needed in the future.</p>
+            </div>
+            <div class="view-pane view-track">
+              <p>In recent years, <del>the </del>perovskite solar cells have attracted <del>many attentions</del><ins>considerable attention</ins><sup class="mk">1</sup> <del>because of</del><ins>for</ins> their high efficiency and low <del>cost of fabrication</del><ins>fabrication cost</ins>. <del>However, the stability of these devices under the humidity and heat is still a big problem that prevents their commercialization.</del><ins>Their stability under heat and humidity, however, remains a major obstacle to commercialisation.</ins><sup class="mk">2</sup> In this study, we fabricated a novel encapsulation layer by <del>using solution process</del><ins>a solution-based process</ins><del>, and the device could maintain</del><ins>; the encapsulated devices retained</ins> 92% of <ins>their </ins>initial efficiency after 1,000 hours <ins>of </ins>exposure to ambient <del>condition</del><ins>conditions</ins>. <del>This result suggests</del><ins>These results suggest</ins> that our approach is <del>very promising for solve the degradation problem</del><ins>a promising route to mitigating degradation</ins><sup class="mk">3</sup>, although <del>more investigations are needed in the future</del><ins>further investigation is needed</ins>.</p>
+            </div>
+            <div class="view-pane view-final">
+              <p>In recent years, perovskite solar cells have attracted considerable attention for their high efficiency and low fabrication cost. Their stability under heat and humidity, however, remains a major obstacle to commercialisation. In this study, we fabricated a novel encapsulation layer by a solution-based process; the encapsulated devices retained 92% of their initial efficiency after 1,000 hours of exposure to ambient conditions. These results suggest that our approach is a promising route to mitigating degradation, although further investigation is needed.</p>
+            </div>
+          </div>
+          <div class="word-markup">
+            <div class="balloon">
+              <p class="who">Editor <span>· 1 · Article &amp; noun form</span></p>
+              <p>“Attentions” is uncountable in academic English. “Considerable” also matches the register of your earlier papers.</p>
+            </div>
+            <div class="balloon">
+              <p class="who">Editor <span>· 2 · Sentence restructured</span></p>
+              <p>The contrast now sits mid-sentence — “however”, as in your previous publications — and the spelling follows your British conventions.</p>
+            </div>
+            <div class="balloon">
+              <p class="who">Editor <span>· 3 · Collocation</span></p>
+              <p>“Promising for solve” cannot stand. “A promising route to mitigating” keeps your meaning, and your cautious hedging.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sample-note">An illustrative sample, written for this page. We never publish or share client text.</p>
+
+      <div class="basis">
+        <h3>How this edit was produced</h3>
+        <p class="basis-intro">No edit begins with the manuscript. Our pipeline first profiles your previous publications and is trained on your own voice; the corrections above then follow that profile — so the edit sounds like you, not like a service.</p>
+        <div class="basis-grid">
+          <div class="profile-rows">
+            <div class="prow">
+              <p class="k">Sentence rhythm</p>
+              <p class="v">Long, subordinating sentences — one claim developed in full per sentence</p>
+            </div>
+            <div class="prow">
+              <p class="k">Preferred connectives</p>
+              <p class="v"><em>however</em> · <em>in contrast</em> · <em>moreover</em></p>
+            </div>
+            <div class="prow">
+              <p class="k">Terminology &amp; spelling</p>
+              <p class="v">British conventions — <em>commercialisation</em>, –ise endings, discipline terms as you use them</p>
+            </div>
+            <div class="prow">
+              <p class="k">Hedging level</p>
+              <p class="v">Cautious — <em>suggests</em>, <em>may indicate</em>, <em>is consistent with</em></p>
+            </div>
+            <div class="prow">
+              <p class="k">Citation style</p>
+              <p class="v">APA 7, author–date — each reference verified against the published record</p>
+            </div>
+          </div>
+          <figure>
+            <img src="assets/style-profile.webp" alt="Manuscript pages bearing red editorial marks, resolving into an abstract map of the author's style profile">
+            <figcaption>Your earlier publications, profiled: diction, rhythm, hedging, and citation habits — the basis every edit is checked against.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PRICING -->
+  <section id="pricing">
+    <div class="wrap">
+      <p class="label">Pricing</p>
+      <h2>Transparent, per word.</h2>
+      <div class="tiers">
+        <div class="tier">
+          <h3>Language Editing</h3>
+          <p class="price">$0.035<small> / word</small></p>
+          <p class="incl">Grammar, syntax, and usage corrected throughout the manuscript. Your argument, structure, and voice are left exactly as they are.</p>
+        </div>
+        <div class="tier">
+          <h3>Deep Editing + Structure</h3>
+          <p class="price">$0.07<small> / word</small></p>
+          <p class="incl">Everything in Language Editing, plus restructuring of sentences, paragraphs, and flow — carried out within your own voice.</p>
+        </div>
+        <div class="tier">
+          <h3>Complete with Reference Verification</h3>
+          <p class="price">$0.07<small> / word</small><br><small style="font-family:var(--sans);font-size:13.5px;color:var(--ink-soft);">+ $4 / reference</small></p>
+          <p class="incl">Everything in Deep Editing, plus every reference checked for existence, accuracy, and completeness, and corrected where needed.</p>
+        </div>
+      </div>
+      <p class="pricing-note">Word count is taken from the manuscript as submitted. The 3-page sample is free at every tier.</p>
+    </div>
+  </section>
+
+  <!-- 6 · CONFIDENTIALITY -->
+  <section class="conf">
+    <div class="wrap">
+      <p class="label">Confidentiality</p>
+      <h2>Your manuscript stays yours.</h2>
+      <p>Every manuscript is treated as <strong>strictly confidential</strong>, and we are glad to sign an <strong>NDA on request</strong> before any file changes hands. Payment is by ordinary international means — <strong>card or bank transfer</strong> — with a proper invoice for your institution’s records.</p>
+    </div>
+  </section>
+
+  <!-- 7 · SAMPLE FORM -->
+  <section id="get-sample">
+    <div class="wrap">
+      <p class="label">Free Sample</p>
+      <h2>Send three pages. Judge the edit, not the promise.</h2>
+      <div class="form-grid">
+        <div>
+          <form id="sampleForm" novalidate>
+            <div class="field">
+              <label for="file">Your manuscript — up to 3 pages</label>
+              <div class="filebox">
+                <input type="file" id="file" name="file" accept=".doc,.docx,.pdf,.tex" required>
+                <p class="filename" id="fileName"></p>
+              </div>
+              <p class="filehint">Word (.doc / .docx), PDF, or LaTeX (.tex). Three pages are enough for a representative sample.</p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@university.edu" required>
+            </div>
+            <div class="field">
+              <label for="note">Note <span class="opt">— optional (target journal, deadline, concerns)</span></label>
+              <textarea id="note" name="note"></textarea>
+            </div>
+            <button class="btn" type="submit">Request my free sample</button>
+          </form>
+          <div class="received" id="received">Received — your sample returns within 48 hours</div>
+        </div>
+        <aside class="aside">
+          <h3>How it works</h3>
+          <p>Send up to three pages of a current draft. We profile your style, edit the pages as we would the full manuscript, and return them within 48 hours — with no obligation to continue.</p>
+          <p class="mail">Prefer email? Write to us directly:<br><a href="mailto:samples@secondreader.example">samples@secondreader.example</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <p class="label">Questions</p>
+      <h2>FAQ</h2>
+      <div class="faq-item">
+        <h3>Do you write papers or chapters on an author’s behalf?</h3>
+        <p>No. We develop and deeply edit your existing draft — never write from scratch. The ideas, the data, and the voice remain entirely yours.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How is AI used in your process?</h3>
+        <p>Openly. Our pipeline profiles your writing style from your previous publications and assists the editing; a human editor is accountable for every change that reaches you. Nothing is applied to your text that a human editor has not reviewed and approved.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is my manuscript confidential?</h3>
+        <p>Yes. All manuscripts are treated as confidential, and we sign an NDA on request before receiving your files.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How long does the free sample take?</h3>
+        <p>Your edited sample returns within 48 hours of submission. Turnaround for a full manuscript is quoted individually once we see its length and tier.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I pay?</h3>
+        <p>By card or bank transfer — ordinary international payment, invoiced in US dollars at the per-word rates above.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <p class="fm">Second Reader</p>
+    <p>Academic editing &amp; reference verification · samples@secondreader.example</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var form = document.getElementById('sampleForm');
+    var fileInput = document.getElementById('file');
+    var fileName = document.getElementById('fileName');
+    var received = document.getElementById('received');
+    fileInput.addEventListener('change', function(){
+      if (fileInput.files && fileInput.files.length){
+        fileName.textContent = fileInput.files[0].name;
+        fileName.style.display = 'block';
+      } else {
+        fileName.style.display = 'none';
+      }
+    });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if (!fileInput.files || !fileInput.files.length){
+        fileInput.focus();
+        return;
+      }
+      var email = document.getElementById('email');
+      if (!email.value || email.value.indexOf('@') === -1){
+        email.focus();
+        return;
+      }
+      form.style.display = 'none';
+      received.style.display = 'block';
+      received.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  })();
+</script>
+
+<script>
+  (function(){
+    var mock = document.getElementById('wordMock');
+    var btns = document.querySelectorAll('[data-view-btn]');
+    btns.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        mock.setAttribute('data-view', btn.getAttribute('data-view-btn'));
+        btns.forEach(function(b){ b.classList.toggle('active', b === btn); });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
