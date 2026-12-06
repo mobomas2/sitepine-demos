@@ -543,14 +543,19 @@
       <h2 data-reveal>Send three pages. Judge the edit, not the promise.</h2>
       <div class="form-grid">
         <div data-reveal>
-          <form id="sampleForm" novalidate>
+          <form id="sampleForm" method="POST" action="https://formsubmit.co/mobomas@gmail.com" enctype="multipart/form-data" novalidate>
+            <input type="hidden" name="_subject" value="New sample request — Second Reader">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_autoresponse" value="Received — your sample returns within 48 hours">
+            <input type="hidden" name="_next" value="https://mobomas2.github.io/sitepine-demos/p/second-reader/?sent=1#get-sample">
             <div class="field">
               <label for="file">Your manuscript — up to 3 pages</label>
               <div class="filebox">
-                <input type="file" id="file" name="attachment" accept=".doc,.docx,.pdf,.tex" required>
+                <input type="file" id="file" name="attachment" accept="*/*" required>
                 <p class="filename" id="fileName"></p>
               </div>
-              <p class="filehint">Word (.doc / .docx), PDF, or LaTeX (.tex). Three pages are enough for a representative sample.</p>
+              <p class="filehint">Any file type is welcome — Word, PDF, LaTeX, plain text, or whatever your draft is in. Three pages are enough for a representative sample.</p>
             </div>
             <div class="field">
               <label for="email">Email</label>
@@ -615,7 +620,7 @@
 </footer>
 
 <script>
-  /* ---------- sample form (FormSubmit AJAX → mobomas@gmail.com) ---------- */
+  /* ---------- sample form (FormSubmit standard POST → mobomas@gmail.com; standard endpoint required for file attachments) ---------- */
   (function(){
     var form = document.getElementById('sampleForm');
     var fileInput = document.getElementById('file');
@@ -639,6 +644,10 @@
       if (window.__lenis){ window.__lenis.scrollTo(received, { offset: -120 }); }
       else { received.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
     }
+    /* returning from FormSubmit via _next (?sent=1): show the confirmation in place of the form */
+    if (/[?&]sent=1(?:&|#|$)/.test(window.location.search)){
+      showReceived();
+    }
     fileInput.addEventListener('change', function(){
       if (fileInput.files && fileInput.files.length){
         fileName.textContent = fileInput.files[0].name;
@@ -649,54 +658,30 @@
       }
     });
     form.addEventListener('submit', function(e){
-      e.preventDefault();
       hideError();
       if (!fileInput.files || !fileInput.files.length){
+        e.preventDefault();
         fileInput.focus();
         return;
       }
       var file = fileInput.files[0];
       if (file.size > MAX_BYTES){
+        e.preventDefault();
         showError('That file is larger than 10 MB. Please send a shorter excerpt instead — up to three pages is plenty.');
         return;
       }
       var email = document.getElementById('email');
       if (!email.value || email.value.indexOf('@') === -1){
+        e.preventDefault();
         email.focus();
         return;
       }
       /* honeypot: a filled trap field means a bot — quietly show the confirmation without sending */
       var honey = document.getElementById('honey');
-      if (honey && honey.value){ showReceived(); return; }
-      var fd = new FormData();
-      fd.append('attachment', file, file.name);
-      fd.append('email', email.value);
-      fd.append('note', document.getElementById('note').value || '');
-      fd.append('_subject', 'New sample request — Second Reader');
-      fd.append('_template', 'table');
-      fd.append('_captcha', 'false');
-      fd.append('_honey', '');
-      fd.append('_autoresponse', 'Received — your sample returns within 48 hours');
+      if (honey && honey.value){ e.preventDefault(); showReceived(); return; }
+      /* validation passed: let the native multipart POST go to FormSubmit so the file rides along as an email attachment */
       submitBtn.disabled = true;
-      var originalLabel = submitBtn.textContent;
       submitBtn.textContent = 'Sending…';
-      fetch('https://formsubmit.co/ajax/mobomas@gmail.com', {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: fd
-      }).then(function(res){
-        return res.json().catch(function(){ return {}; }).then(function(data){
-          if (res.ok && (data.success === 'true' || data.success === true)){
-            showReceived();
-          } else {
-            throw new Error('send failed');
-          }
-        });
-      }).catch(function(){
-        submitBtn.disabled = false;
-        submitBtn.textContent = originalLabel;
-        showError('Something went wrong while sending. Please email your pages directly to <a href="mailto:mobomas@gmail.com">mobomas@gmail.com</a> — we will reply within 48 hours.');
-      });
     });
   })();
 
