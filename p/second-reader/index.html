@@ -206,6 +206,8 @@
   .filehint{font-family:var(--sans);font-size:12.5px;color:var(--ink-soft);margin-top:8px;}
   .filename{font-family:var(--sans);font-size:13.5px;color:var(--navy);margin-top:8px;display:none;}
   .received{display:none;border:1px solid var(--navy);background:var(--paper-dim);padding:26px 28px;font-size:19px;font-weight:600;color:var(--navy);}
+  .form-error{display:none;border:1px solid #B02A22;background:#FDF3F2;padding:16px 18px;font-family:var(--sans);font-size:14.5px;line-height:1.55;color:#7E1B14;margin-top:18px;}
+  .form-error a{color:#7E1B14;font-weight:600;}
   .aside h3{font-size:20px;font-weight:600;margin-bottom:12px;}
   .aside p{font-size:16.5px;color:var(--ink-soft);line-height:1.6;}
   .aside .mail{margin-top:18px;padding-top:18px;border-top:1px solid var(--rule-soft);font-size:16.5px;}
@@ -545,7 +547,7 @@
             <div class="field">
               <label for="file">Your manuscript — up to 3 pages</label>
               <div class="filebox">
-                <input type="file" id="file" name="file" accept=".doc,.docx,.pdf,.tex" required>
+                <input type="file" id="file" name="attachment" accept=".doc,.docx,.pdf,.tex" required>
                 <p class="filename" id="fileName"></p>
               </div>
               <p class="filehint">Word (.doc / .docx), PDF, or LaTeX (.tex). Three pages are enough for a representative sample.</p>
@@ -558,14 +560,16 @@
               <label for="note">Note <span class="opt">— optional (target journal, deadline, concerns)</span></label>
               <textarea id="note" name="note"></textarea>
             </div>
-            <button class="btn" type="submit">Request my free sample</button>
+            <input type="text" name="_honey" id="honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit" id="submitBtn">Request my free sample</button>
           </form>
+          <p class="form-error" id="formError" role="alert"></p>
           <div class="received" id="received">Received — your sample returns within 48 hours</div>
         </div>
         <aside class="aside" data-reveal>
           <h3>How it works</h3>
           <p>Send up to three pages of a current draft. We profile your style, edit the pages as we would the full manuscript, and return them within 48 hours — with no obligation to continue.</p>
-          <p class="mail">Prefer email? Write to us directly:<br><a href="mailto:samples@secondreader.example">samples@secondreader.example</a></p>
+          <p class="mail">Prefer email? Write to us directly:<br><a href="mailto:mobomas@gmail.com">mobomas@gmail.com</a></p>
         </aside>
       </div>
     </div>
@@ -606,29 +610,54 @@
 <footer>
   <div class="wrap foot-in">
     <p class="fm">Second Reader</p>
-    <p>Academic editing &amp; reference verification · samples@secondreader.example</p>
+    <p>Academic editing &amp; reference verification · mobomas@gmail.com</p>
   </div>
 </footer>
 
 <script>
-  /* ---------- sample form (front-end only in v1/v2) ---------- */
+  /* ---------- sample form (FormSubmit AJAX → mobomas@gmail.com) ---------- */
   (function(){
     var form = document.getElementById('sampleForm');
     var fileInput = document.getElementById('file');
     var fileName = document.getElementById('fileName');
     var received = document.getElementById('received');
+    var formError = document.getElementById('formError');
+    var submitBtn = document.getElementById('submitBtn');
+    var MAX_BYTES = 10 * 1024 * 1024; /* 10 MB */
+    function showError(html){
+      formError.innerHTML = html;
+      formError.style.display = 'block';
+    }
+    function hideError(){
+      formError.style.display = 'none';
+      formError.innerHTML = '';
+    }
+    function showReceived(){
+      hideError();
+      form.style.display = 'none';
+      received.style.display = 'block';
+      if (window.__lenis){ window.__lenis.scrollTo(received, { offset: -120 }); }
+      else { received.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    }
     fileInput.addEventListener('change', function(){
       if (fileInput.files && fileInput.files.length){
         fileName.textContent = fileInput.files[0].name;
         fileName.style.display = 'block';
+        if (fileInput.files[0].size <= MAX_BYTES){ hideError(); }
       } else {
         fileName.style.display = 'none';
       }
     });
     form.addEventListener('submit', function(e){
       e.preventDefault();
+      hideError();
       if (!fileInput.files || !fileInput.files.length){
         fileInput.focus();
+        return;
+      }
+      var file = fileInput.files[0];
+      if (file.size > MAX_BYTES){
+        showError('That file is larger than 10 MB. Please send a shorter excerpt instead — up to three pages is plenty.');
         return;
       }
       var email = document.getElementById('email');
@@ -636,10 +665,38 @@
         email.focus();
         return;
       }
-      form.style.display = 'none';
-      received.style.display = 'block';
-      if (window.__lenis){ window.__lenis.scrollTo(received, { offset: -120 }); }
-      else { received.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      /* honeypot: a filled trap field means a bot — quietly show the confirmation without sending */
+      var honey = document.getElementById('honey');
+      if (honey && honey.value){ showReceived(); return; }
+      var fd = new FormData();
+      fd.append('attachment', file, file.name);
+      fd.append('email', email.value);
+      fd.append('note', document.getElementById('note').value || '');
+      fd.append('_subject', 'New sample request — Second Reader');
+      fd.append('_template', 'table');
+      fd.append('_captcha', 'false');
+      fd.append('_honey', '');
+      fd.append('_autoresponse', 'Received — your sample returns within 48 hours');
+      submitBtn.disabled = true;
+      var originalLabel = submitBtn.textContent;
+      submitBtn.textContent = 'Sending…';
+      fetch('https://formsubmit.co/ajax/mobomas@gmail.com', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: fd
+      }).then(function(res){
+        return res.json().catch(function(){ return {}; }).then(function(data){
+          if (res.ok && (data.success === 'true' || data.success === true)){
+            showReceived();
+          } else {
+            throw new Error('send failed');
+          }
+        });
+      }).catch(function(){
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+        showError('Something went wrong while sending. Please email your pages directly to <a href="mailto:mobomas@gmail.com">mobomas@gmail.com</a> — we will reply within 48 hours.');
+      });
     });
   })();
 
