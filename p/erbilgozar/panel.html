@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>پنل مدیریت مشتریان | AG CARS — اربیل‌گذر</title>
-<meta name="description" content="پنل مدیریت پروفایل مشتریان اربیل‌گذر — نسخهٔ نمایشی">
+<meta name="description" content="پنل مدیریت پروفایل مشتریان اربیل‌گذر">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0a0b; --bg2:#101013; --card:#151519; --card2:#1a1a20;
-  --line:rgba(255,255,255,.09); --gold:#c9a24b; --gold2:#e8cb7d; --gold-dim:rgba(201,162,75,.16);
-  --text:#f5f3ee; --silver:#c7c9cf; --muted:#8f9299; --radius:18px;
-  --green:#3ecf7a; --green-dim:rgba(62,207,122,.14);
+  --bg:#ffffff; --bg2:#f5f5f5; --card:#ffffff; --card2:#f5f5f5; --surface:#f5f5f5; --ink:#111111;
+  --line:#e7e7e7; --gold:#111111; --gold2:#111111; --gold-dim:rgba(17,17,17,.12);
+  --text:#111111; --silver:#444444; --muted:#6f6f6f; --radius:12px;
+  --green:#111111; --green-dim:rgba(17,17,17,.14);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -28,19 +28,18 @@ input,select,textarea{font-family:inherit}
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:12px 26px;font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid transparent;color:var(--text);background:none}
 .btn:active{transform:scale(.97)}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#a37f2e);color:#171205;box-shadow:0 8px 28px rgba(201,162,75,.28)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.38)}
-.btn-ghost{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.04)}
+.btn-gold{background:var(--ink);color:#fff;box-shadow:none}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:none}
+.btn-ghost{border-color:var(--line);background:#fff}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
-.btn-green{background:var(--green-dim);border-color:rgba(62,207,122,.45);color:#7fe6a8}
+.btn-green{background:var(--green-dim);border-color:rgba(17,17,17,.45);color:#f5f5f5}
 .btn-green:hover{border-color:var(--green)}
 .btn-sm{padding:9px 20px;font-size:.88rem}
 .btn-block{width:100%}
 
 /* ---------- login ---------- */
-.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(900px 480px at 50% -8%,rgba(201,162,75,.14),transparent 65%),var(--bg)}
-.login-card{width:100%;max-width:400px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:26px;padding:40px 30px 30px;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.5)}
-.logo-mark{width:64px;height:64px;margin:0 auto 16px;border:1.5px solid var(--gold);border-radius:16px;display:grid;place-items:center;font-weight:900;font-size:1.5rem;color:var(--gold);background:linear-gradient(145deg,rgba(201,162,75,.22),rgba(201,162,75,.04));letter-spacing:1px}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:none;max-width:400px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:40px 30px 30px;text-align:center;box-shadow:none}
+.logo-mark{width:64px;height:64px;margin:0 auto 16px;border-radius:16px;display:grid;place-items:center;font-weight:900;font-size:1.5rem;color:#fff;background:var(--ink);letter-spacing:1px}
 .login-card h1{font-size:1.35rem;font-weight:800}
 .login-card .sub{color:var(--muted);font-size:.9rem;margin:6px 0 26px}
 .login-fields{display:grid;gap:12px;text-align:start;margin-bottom:18px}
@@ -48,13 +47,13 @@ input,select,textarea{font-family:inherit}
 .field input,.field select,.field textarea{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:13px;padding:12px 15px;color:var(--text);font-size:.95rem;outline:none;transition:border-color .25s}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
 .field textarea{resize:vertical;min-height:84px}
-.demo-note{margin-top:18px;font-size:.8rem;color:var(--muted);border:1px dashed rgba(201,162,75,.4);border-radius:12px;padding:9px 12px;background:rgba(201,162,75,.05)}
+.demo-note{margin-top:18px;font-size:.8rem;color:var(--muted);border:1px dashed rgba(17,17,17,.4);border-radius:12px;padding:9px 12px;background:rgba(17,17,17,.05)}
 .back-site{display:inline-block;margin-top:16px;font-size:.85rem;color:var(--silver)}
 .back-site:hover{color:var(--gold2)}
 
 /* ---------- app shell ---------- */
 .app{max-width:1060px;margin:0 auto;padding:0 18px 70px}
-.topbar{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:0 18px}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(17,17,17,.86);border-bottom:1px solid var(--line);padding:0 18px}
 .topbar-in{display:flex;align-items:center;gap:14px;height:64px;max-width:1060px;margin:0 auto}
 .topbar .logo-mark{width:40px;height:40px;font-size:1rem;border-radius:11px;margin:0}
 .topbar .tt{line-height:1.3}
@@ -63,14 +62,14 @@ input,select,textarea{font-family:inherit}
 .topbar .sp{margin-inline-start:auto;display:flex;gap:9px;align-items:center}
 .icon-btn{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);background:var(--card2);color:var(--gold2);transition:.25s;flex-shrink:0}
 .icon-btn:hover{border-color:var(--gold);background:var(--gold-dim)}
-.sample-badge{font-size:.72rem;font-weight:700;color:var(--gold2);border:1px solid rgba(201,162,75,.5);background:var(--gold-dim);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.sample-badge{font-size:.72rem;font-weight:700;color:var(--gold2);border:1px solid rgba(17,17,17,.5);background:var(--gold-dim);border-radius:999px;padding:4px 12px;white-space:nowrap}
 
 /* ---------- dashboard ---------- */
 .page-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 18px}
 .page-head h2{font-size:1.45rem;font-weight:800}
 .page-head .sp{margin-inline-start:auto}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:22px}
-.stat{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
 .stat .n{font-size:1.7rem;font-weight:900;color:var(--gold2);line-height:1.2}
 .stat .t{font-size:.82rem;color:var(--silver);margin-top:3px}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
@@ -79,10 +78,10 @@ input,select,textarea{font-family:inherit}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .filters button{border:1px solid var(--line);background:var(--card);color:var(--silver);border-radius:999px;padding:7px 15px;font-size:.83rem;font-weight:600;transition:.25s}
 .filters button:hover{border-color:var(--gold);color:var(--gold2)}
-.filters button.on{color:#171205;background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:transparent;font-weight:800}
+.filters button.on{color:#fff;background:var(--ink);border-color:transparent;font-weight:800}
 .cust-list{display:grid;gap:11px}
-.cust{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;cursor:pointer;transition:border-color .25s,transform .25s;text-align:start;width:100%;color:var(--text)}
-.cust:hover{border-color:rgba(201,162,75,.55);transform:translateY(-2px)}
+.cust{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;cursor:pointer;transition:border-color .25s,transform .25s;text-align:start;width:100%;color:var(--text)}
+.cust:hover{border-color:rgba(17,17,17,.55);transform:translateY(-2px)}
 .cust .ava{width:48px;height:48px;border-radius:50%;background:var(--gold-dim);border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:1.05rem;flex-shrink:0}
 .cust .who{min-width:0}
 .cust .who b{display:block;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -90,14 +89,14 @@ input,select,textarea{font-family:inherit}
 .cust .meta{margin-inline-start:auto;text-align:end;flex-shrink:0}
 .cust .meta .car{font-size:.86rem;color:var(--silver);display:block}
 .cust .meta .date{font-size:.74rem;color:var(--muted);display:block}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;border-radius:999px;padding:4px 12px;border:1px solid rgba(201,162,75,.5);color:var(--gold2);background:var(--gold-dim);white-space:nowrap}
-.chip.done{border-color:rgba(62,207,122,.5);color:#7fe6a8;background:var(--green-dim)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;border-radius:999px;padding:4px 12px;border:1px solid rgba(17,17,17,.5);color:var(--gold2);background:var(--gold-dim);white-space:nowrap}
+.chip.done{border-color:rgba(17,17,17,.5);color:#f5f5f5;background:var(--green-dim)}
 .empty{border:1px dashed var(--line);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted);font-size:.92rem}
 
 /* ---------- profile ---------- */
 .crumb{display:inline-flex;align-items:center;gap:8px;color:var(--silver);font-size:.9rem;font-weight:600;margin:24px 0 14px;background:none;border:none}
 .crumb:hover{color:var(--gold2)}
-.prof-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:22px}
+.prof-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
 .prof-head .ava{width:62px;height:62px;border-radius:50%;background:var(--gold-dim);border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:1.4rem;flex-shrink:0}
 .prof-head h3{font-size:1.3rem;font-weight:800}
 .prof-head .sub{color:var(--muted);font-size:.85rem}
@@ -109,15 +108,15 @@ input,select,textarea{font-family:inherit}
 .step.done::before{background:var(--gold)}
 .step .dot{width:43px;height:43px;margin:0 auto 9px;border-radius:50%;background:var(--card2);border:1.5px solid var(--line);display:grid;place-items:center;color:var(--muted);position:relative;z-index:1;font-weight:800;font-size:.92rem}
 .step.done .dot{border-color:var(--gold);background:var(--gold-dim);color:var(--gold2)}
-.step.now .dot{border-color:var(--gold);background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;box-shadow:0 0 0 6px var(--gold-dim)}
+.step.now .dot{border-color:var(--gold);background:var(--ink);color:#fff;box-shadow:0 0 0 6px var(--gold-dim)}
 .step .lb{font-size:.8rem;color:var(--muted);font-weight:600;line-height:1.5}
 .step.done .lb{color:var(--silver)}
 .step.now .lb{color:var(--gold2);font-weight:800}
 .advance-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 26px}
 .advance-row .hint{font-size:.83rem;color:var(--muted)}
-.done-banner{display:flex;align-items:center;gap:10px;background:var(--green-dim);border:1px solid rgba(62,207,122,.45);color:#7fe6a8;border-radius:14px;padding:12px 17px;font-weight:700;font-size:.92rem;margin:14px 0 26px}
+.done-banner{display:flex;align-items:center;gap:10px;background:var(--green-dim);border:1px solid rgba(17,17,17,.45);color:#f5f5f5;border-radius:14px;padding:12px 17px;font-weight:700;font-size:.92rem;margin:14px 0 26px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.panel-card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.panel-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .panel-card h4{font-size:1rem;font-weight:800;color:var(--gold2);margin-bottom:14px;display:flex;align-items:center;gap:9px}
 .kv{display:grid;gap:11px}
 .kv .row{display:flex;gap:10px;font-size:.92rem}
@@ -129,21 +128,21 @@ input,select,textarea{font-family:inherit}
 .file-grid figure{width:118px}
 .file-grid img{width:118px;height:88px;object-fit:cover;border-radius:13px;border:1px solid var(--line)}
 .file-grid figcaption{font-size:.72rem;color:var(--muted);margin-top:5px;text-align:center}
-.receipt{width:170px;border:1.5px dashed rgba(201,162,75,.6);border-radius:13px;background:linear-gradient(160deg,rgba(201,162,75,.14),rgba(201,162,75,.03));padding:13px 14px;font-size:.78rem}
+.receipt{width:170px;border:1.5px dashed rgba(17,17,17,.6);border-radius:13px;background:var(--gold-dim);padding:13px 14px;font-size:.78rem}
 .receipt b{display:block;color:var(--gold2);font-size:.86rem;margin-bottom:7px}
 .receipt .r-row{display:flex;justify-content:space-between;gap:8px;color:var(--silver);padding:2.5px 0}
 .receipt .r-row span:first-child{color:var(--muted)}
 .no-file{font-size:.85rem;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:11px 14px}
 
 /* ---------- form ---------- */
-.form-card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:26px;max-width:640px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;max-width:640px}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .form-grid .full{grid-column:1/-1}
 .success-box{text-align:center;padding:16px 6px}
-.success-box .ok-ic{width:70px;height:70px;margin:0 auto 16px;border-radius:50%;background:var(--green-dim);border:1.5px solid rgba(62,207,122,.55);display:grid;place-items:center;color:#7fe6a8}
+.success-box .ok-ic{width:70px;height:70px;margin:0 auto 16px;border-radius:50%;background:var(--green-dim);border:1.5px solid rgba(17,17,17,.55);display:grid;place-items:center;color:#f5f5f5}
 .success-box h3{font-size:1.2rem;font-weight:800;margin-bottom:8px}
 .success-box p{color:var(--silver);font-size:.93rem;margin-bottom:22px}
-.toast{position:fixed;bottom:22px;inset-inline:0;margin:0 auto;width:max-content;max-width:92vw;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;font-weight:800;font-size:.9rem;border-radius:999px;padding:11px 24px;box-shadow:0 16px 40px rgba(0,0,0,.5);z-index:99;opacity:0;transform:translateY(16px);pointer-events:none;transition:.35s}
+.toast{position:fixed;bottom:22px;inset-inline:0;margin:0 auto;width:max-content;max-width:92vw;background:var(--ink);color:#fff;font-weight:800;font-size:.9rem;border-radius:999px;padding:11px 24px;box-shadow:0 16px 40px rgba(0,0,0,.5);z-index:99;opacity:0;transform:translateY(16px);pointer-events:none;transition:.35s}
 .toast.show{opacity:1;transform:none}
 
 @media(max-width:760px){
@@ -161,7 +160,7 @@ input,select,textarea{font-family:inherit}
   .prof-head .acts .btn{flex:1}
   .topbar .tt span{display:none}
 }
-.src-badge{display:inline-block;border:1px solid rgba(201,162,75,.6);color:var(--gold2);background:rgba(201,162,75,.12);font-size:.68rem;font-weight:700;border-radius:999px;padding:1px 9px;margin-inline-start:7px;vertical-align:1px}
+.src-badge{display:inline-block;border:1px solid rgba(17,17,17,.6);color:var(--gold2);background:rgba(17,17,17,.12);font-size:.68rem;font-weight:700;border-radius:999px;padding:1px 9px;margin-inline-start:7px;vertical-align:1px}
 </style>
 </head>
 <body>
@@ -177,7 +176,7 @@ input,select,textarea{font-family:inherit}
       <div class="field"><label for="login-pass">رمز عبور</label><input id="login-pass" type="password" value="••••••••"></div>
     </div>
     <button class="btn btn-gold btn-block" id="btn-login" type="button">ورود به پنل</button>
-    <div class="demo-note">نسخهٔ نمایشی — این صفحه نمونهٔ پنلی است که روی سایت اصلی پیاده‌سازی می‌شود و داده‌های آن نمونه‌اند.</div>
+    <div class="demo-note">این پنل روی سایت اصلی شما پیاده‌سازی می‌شود؛ داده‌های فعلی نمونه‌اند.</div>
     <a class="back-site" href="index.html">← بازگشت به سایت</a>
   </div>
 </div>
@@ -441,7 +440,7 @@ function fileGroup(c, kind, title) {
         <div class="r-row"><span>مبلغ</span><span>${esc(f.amount)}</span></div>
         <div class="r-row"><span>تاریخ</span><span>${esc(f.date)}</span></div>
         <div class="r-row"><span>شمارهٔ پرونده</span><span class="ltr">${esc(f.no)}</span></div>
-        <div class="r-row"><span>وضعیت</span><span style="color:#7fe6a8">ثبت‌شده ✓</span></div>
+        <div class="r-row"><span>وضعیت</span><span style="color:#f5f5f5">ثبت‌شده ✓</span></div>
       </div>`).join('') + '</div>';
   } else {
     inner = '<div class="file-grid">' + files.map(f => `
