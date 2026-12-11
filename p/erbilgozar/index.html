@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AG CARS | اربیل‌گذر — از انتخاب در اربیل تا تحویل در ایران</title>
-<meta name="description" content="کارگزاری تخصصی خودروهای گذرموقت؛ انتخاب و خرید در اربیل، کارشناسی، گذرموقت و تحویل در ایران.">
+<meta name="description" content="کارگزاری تخصصی خودروهای گذرموقت و منطقهٔ آزاد؛ انتخاب و خرید در اربیل، کارشناسی، ارسال و تحویل در ایران.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* پالت تک‌رنگ طبق گفتهٔ خانم آگاهی: سیاه + سفید + یک طوسی یکدست */
+/* پالت تک‌رنگ طبق گفتهٔ خانم آگاهی: سیاه + سفید + یک طوسی یکدست — سفید و شاد */
 :root{
   --bg:#ffffff; --surface:#f5f5f5; --ink:#111111; --muted:#6f6f6f;
-  --line:#e7e7e7; --radius:12px;
+  --line:#e7e7e7; --radius:16px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -20,137 +20,121 @@ body{background:var(--bg);color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-s
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-section{padding:88px 0}
-.sec-head{margin-bottom:36px}
-.sec-head .kicker{color:var(--muted);font-weight:800;font-size:.85rem;margin-bottom:4px}
-.sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;line-height:1.4}
-.sec-head p{color:var(--muted);margin-top:6px;font-size:1rem;max-width:600px}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
 
-/* header — مینیمال */
-header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:12px;height:60px}
+/* header — مینیمال: فقط نشان و نام، بدون واتساپ */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;height:60px}
 .logo{display:flex;align-items:center;gap:10px}
 .logo-mark{width:38px;height:38px;background:var(--ink);color:#fff;border-radius:9px;display:grid;place-items:center;font-weight:900;font-size:.95rem;letter-spacing:1px}
 .logo-txt{line-height:1.25}
 .logo-txt b{display:block;font-size:.95rem;letter-spacing:2px}
 .logo-txt span{font-size:.72rem;color:var(--muted)}
-.head-wa{margin-inline-start:auto;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;font-weight:800;font-size:.9rem;border-radius:999px;padding:9px 18px;white-space:nowrap}
+
+/* تیتر کوتاه + موج تک‌رنگ Haikei */
+.hero{position:relative;padding:56px 0 40px;text-align:center;overflow:hidden}
+.hero-waves{position:absolute;inset:auto 0 0 0;width:100%;height:200px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .kicker{color:var(--muted);font-weight:800;font-size:.9rem;margin-bottom:10px}
+.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);font-weight:900;line-height:1.5;max-width:680px;margin:0 auto}
+.hero p{color:var(--muted);font-size:1rem;margin:12px auto 0}
+
+/* چهار گزینه — تمام ساختار صفحهٔ اول، پایینش چیزی نیست */
+.options{padding:8px 0 30px;display:flex;flex-direction:column;gap:14px}
+@keyframes optIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.opt{animation:optIn .7s cubic-bezier(.22,.8,.3,1) both}
+.opt:nth-child(2){animation-delay:.1s}.opt:nth-child(3){animation-delay:.2s}.opt:nth-child(4){animation-delay:.3s}
+@media(prefers-reduced-motion:reduce){.opt{animation:none}}
+.opt{border:1.5px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;transition:border-color .25s}
+.opt.open{border-color:var(--ink)}
+.opt-head{width:100%;display:flex;align-items:center;gap:16px;padding:22px;background:none;border:0;cursor:pointer;font-family:inherit;text-align:right;color:var(--ink)}
+.opt-ico{flex:none;width:52px;height:52px;border-radius:14px;background:var(--surface);display:grid;place-items:center;color:var(--ink);transition:background .25s,color .25s}
+.opt.open .opt-ico{background:var(--ink);color:#fff}
+.opt-tx{flex:1;min-width:0}
+.opt-tx b{display:block;font-size:1.2rem;font-weight:900;line-height:1.4}
+.opt-tx span{color:var(--muted);font-size:.92rem}
+.opt-chev{flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:transform .35s,background .25s,color .25s}
+.opt.open .opt-chev{transform:rotate(180deg);background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1)}
+.opt.open .opt-panel{grid-template-rows:1fr}
+.opt-panel-in{overflow:hidden;min-height:0}
+.opt-body{padding:2px 22px 24px;border-top:1px solid var(--line);margin:0 0;padding-top:18px}
+.opt-body p.lead{color:var(--muted);font-size:.98rem;margin-bottom:14px}
+.mini-steps{display:flex;flex-direction:column;gap:0;margin-bottom:18px}
+.mini-steps div{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.mini-steps div:last-child{border-bottom:0}
+.mini-steps b{color:var(--muted);font-weight:900;flex:none}
+.mini-steps span{color:var(--muted)}
+.mini-steps strong{font-weight:800}
 
 /* buttons — همه مشکی/سفید */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:16px 34px;font-weight:800;font-size:1.05rem;border:1px solid var(--ink);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 32px;font-weight:800;font-size:1.02rem;border:1px solid var(--ink);cursor:pointer;transition:transform .2s,background .2s,color .2s;font-family:inherit}
 .btn:active{transform:scale(.98)}
 .btn-black{background:var(--ink);color:#fff}
 .btn-black:hover{background:#2a2a2a}
 .btn-ghost{background:#fff;color:var(--ink)}
 .btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-wide{width:100%}
 
-/* hero — تیتر + یک خط + یک دکمه (فقط دیدن ماشین‌ها) + یک عنصر بصری، موج Haikei تک‌رنگ در پس‌زمینه */
-.hero{position:relative;padding:84px 0 0;text-align:center;overflow:hidden}
-.hero-waves{position:absolute;inset:auto 0 0 0;width:100%;height:340px;pointer-events:none}
-.hero .wrap{position:relative;z-index:1}
-.hero .kicker{color:var(--muted);font-weight:800;font-size:.9rem;margin-bottom:12px}
-.hero h1{font-size:clamp(2rem,5.6vw,3.4rem);font-weight:900;line-height:1.45;max-width:800px;margin:0 auto}
-.hero p{color:var(--muted);font-size:1.05rem;margin:16px auto 0}
-.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
-.hero-ctas .btn{min-width:220px}
-.hero-photo{margin:52px auto 0;max-width:920px;border-radius:16px;overflow:hidden}
-.hero-photo img{width:100%;height:min(440px,58vw);object-fit:cover}
-
-/* services — ردیف‌های ساده */
-.svc-list{border-top:1px solid var(--line)}
-.svc-row{display:flex;align-items:center;gap:22px;padding:26px 4px;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.svc-row .n{color:var(--muted);font-weight:900;font-size:.9rem;min-width:30px}
-.svc-row .tx{flex:1;min-width:240px}
-.svc-row h3{font-size:1.15rem;font-weight:800}
-.svc-row p{color:var(--muted);font-size:.95rem}
-.call{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:700;font-size:.9rem;white-space:nowrap}
-.call:hover{border-color:var(--ink)}
-
-/* cars */
-.cars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:900px){.cars-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.cars-grid{grid-template-columns:1fr}}
-.car{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
-.car-media{position:relative;display:block}
-.car-media img{width:100%;height:200px;object-fit:cover}
-.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--ink);color:#fff;font-size:.78rem;font-weight:700;border-radius:999px;padding:4px 12px}
-.badge.b-sold{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.car-body{padding:14px 16px 16px}
-.car-body h3{font-size:1.05rem;font-weight:800}
-.car-meta{color:var(--muted);font-size:.88rem;margin:2px 0 12px}
-.car-ctas{display:flex;gap:10px}
-.car-ctas a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:10px;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:#fff}
-.car-ctas a.wa{background:var(--ink);border-color:var(--ink);color:#fff}
-.center-btn{text-align:center;margin-top:36px}
-
-/* مقایسهٔ قبل/بعد — پورت Motion Primitives image-comparison به وانیلا */
-.compare{position:relative;max-width:920px;margin:0 auto;border-radius:16px;overflow:hidden;direction:ltr;touch-action:none;user-select:none}
-.compare img{width:100%;height:min(440px,60vw);object-fit:cover;pointer-events:none}
+/* مقایسهٔ قبل/بعد داخل گزینهٔ گذر موقت */
+.compare{position:relative;border-radius:14px;overflow:hidden;direction:ltr;touch-action:none;user-select:none;margin-bottom:10px}
+.compare img{width:100%;height:min(320px,58vw);object-fit:cover;pointer-events:none}
 .compare .after{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
 .compare .handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px);cursor:ew-resize;z-index:3}
-.compare .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.3)}
-.compare .tag{position:absolute;top:14px;z-index:2;background:var(--ink);color:#fff;font-size:.8rem;font-weight:800;border-radius:999px;padding:5px 14px;direction:rtl}
-.compare .tag.r{right:14px}
-.compare .tag.l{left:14px;background:#fff;color:var(--ink)}
-.compare-cap{text-align:center;color:var(--muted);font-size:.92rem;margin-top:16px}
+.compare .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.compare .tag{position:absolute;top:12px;z-index:2;background:var(--ink);color:#fff;font-size:.78rem;font-weight:800;border-radius:999px;padding:5px 13px;direction:rtl}
+.compare .tag.r{right:12px}
+.compare .tag.l{left:12px;background:#fff;color:var(--ink)}
+.compare-cap{color:var(--muted);font-size:.88rem;text-align:center;margin-bottom:16px}
 
-/* order */
-.order-top{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-bottom:34px}
-.order-top .sec-head{margin-bottom:0;flex:1;min-width:260px}
-#routeLottie{width:190px;height:142px;flex:none}
-.steps-line{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
-.steps-line span{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.92rem;font-weight:700;background:#fff}
+/* سفارش ماشین — Lottie مسیر + فرم */
+.order-top{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.order-top .lead{flex:1;min-width:230px;margin-bottom:0}
+#routeLottie{width:170px;height:128px;flex:none}
+.steps-line{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 20px}
+.steps-line span{border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.88rem;font-weight:700;background:#fff}
 .steps-line b{color:var(--muted);margin-inline-end:6px}
-.order-form{border:1px solid var(--line);border-radius:16px;padding:30px;background:#fff}
-.order-form h3{font-size:1.2rem;font-weight:900;margin-bottom:4px}
-.of-intro{color:var(--muted);font-size:.95rem;margin-bottom:20px}
-.of-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:700px){.of-grid{grid-template-columns:1fr}}
+.order-form{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.order-form h3{font-size:1.12rem;font-weight:900;margin-bottom:4px}
+.of-intro{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.of-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.of-grid{grid-template-columns:1fr}}
 .of-field.full{grid-column:1/-1}
 .of-field label{font-weight:700;font-size:.92rem}
-.of-field .opt{color:var(--muted);font-size:.8rem}
-.of-field input,.of-field select,.of-field textarea{width:100%;margin-top:6px;border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);outline:none}
+.of-field .opt-l{color:var(--muted);font-size:.8rem}
+.of-field input,.of-field select,.of-field textarea{width:100%;margin-top:6px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);outline:none}
 .of-field input:focus,.of-field select:focus,.of-field textarea:focus{border-color:var(--ink)}
-.of-field textarea{resize:vertical;min-height:84px}
+.of-field textarea{resize:vertical;min-height:80px}
 .of-err{display:none;color:var(--ink);font-weight:700;font-size:.85rem;margin-top:5px}
 .of-field.invalid .of-err{display:block}
 .of-field.invalid input{border-color:var(--ink);border-width:2px}
 .hint{color:var(--muted);font-size:.83rem;margin-top:5px;display:block}
-.of-submit{width:100%;margin-top:22px}
-.of-under{text-align:center;color:var(--muted);font-size:.88rem;margin-top:14px}
-.order-success{border:1px solid var(--line);border-radius:16px;padding:34px;text-align:center;background:var(--surface)}
-.order-success h3{font-size:1.3rem;font-weight:900}
+.of-submit{width:100%;margin-top:20px}
+.of-under{text-align:center;color:var(--muted);font-size:.86rem;margin-top:12px}
+.order-success{border:1px solid var(--line);border-radius:14px;padding:28px;text-align:center;background:var(--surface)}
+.order-success h3{font-size:1.25rem;font-weight:900}
 .file-no{font-weight:900}
-.os-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.os-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
 
-/* profile */
-.profile-card{border:1px solid var(--line);border-radius:16px;padding:28px;background:#fff}
-.pc-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.pc-ava{width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:900}
-.pc-head b{display:block}
-.pc-head span{color:var(--muted);font-size:.88rem}
-.pc-badge{margin-inline-start:auto;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:700;color:var(--ink)!important}
-.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
-@media(max-width:640px){.pc-grid{grid-template-columns:1fr}}
-.pc-grid div{background:var(--surface);border-radius:10px;padding:12px 14px}
-.pc-grid small{color:var(--muted);display:block;font-size:.8rem}
-.pc-stages{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.pc-stages span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.86rem;color:var(--muted)}
-.pc-stages span.done{background:var(--ink);border-color:var(--ink);color:#fff}
-.pc-stages span.now{border-color:var(--ink);color:var(--ink);font-weight:800}
-
-/* footer — سفید و روشن، بدون بخش تیره */
-footer{background:#fff;color:var(--ink);border-top:1px solid var(--line);padding:64px 0 40px}
-.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px}
-@media(max-width:860px){.foot-grid{grid-template-columns:1fr}}
-footer p{color:var(--muted);font-size:.94rem}
-footer h4{font-weight:900;margin-bottom:14px}
-.cbtn{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 18px;margin-bottom:10px;font-size:.92rem;font-weight:600;color:var(--ink)}
+/* ارتباط با فروش — تنها جای واتساپ */
+.contact-list{display:flex;flex-direction:column;gap:10px}
+.cbtn{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:14px 20px;font-size:.96rem;font-weight:700;color:var(--ink)}
 .cbtn:hover{border-color:var(--ink)}
-footer .li{display:block;color:var(--muted);padding:5px 0;font-size:.94rem}
-footer .li:hover{color:var(--ink)}
-.wa-float{position:fixed;bottom:20px;inset-inline-end:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.cbtn.main{background:var(--ink);color:#fff;border-color:var(--ink);justify-content:center;font-size:1.05rem;padding:16px 20px}
+.cbtn .grow{flex:1}
+
+/* فوتر خیلی کوچک — فقط لینک‌های ادمین */
+footer{border-top:1px solid var(--line);padding:20px 0 26px;margin-top:10px}
+.foot-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.86rem}
+.foot-in .sp{margin-inline-start:auto;display:flex;gap:16px;flex-wrap:wrap}
+.foot-in a:hover{color:var(--ink)}
+@media(max-width:560px){
+  .hero{padding:40px 0 28px}
+  .opt-head{padding:18px}
+  .opt-body{padding-inline:18px}
+  .opt-ico{width:46px;height:46px}
+  .opt-tx b{font-size:1.08rem}
+}
 </style>
 </head>
 <body>
@@ -161,254 +145,194 @@ footer .li:hover{color:var(--ink)}
       <span class="logo-mark">AG</span>
       <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | اربیل × ایران</span></span>
     </a>
-    <a class="head-wa" href="https://wa.me/9647518685183" target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
-      تماس واتساپ
-    </a>
   </div>
 </header>
 
-<!-- HERO: تیتر + یک خط + یک دکمه (فقط دیدن ماشین‌ها، بدون واتساپ) + یک عکس؛ موج تک‌رنگ Haikei در پس‌زمینه -->
+<!-- تیتر کوتاه؛ بعد فقط چهار گزینه و پایینش هیچ‌چیز -->
 <div class="hero">
-  <svg class="hero-waves" viewBox="0 0 1440 340" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="#111111" opacity="0.04" d="M0,150 C240,70 480,230 720,150 C960,70 1200,230 1440,150 L1440,340 L0,340 Z"/>
-    <path fill="#111111" opacity="0.07" d="M0,210 C240,130 480,290 720,210 C960,130 1200,290 1440,210 L1440,340 L0,340 Z"/>
-    <path fill="#111111" opacity="0.11" d="M0,270 C240,200 480,330 720,270 C960,200 1200,330 1440,270 L1440,340 L0,340 Z"/>
+  <svg class="hero-waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#111111" opacity="0.04" d="M0,90 C240,40 480,140 720,90 C960,40 1200,140 1440,90 L1440,200 L0,200 Z"/>
+    <path fill="#111111" opacity="0.08" d="M0,140 C240,90 480,185 720,140 C960,90 1200,185 1440,140 L1440,200 L0,200 Z"/>
   </svg>
   <div class="wrap">
-    <div class="kicker">کارگزاری خودروهای گذرموقت</div>
+    <div class="kicker">کارگزاری خودروهای گذرموقت و منطقهٔ آزاد</div>
     <h1 id="heroTitle">ماشینت را در اربیل انتخاب کن، در ایران تحویل بگیر</h1>
-    <p>کارشناسی، خرید و تحویل — همه با ما، مرحله‌به‌مرحله و شفاف.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-black" href="shop.html">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6.5 17a2 2 0 1 0 4 0m3 0a2 2 0 1 0 4 0M3 17l1.7-6.2A2 2 0 0 1 6.6 9.3h10.8a2 2 0 0 1 1.9 1.5L21 17M7 9.3l1.8-3.6A2 2 0 0 1 10.6 4.6h2.8a2 2 0 0 1 1.8 1.1L17 9.3"/></svg>
-        دیدن ماشین‌ها
-      </a>
-    </div>
-    <div class="hero-photo reveal"><img src="media/hero.jpg" alt="نمایشگاه خودرو در اربیل"></div>
+    <p>یکی از چهار گزینه را انتخاب کن؛ توضیح هر کدام داخل خودش باز می‌شود.</p>
   </div>
 </div>
 
-<!-- ۰۱ خدمات — ردیف‌های ساده -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="kicker">۰۱ · خدمات</div>
-      <h2>خدمات ما</h2>
-    </div>
-    <div class="svc-list">
-      <div class="svc-row reveal">
-        <span class="n">۰۱</span>
-        <div class="tx"><h3>انتخاب و خرید در اربیل</h3><p>دسترسی مستقیم به موجودی نمایشگاه و بازار کردستان؛ خرید با قرارداد شفاف و رسید رسمی.</p></div>
-        <a class="call" href="tel:+9647507702677">نمایشگاه اربیل: <span class="ltr">+964 750 770 2677</span></a>
+<main class="wrap options" id="options">
+
+  <!-- ۱) ماشین منطقه آزاد -->
+  <div class="opt" id="opt-freezone">
+    <button class="opt-head" type="button" aria-expanded="false">
+      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4"/><path d="M4 5c3-2 6 2 9 0s5-1 7 0v8c-2-1-4-2-7 0s-6 2-9 0"/></svg></span>
+      <span class="opt-tx"><b>ماشین منطقه آزاد</b><span>تحویل در مناطق آزاد ایران، با مدارک کامل</span></span>
+      <span class="opt-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+    </button>
+    <div class="opt-panel"><div class="opt-panel-in"><div class="opt-body">
+      <p class="lead">خودرو را از موجودی اربیل انتخاب می‌کنید؛ کارشناسی و خرید با ماست و تحویل در منطقهٔ آزاد ایران انجام می‌شود.</p>
+      <div class="mini-steps">
+        <div><b>۱</b><p><strong>انتخاب از موجودی اربیل</strong> <span>— دسترسی مستقیم به نمایشگاه و بازار کردستان</span></p></div>
+        <div><b>۲</b><p><strong>کارشناسی و گزارش کامل</strong> <span>— بدنه، فنی و مدارک، پیش از خرید</span></p></div>
+        <div><b>۳</b><p><strong>ارسال و تحویل در منطقهٔ آزاد</strong> <span>— با قرارداد شفاف و مدارک کامل</span></p></div>
       </div>
-      <div class="svc-row reveal">
-        <span class="n">۰۲</span>
-        <div class="tx"><h3>کارشناسی و بازدید</h3><p>بازدید حضوری و بررسی بدنه، فنی و مدارک؛ گزارش کامل پیش از خرید ارسال می‌شود.</p></div>
-        <a class="call" href="tel:+989121132334">دفتر تهران: <span class="ltr">0912 113 23 34</span></a>
-      </div>
-      <div class="svc-row reveal">
-        <span class="n">۰۳</span>
-        <div class="tx"><h3>امور گذرموقت و تحویل</h3><p>گذرموقت، ترخیص و ارسال با ما؛ تحویل در تهران یا شهر شما با مدارک کامل.</p></div>
-        <a class="call" href="tel:+989001132334">دفتر تهران: <span class="ltr">0900 113 23 34</span></a>
-      </div>
-      <div class="svc-row reveal">
-        <span class="n">۰۴</span>
-        <div class="tx"><h3>تمدید و پیگیری</h3><p>بعد از تحویل هم کنارتان هستیم؛ تمدید گذرموقت و امور دوره‌ای خودرو با ما.</p></div>
-        <a class="call" href="https://wa.me/9647518685183" target="_blank" rel="noopener">پیگیری در واتساپ</a>
-      </div>
-    </div>
+      <a class="btn btn-black btn-wide" href="shop.html">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6.5 17a2 2 0 1 0 4 0m3 0a2 2 0 1 0 4 0M3 17l1.7-6.2A2 2 0 0 1 6.6 9.3h10.8a2 2 0 0 1 1.9 1.5L21 17M7 9.3l1.8-3.6A2 2 0 0 1 10.6 4.6h2.8a2 2 0 0 1 1.8 1.1L17 9.3"/></svg>
+        دیدن ماشین‌های منطقه آزاد
+      </a>
+    </div></div></div>
   </div>
-</section>
 
-<!-- ۰۲ نمایشگاه -->
-<section id="inventory" style="background:var(--surface);border-block:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="kicker">۰۲ · نمایشگاه</div>
-      <h2>ماشین‌های موجود در اربیل</h2>
-      <p>قیمت هر خودرو روز است و با تماس یا واتساپ اعلام می‌شود.</p>
-    </div>
-    <div class="cars-grid" id="homeGrid"></div>
-    <div class="center-btn reveal"><a class="btn btn-black" href="shop.html">همهٔ ماشین‌ها را ببین</a></div>
+  <!-- ۲) ماشین گذر موقت -->
+  <div class="opt" id="opt-temp">
+    <button class="opt-head" type="button" aria-expanded="false">
+      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="19" r="2.4"/><circle cx="19" cy="5" r="2.4"/><path d="M5 16.6V11a3 3 0 0 1 3-3h6a3 3 0 0 0 3-3" stroke-dasharray="3.5 3.5"/></svg></span>
+      <span class="opt-tx"><b>ماشین گذر موقت</b><span>خرید در اربیل، تحویل و تردد در ایران</span></span>
+      <span class="opt-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+    </button>
+    <div class="opt-panel"><div class="opt-panel-in"><div class="opt-body">
+      <p class="lead">ماشین را در اربیل انتخاب می‌کنید و با گذرموقت در ایران تحویل می‌گیرید؛ امور گذرموقت، ترخیص، ارسال و تمدید دوره‌ای با ماست.</p>
+      <div class="compare" id="compare">
+        <img src="media/car-charger.jpg" alt="انتخاب خودرو در اربیل">
+        <img class="after" src="media/car-charger2.jpg" alt="تحویل خودرو در ایران">
+        <span class="tag r">انتخاب در اربیل</span>
+        <span class="tag l">تحویل در ایران</span>
+        <div class="handle"><span class="knob">⇄</span></div>
+      </div>
+      <p class="compare-cap">دسته را بکش؛ سمت راست انتخاب در اربیل، سمت چپ تحویل در ایران.</p>
+      <div class="mini-steps">
+        <div><b>۱</b><p><strong>انتخاب و کارشناسی در اربیل</strong> <span>— گزارش کامل پیش از خرید</span></p></div>
+        <div><b>۲</b><p><strong>گذرموقت و ارسال</strong> <span>— همهٔ امور اداری و ترخیص با ما</span></p></div>
+        <div><b>۳</b><p><strong>تحویل در تهران یا شهر شما</strong> <span>— و تمدید گذرموقت بعد از تحویل هم با ما</span></p></div>
+      </div>
+      <a class="btn btn-black btn-wide" href="shop.html">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6.5 17a2 2 0 1 0 4 0m3 0a2 2 0 1 0 4 0M3 17l1.7-6.2A2 2 0 0 1 6.6 9.3h10.8a2 2 0 0 1 1.9 1.5L21 17M7 9.3l1.8-3.6A2 2 0 0 1 10.6 4.6h2.8a2 2 0 0 1 1.8 1.1L17 9.3"/></svg>
+        دیدن ماشین‌های گذر موقت
+      </a>
+    </div></div></div>
   </div>
-</section>
 
-<!-- نقطهٔ اوج: اسلایدر مقایسهٔ اربیل ← ایران -->
-<section id="journey">
-  <div class="wrap">
-    <div class="sec-head reveal" style="text-align:center">
-      <div class="kicker">مسیر خودرو</div>
-      <h2>از اربیل تا ایران</h2>
-      <p style="margin-inline:auto">دسته را بکش؛ سمت راست انتخاب در اربیل، سمت چپ تحویل در ایران.</p>
-    </div>
-    <div class="compare reveal" id="compare">
-      <img src="media/car-charger.jpg" alt="انتخاب خودرو در اربیل">
-      <img class="after" src="media/car-charger2.jpg" alt="تحویل خودرو در ایران">
-      <span class="tag r">انتخاب در اربیل</span>
-      <span class="tag l">تحویل در ایران</span>
-      <div class="handle"><span class="knob">⇄</span></div>
-    </div>
-    <p class="compare-cap">کارشناسی و خرید در اربیل، گذرموقت و ارسال، تحویل با مدارک کامل در ایران.</p>
+  <!-- ۳) سفارش ماشین -->
+  <div class="opt" id="order">
+    <button class="opt-head" type="button" aria-expanded="false">
+      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0"/><path d="M9 12h6M9 16h4"/></svg></span>
+      <span class="opt-tx"><b>سفارش ماشین</b><span>ماشینت در موجودی نیست؟ برایت پیدا می‌کنیم</span></span>
+      <span class="opt-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+    </button>
+    <div class="opt-panel"><div class="opt-panel-in"><div class="opt-body">
+      <div class="order-top">
+        <p class="lead">فرم را پر کن؛ جستجو و کارشناسی در بازار اربیل تا تحویل در ایران با ماست و برایت پروفایل مشتری ساخته می‌شود تا همهٔ مراحل را ببینی.</p>
+        <div id="routeLottie" aria-hidden="true"></div>
+      </div>
+      <div class="steps-line">
+        <span><b>۱</b>ثبت درخواست</span>
+        <span><b>۲</b>بیعانه و رسید</span>
+        <span><b>۳</b>جستجو و کارشناسی در اربیل</span>
+        <span><b>۴</b>تحویل در ایران</span>
+      </div>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <h3>فرم ثبت سفارش</h3>
+        <p class="of-intro">با یک کلیک، پیام سفارشت در واتساپ باز می‌شود و هم‌زمان در سیستم ما ثبت می‌گردد.</p>
+        <div class="of-grid">
+          <div class="of-field" id="fld-name">
+            <label for="of-name">نام و نام خانوادگی *</label>
+            <input id="of-name" type="text" placeholder="مثلاً: علی رضایی" autocomplete="name">
+            <small class="of-err">نام و نام خانوادگی را وارد کنید.</small>
+          </div>
+          <div class="of-field" id="fld-phone">
+            <label for="of-phone">شماره واتساپ *</label>
+            <input id="of-phone" type="tel" inputmode="tel" placeholder="0912 345 6789" autocomplete="tel" style="direction:ltr;text-align:left">
+            <small class="of-err">شمارهٔ معتبر وارد کنید؛ مثلاً 09123456789.</small>
+            <small class="hint">پاسخ و هماهنگی سفارش از همین شماره در واتساپ انجام می‌شود.</small>
+          </div>
+          <div class="of-field">
+            <label for="of-car">خودروی موردنظر</label>
+            <select id="of-car"></select>
+            <small class="hint" id="carHint" hidden>این خودرو از صفحهٔ خودرو برایتان انتخاب شده است؛ اگر خواستید تغییرش دهید.</small>
+          </div>
+          <div class="of-field">
+            <label for="of-city">شهر <span class="opt-l">(اختیاری — شهر تحویل)</span></label>
+            <input id="of-city" type="text" placeholder="مثلاً: تهران">
+          </div>
+          <div class="of-field full">
+            <label for="of-notes">توضیحات <span class="opt-l">(اختیاری)</span></label>
+            <textarea id="of-notes" placeholder="رنگ، تیپ، سقف بودجه یا هر نکته‌ای که باید بدانیم…"></textarea>
+          </div>
+        </div>
+        <button class="btn btn-black of-submit" type="submit">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
+          ثبت سفارش و ارسال در واتساپ
+        </button>
+        <p class="of-under">با بیعانه، دو تا سه روز جستجوی اختصاصی در بازار اربیل برای شما رزرو می‌شود؛ روزانه ۱۵۰ تا ۲۲۰ تماس داریم و سفارش‌ها به نوبت انجام می‌شوند.</p>
+      </form>
+      <div id="orderSuccess" class="order-success" hidden>
+        <h3>سفارش شما ثبت شد ✓</h3>
+        <p>شمارهٔ پروندهٔ شما: <span class="file-no ltr" id="osFileNo">AG-۲۰۰۱</span></p>
+        <p style="color:var(--muted)">پیام در واتساپ آمادهٔ ارسال است و پروفایل مشتری‌تان ساخته شد؛ مراحل پرونده از همان پروفایل پیگیری می‌شود.</p>
+        <div class="os-acts">
+          <a class="btn btn-black" id="osWa" href="#" target="_blank" rel="noopener">باز کردن واتساپ</a>
+          <a class="btn btn-ghost" href="panel.html">مشاهدهٔ پنل مشتریان</a>
+          <button class="btn btn-ghost" id="osAgain" type="button">ثبت سفارش جدید</button>
+        </div>
+      </div>
+    </div></div></div>
   </div>
-</section>
 
-<!-- ۰۳ ثبت سفارش + Lottie مسیر -->
-<section id="order" style="background:var(--surface);border-block:1px solid var(--line)">
-  <div class="wrap">
-    <div class="order-top reveal">
-      <div class="sec-head">
-        <div class="kicker">۰۳ · ثبت سفارش</div>
-        <h2>ماشینت اینجا نیست؟ سفارش بده</h2>
-        <p>فرم را پر کن؛ جستجو و کارشناسی در اربیل تا تحویل در ایران با ماست.</p>
-      </div>
-      <div id="routeLottie" aria-hidden="true"></div>
-    </div>
-    <div class="steps-line reveal">
-      <span><b>۱</b>ثبت درخواست</span>
-      <span><b>۲</b>بیعانه و رسید</span>
-      <span><b>۳</b>جستجو و کارشناسی در اربیل</span>
-      <span><b>۴</b>تحویل در ایران</span>
-    </div>
-
-    <form id="orderForm" class="order-form reveal" novalidate>
-      <h3>فرم ثبت سفارش</h3>
-      <p class="of-intro">با یک کلیک، پیام سفارشت در واتساپ باز می‌شود و هم‌زمان در سیستم ما ثبت می‌گردد.</p>
-      <div class="of-grid">
-        <div class="of-field" id="fld-name">
-          <label for="of-name">نام و نام خانوادگی *</label>
-          <input id="of-name" type="text" placeholder="مثلاً: علی رضایی" autocomplete="name">
-          <small class="of-err">نام و نام خانوادگی را وارد کنید.</small>
-        </div>
-        <div class="of-field" id="fld-phone">
-          <label for="of-phone">شماره واتساپ *</label>
-          <input id="of-phone" type="tel" inputmode="tel" placeholder="0912 345 6789" autocomplete="tel" style="direction:ltr;text-align:left">
-          <small class="of-err">شمارهٔ معتبر وارد کنید؛ مثلاً 09123456789.</small>
-          <small class="hint">پاسخ و هماهنگی سفارش از همین شماره در واتساپ انجام می‌شود.</small>
-        </div>
-        <div class="of-field">
-          <label for="of-car">خودروی موردنظر</label>
-          <select id="of-car"></select>
-          <small class="hint" id="carHint" hidden>این خودرو از صفحهٔ خودرو برایتان انتخاب شده است؛ اگر خواستید تغییرش دهید.</small>
-        </div>
-        <div class="of-field">
-          <label for="of-city">شهر <span class="opt">(اختیاری — شهر تحویل)</span></label>
-          <input id="of-city" type="text" placeholder="مثلاً: تهران">
-        </div>
-        <div class="of-field full">
-          <label for="of-notes">توضیحات <span class="opt">(اختیاری)</span></label>
-          <textarea id="of-notes" placeholder="رنگ، تیپ، سقف بودجه یا هر نکته‌ای که باید بدانیم…"></textarea>
-        </div>
-      </div>
-      <button class="btn btn-black of-submit" type="submit">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
-        ثبت سفارش و ارسال در واتساپ
-      </button>
-      <p class="of-under">با بیعانه، دو تا سه روز جستجوی اختصاصی در بازار اربیل برای شما رزرو می‌شود؛ روزانه ۱۵۰ تا ۲۲۰ تماس داریم و سفارش‌ها به نوبت انجام می‌شوند.</p>
-    </form>
-    <div id="orderSuccess" class="order-success" hidden>
-      <h3>سفارش شما ثبت شد ✓</h3>
-      <p>شمارهٔ پروندهٔ شما: <span class="file-no ltr" id="osFileNo">AG-۲۰۰۱</span></p>
-      <p style="color:var(--muted)">پیام در واتساپ آمادهٔ ارسال است و پروفایل مشتری‌تان ساخته شد؛ مراحل پرونده از همان پروفایل پیگیری می‌شود.</p>
-      <div class="os-acts">
-        <a class="btn btn-black" id="osWa" href="#" target="_blank" rel="noopener">باز کردن واتساپ</a>
-        <a class="btn btn-ghost" href="panel.html">مشاهدهٔ پنل مشتریان</a>
-        <button class="btn btn-ghost" id="osAgain" type="button">ثبت سفارش جدید</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ۰۴ پروفایل مشتریان -->
-<section id="profile">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="kicker">۰۴ · پروفایل مشتریان</div>
-      <h2>برای هر مشتری، یک پروفایل کامل</h2>
-      <p>از بیعانه تا تحویل؛ رسید، گزارش کارشناسی، مدارک و وضعیت ارسال — همه در پروفایل خودت.</p>
-    </div>
-    <div class="profile-card reveal">
-      <div class="pc-head">
-        <span class="pc-ava">AG</span>
-        <div><b>پروفایل مشتری — نمونه</b><span>پروندهٔ شمارهٔ <span class="ltr">AG-1042</span></span></div>
-        <span class="pc-badge">مرحلهٔ فعلی: ارسال</span>
-      </div>
-      <div class="pc-grid">
-        <div><small>خودرو</small><b>داج چارجر ۲۰۲۱</b></div>
-        <div><small>مبدأ</small><b>نمایشگاه اربیل</b></div>
-        <div><small>تحویل</small><b>تهران — با مدارک کامل</b></div>
-      </div>
-      <div class="pc-stages">
-        <span class="done">✓ رسید بیعانه</span>
-        <span class="done">✓ کارشناسی</span>
-        <span class="done">✓ خرید</span>
-        <span class="now">ارسال — در حال انجام</span>
-        <span>تحویل در ایران</span>
-      </div>
-    </div>
-    <div class="center-btn reveal"><a class="btn btn-black" href="panel.html">نمونهٔ پنل مشتریان را ببین</a></div>
-  </div>
-</section>
-
-<footer id="contact">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="logo" href="index.html" style="margin-bottom:14px">
-          <span class="logo-mark">AG</span>
-          <span class="logo-txt"><b class="ltr">AG CARS</b><span>اربیل‌گذر | اربیل × ایران</span></span>
+  <!-- ۴) ارتباط با فروش — تنها جای واتساپ -->
+  <div class="opt" id="contact">
+    <button class="opt-head" type="button" aria-expanded="false">
+      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+      <span class="opt-tx"><b>ارتباط با فروش</b><span>قیمت روز، مشاوره و هماهنگی خرید</span></span>
+      <span class="opt-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+    </button>
+    <div class="opt-panel"><div class="opt-panel-in"><div class="opt-body">
+      <p class="lead">قیمت هر خودرو روز است؛ برای قیمت و هماهنگی خرید مستقیم با فروش در تماس باشید. بنیان‌گذار: <strong>طناز آگاهی</strong> — نمایشگاه اربیل، خیابان ۴۰ متری نمایشگاه‌ها؛ مشاورهٔ حضوری در تهران، ولنجک.</p>
+      <div class="contact-list">
+        <a class="cbtn main" href="https://wa.me/9647518685183" target="_blank" rel="noopener">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
+          گفت‌وگو در واتساپ
         </a>
-        <p>کارگزاری تخصصی خودروهای گذرموقت؛ از انتخاب در اربیل تا تحویل در ایران.</p>
-        <p style="margin-top:10px">بنیان‌گذار: <b>طناز آگاهی</b></p>
-        <p style="margin-top:6px">نمایشگاه: اربیل، خیابان ۴۰ متری نمایشگاه‌ها<br>مشاورهٔ حضوری: تهران، ولنجک</p>
+        <a class="cbtn" href="tel:+9647518685183"><span class="grow">اربیل — خط اصلی</span><b class="ltr">+964 751 868 5183</b></a>
+        <a class="cbtn" href="tel:+9647507702677"><span class="grow">اربیل — آقای علیخانی</span><b class="ltr">+964 750 770 2677</b></a>
+        <a class="cbtn" href="tel:+989121132334"><span class="grow">تهران — دفتر</span><b class="ltr">0912 113 23 34</b></a>
+        <a class="cbtn" href="https://instagram.com/erbilgozar" target="_blank" rel="noopener"><span class="grow">اینستاگرام اصلی</span><b class="ltr">@erbilgozar</b></a>
+        <a class="cbtn" href="https://instagram.com/erbilgozar.cars" target="_blank" rel="noopener"><span class="grow">اینستاگرام نمایشگاه</span><b class="ltr">@erbilgozar.cars</b></a>
       </div>
-      <div>
-        <h4>تماس با ما</h4>
-        <a class="cbtn" href="tel:+9647518685183">اربیل — خط اصلی <b class="ltr">+964 751 868 5183</b></a>
-        <a class="cbtn" href="tel:+9647507702677">اربیل — آقای علیخانی <b class="ltr">+964 750 770 2677</b></a>
-        <a class="cbtn" href="tel:+989121132334">تهران — دفتر <b class="ltr">0912 113 23 34</b></a>
-        <a class="cbtn" href="https://wa.me/9647518685183" target="_blank" rel="noopener">گفت‌وگو در واتساپ</a>
-      </div>
-      <div>
-        <h4>دسترسی سریع</h4>
-        <a class="li" href="shop.html">نمایشگاه خودرو</a>
-        <a class="li" href="#services">خدمات</a>
-        <a class="li" href="#order">ثبت سفارش</a>
-        <a class="li" href="#profile">پروفایل مشتریان</a>
-        <a class="li" href="panel.html">ورود به پنل مدیریت</a>
-        <a class="li" href="dealer.html">پنل مدیریت خودروها</a>
-        <a class="li" href="https://instagram.com/erbilgozar" target="_blank" rel="noopener">اینستاگرام اصلی: <span class="ltr">@erbilgozar</span></a>
-        <a class="li" href="https://instagram.com/erbilgozar.cars" target="_blank" rel="noopener">اینستاگرام نمایشگاه: <span class="ltr">@erbilgozar.cars</span></a>
-      </div>
-    </div>
+    </div></div></div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><b class="ltr">AG CARS</b> · اربیل‌گذر — از انتخاب در اربیل تا تحویل در ایران</span>
+    <span class="sp">
+      <a href="panel.html">پنل مشتریان</a>
+      <a href="dealer.html">پنل مدیریت خودروها</a>
+    </span>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/9647518685183" target="_blank" rel="noopener" aria-label="واتساپ">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>
-</a>
-
 <script src="cars-data.js"></script>
 <script>
+/* آکاردئون چهار گزینه — هر بار فقط یکی باز */
+const opts = [...document.querySelectorAll('.opt')];
+function openOpt(opt, scroll) {
+  opts.forEach(o => {
+    const on = o === opt && !o.classList.contains('open');
+    o.classList.toggle('open', on);
+    o.querySelector('.opt-head').setAttribute('aria-expanded', on);
+  });
+  if (scroll && opt.classList.contains('open')) {
+    setTimeout(() => opt.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+  }
+}
+opts.forEach(o => o.querySelector('.opt-head').addEventListener('click', () => openOpt(o, false)));
+
 /* فرم سفارش — خروجی دوگانه: واتساپ با دیتای اولیه + ثبت در سیستم (localStorage، پنل می‌خواند) */
 const AG_WA = '9647518685183';
-const PHONE_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>';
-const WA_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.16-8.11 4.47 0 8.11 3.64 8.11 8.11 0 4.47-3.64 8.12-8.07 8.12zm4.45-6.08c-.24-.12-1.43-.7-1.6-.78-.17-.09-.29-.13-.41.12-.12.25-.48.78-.58.9-.11.13-.21.14-.39.03-.18-.12-.76-.28-1.45-.9-.54-.48-.9-1.07-1-1.25-.11-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.1.12-.18.18-.3.06-.13.03-.24-.02-.35-.05-.12-.41-1.0-.62-1.46z"/></svg>';
-const homeGrid = document.getElementById('homeGrid');
-if (homeGrid) {
-  homeGrid.innerHTML = [1, 35, 36, 4, 5, 7].map(n => CARS.find(c => c.n === n)).filter(Boolean).map(c => `
-      <article class="car reveal">
-        <a class="car-media" href="car.html?car=${c.slug}"><img src="${c.img}" alt="${c.name}" loading="lazy"><span class="badge ${c.badge}">${c.statusFa}</span></a>
-        <div class="car-body">
-          <h3><a href="car.html?car=${c.slug}">${c.name}</a></h3>
-          <div class="car-meta">${[c.yearFa ? 'مدل ' + c.yearFa : '', c.kmFa ? 'کارکرد ' + c.kmFa : ''].filter(Boolean).join(' · ')}</div>
-          <div class="car-ctas">
-            <a href="tel:+9647507702677">${PHONE_SVG} تماس</a>
-            <a class="wa" href="https://wa.me/${AG_WA}?text=${encodeURIComponent('سلام، دربارهٔ ' + c.name + (c.year ? ' مدل ' + c.yearFa : '') + ' سؤال دارم.')}" target="_blank" rel="noopener">${WA_SVG} واتساپ</a>
-          </div>
-        </div>
-      </article>`).join('');
-}
 const carSel = document.getElementById('of-car');
 carSel.innerHTML = CARS.map(c => `<option value="${c.slug}">${c.name}${c.year ? ' — ' + c.yearFa : ''}</option>`).join('')
   + '<option value="other">خودروی دیگر — برایم پیدا کنید</option>';
@@ -477,10 +401,9 @@ document.getElementById('osAgain').addEventListener('click', () => {
   if (preCar && carBySlug(preCar)) carSel.value = preCar;
   document.getElementById('orderSuccess').hidden = true;
   orderForm.hidden = false;
-  orderForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
 });
 
-/* اسلایدر مقایسه — درگ با پوینتر */
+/* اسلایدر مقایسه داخل گزینهٔ گذر موقت — درگ با پوینتر */
 (function () {
   const box = document.getElementById('compare');
   if (!box) return;
@@ -501,16 +424,23 @@ document.getElementById('osAgain').addEventListener('click', () => {
   box.addEventListener('pointerup', () => drag = false);
   box.addEventListener('pointercancel', () => drag = false);
 })();
+
+/* ورود از صفحات دیگر: #order گزینهٔ سفارش، #contact گزینهٔ فروش، ?car= سفارش را باز می‌کند */
+(function () {
+  const hash = location.hash.replace('#', '');
+  const map = { order: 'order', contact: 'contact', freezone: 'opt-freezone', temp: 'opt-temp' };
+  let target = map[hash] ? document.getElementById(map[hash]) : null;
+  if (!target && preCar) target = document.getElementById('order');
+  if (target) openOpt(target, true);
+})();
 </script>
 
-<!-- موشن اسکیل اخیر: Lenis + GSAP + ScrollTrigger + SplitText کلمه‌ای + Lottie (CDN با فال‌بک محلی و تایم‌اوت) -->
+<!-- موشن: GSAP + SplitText کلمه‌ای + Lottie مسیر (CDN با فال‌بک محلی و تایم‌اوت) -->
 <script>
 (function loadLibs() {
   var libs = [
     ['https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js', 'libs/gsap.min.js'],
-    ['https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js', 'libs/ScrollTrigger.min.js'],
     ['https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js', 'libs/SplitText.min.js'],
-    ['https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js', 'libs/lenis.min.js'],
     ['https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie_light.min.js', 'libs/lottie_light.min.js']
   ];
   var i = 0;
@@ -538,7 +468,7 @@ document.getElementById('osAgain').addEventListener('click', () => {
 function initMotion() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Lottie مسیر اربیل ← ایران: خط مسیر کشیده می‌شود و تیک تحویل می‌نشیند (تک‌رنگ) */
+  /* Lottie مسیر اربیل ← ایران داخل گزینهٔ سفارش (تک‌رنگ) */
   if (window.lottie && !reduced) {
     const ink = [0.067, 0.067, 0.067, 1], grey = [0.55, 0.55, 0.55, 1];
     const stroke = (c, w) => ({ ty: 'st', c: { a: 0, k: c }, o: { a: 0, k: 100 }, w: { a: 0, k: w }, lc: 2, lj: 2 });
@@ -579,33 +509,11 @@ function initMotion() {
     });
   }
 
-  if (!window.gsap || reduced) return; /* بدون کتابخانه یا با reduced-motion، صفحه کامل و خوانا می‌ماند */
-  if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+  if (!window.gsap || reduced) return; /* بدون کتابخانه صفحه کامل کار می‌کند */
   if (window.SplitText) {
     gsap.registerPlugin(SplitText);
     const split = new SplitText('#heroTitle', { type: 'words' }); /* فارسی: فقط کلمه‌ای */
-    gsap.from(split.words, { y: 40, opacity: 0, stagger: 0.09, duration: 0.9, ease: 'power3.out' });
-  }
-  gsap.from('.hero-ctas .btn', { y: 24, opacity: 0, stagger: 0.14, duration: 0.7, delay: 0.3, ease: 'power3.out' });
-  gsap.from('.hero-photo', { y: 50, opacity: 0, duration: 1, delay: 0.45, ease: 'power3.out' });
-  if (window.ScrollTrigger) {
-    document.querySelectorAll('.reveal').forEach(el => {
-      if (el.closest('.hero')) return;
-      gsap.from(el, { y: 40, opacity: 0, duration: 0.9, ease: 'power3.out',
-        scrollTrigger: { trigger: el, start: 'top 88%' } });
-    });
-  }
-  if (window.Lenis && window.ScrollTrigger) {
-    const lenis = new Lenis({ lerp: 0.09 });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(t => lenis.raf(t * 1000));
-    gsap.ticker.lagSmoothing(0);
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        const target = document.querySelector(a.getAttribute('href'));
-        if (target) { e.preventDefault(); lenis.scrollTo(target, { offset: -70 }); }
-      });
-    });
+    gsap.from(split.words, { y: 34, stagger: 0.08, duration: 0.85, ease: 'power3.out', clearProps: 'transform' });
   }
 }
 </script>
