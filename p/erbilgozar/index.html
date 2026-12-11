@@ -36,8 +36,8 @@ header{background:#fff;border-bottom:1px solid var(--line)}
 .hero-waves{position:absolute;inset:auto 0 0 0;width:100%;height:200px;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
 .hero .kicker{color:var(--muted);font-weight:800;font-size:.9rem;margin-bottom:10px}
-.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);font-weight:900;line-height:1.5;max-width:680px;margin:0 auto}
-.hero p{color:var(--muted);font-size:1rem;margin:12px auto 0}
+.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);font-weight:900;line-height:1.65;max-width:680px;margin:0 auto}
+.hero p{color:var(--muted);font-size:1rem;margin:16px auto 0}
 
 /* چهار گزینه — تمام ساختار صفحهٔ اول، پایینش چیزی نیست */
 .options{padding:8px 0 30px;display:flex;flex-direction:column;gap:14px}
@@ -187,7 +187,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 26px;margin-top:10px}
   <!-- ۲) ماشین گذر موقت -->
   <div class="opt" id="opt-temp">
     <button class="opt-head" type="button" aria-expanded="false">
-      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="19" r="2.4"/><circle cx="19" cy="5" r="2.4"/><path d="M5 16.6V11a3 3 0 0 1 3-3h6a3 3 0 0 0 3-3" stroke-dasharray="3.5 3.5"/></svg></span>
+      <span class="opt-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.8 1.8M9.5 2.5h5"/></svg></span>
       <span class="opt-tx"><b>ماشین گذر موقت</b><span>خرید در اربیل، تحویل و تردد در ایران</span></span>
       <span class="opt-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
     </button>
@@ -513,7 +513,8 @@ function initMotion() {
   if (window.SplitText) {
     gsap.registerPlugin(SplitText);
     const split = new SplitText('#heroTitle', { type: 'words' }); /* فارسی: فقط کلمه‌ای */
-    gsap.from(split.words, { y: 34, stagger: 0.08, duration: 0.85, ease: 'power3.out', clearProps: 'transform' });
+    gsap.from(split.words, { y: 16, stagger: 0.07, duration: 0.8, ease: 'power3.out',
+      clearProps: 'transform', onComplete: () => split.revert() });
   }
 }
 </script>
