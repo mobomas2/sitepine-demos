@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مشاوره تحصیل در استانبول — مقایسه شهریه و بررسی صلاحیت</title>
+<meta name="description" content="شهریه دانشگاه‌های خصوصی استانبول را کنار هم ببینید و در دو دقیقه صلاحیت خود را برای تحصیل در ترکیه بررسی کنید.">
+<!--
+  Tuition data sources (checked 2026-12-13, 2025-2026 intake, USD/year, international students):
+  - Medipol: official fee list PDF https://mio.medipol.edu.tr/sites/mio.medipol.edu.tr/files/document/2025-2026 Academic Intake Tuition Fee List _2.pdf
+  - Bahcesehir (BAU): https://studyinturkiye.com/blog/bahcesehir-university-tuition-international-2025-2026/ (one source lists medicine 27,000 / dentistry 22,000; shown as approximate)
+  - Bilgi: https://www.turkeyuniversity.org/blog/istanbul-bilgi-university-fees (list 12,000; discounted 4,800-7,800 for special countries)
+  - Aydin: https://studyinturkiye.com/blog/istanbul-aydin-university-tuition-fees-2026-2/
+  - Beykent: https://www.universityapply.org/universities/beykent-university (official 2024-2025 schedule, after automatic 50% scholarship; labelled approximate)
+  - Istinye: https://www.studyinturkiye.gov.tr/UniversityTurkey/Detail?uId=274888
+  - Uskudar: https://abcfuture.com.tr/en/universities/uskudar-university (medicine range varies by source; labelled approximate)
+  - Gelisim: https://www.studyu.org/en/university-gelisim
+  All figures are planning ranges; the university offer letter is final.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+:root{
+  --navy:#0a1f2e; --navy2:#0e2c40; --teal:#0f766e; --teal2:#14b8a6;
+  --amber:#f59e0b; --amber2:#fbbf24; --ink:#12222e; --muted:#5b6b76;
+  --bg:#f6f8f7; --card:#ffffff; --line:#e2eae7; --err:#dc2626; --ok:#0f766e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Vazirmatn',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;overflow-x:hidden}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.5;font-weight:800}
+section{padding:64px 0}
+.eyebrow{color:var(--teal);font-weight:700;font-size:.9rem;letter-spacing:.02em}
+.sec-title{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:6px 0 10px}
+.sec-sub{color:var(--muted);max-width:680px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(10,31,46,.92);backdrop-filter:blur(10px);color:#fff}
+.hbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--teal2),var(--teal));display:grid;place-items:center;color:#fff;flex:none}
+.brand small{display:block;font-weight:400;font-size:.72rem;color:#b9cdc9;line-height:1.4}
+.sample-tag{background:rgba(245,158,11,.16);color:var(--amber2);border:1px solid rgba(245,158,11,.45);padding:3px 12px;border-radius:999px;font-size:.78rem;font-weight:700;white-space:nowrap}
+nav{display:none;gap:22px;font-size:.92rem}
+nav a{color:#d7e5e1;text-decoration:none}
+nav a:hover{color:#fff}
+@media(min-width:820px){nav{display:flex}}
+/* hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(20,184,166,.35),transparent 60%),radial-gradient(700px 420px at 0% 110%,rgba(245,158,11,.22),transparent 55%),linear-gradient(160deg,var(--navy),var(--navy2) 60%,#0b3b3a);color:#fff;padding:76px 0 68px}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);font-weight:900;max-width:760px}
+.hero h1 .hl{color:var(--amber2)}
+.hero p.lead{color:#cfe0dc;max-width:640px;margin:16px 0 28px;font-size:1.05rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;border:none;cursor:pointer;font-family:inherit;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:14px;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-amber{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#2a1a00;box-shadow:0 10px 26px rgba(245,158,11,.35)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.hero-points{display:grid;grid-template-columns:1fr;gap:12px;margin-top:40px}
+@media(min-width:820px){.hero-points{grid-template-columns:repeat(3,1fr)}}
+.hp{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.hp i{color:var(--teal2);flex:none;margin-top:4px}
+.hp b{display:block}
+.hp span{color:#b9cdc9;font-size:.9rem}
+/* table */
+.table-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 40px rgba(10,31,46,.07);margin-top:28px}
+.tbl-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:760px;font-size:.95rem}
+thead th{background:var(--navy);color:#fff;text-align:right;padding:14px 16px;font-weight:700;white-space:nowrap}
+tbody td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#f3f7f5}
+tbody tr:hover{background:#ecf5f1}
+.uni b{font-size:1.02rem}
+.uni span{display:block;color:var(--muted);font-size:.8rem;direction:ltr;text-align:right}
+.price{font-weight:800;color:var(--navy);white-space:nowrap}
+.price small{display:block;font-weight:400;color:var(--muted);font-size:.78rem;white-space:normal}
+.approx{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:0 9px;font-size:.72rem;font-weight:700;margin-top:3px}
+.tbl-note{padding:14px 18px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line);background:#fbfcfb}
+/* form */
+.form-sec{background:linear-gradient(180deg,#eef5f2,#f6f8f7)}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 48px rgba(10,31,46,.09);padding:30px 24px;margin-top:28px}
+@media(min-width:820px){.form-card{padding:38px 40px}}
+.fgrid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:720px){.fgrid{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+label{font-weight:700;font-size:.95rem;display:block;margin-bottom:7px}
+label .req{color:var(--err)}
+select,input[type=text],input[type=tel],input[type=number]{width:100%;font-family:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfb;color:var(--ink);transition:border-color .15s}
+select:focus,input:focus{outline:none;border-color:var(--teal2);background:#fff}
+input[dir=ltr]{text-align:left}
+.err-msg{display:none;color:var(--err);font-size:.84rem;margin-top:5px;font-weight:500}
+.field.invalid select,.field.invalid input{border-color:var(--err)}
+.field.invalid .err-msg{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1.5px solid var(--line);background:#fbfcfb;border-radius:999px;padding:8px 16px;cursor:pointer;font-family:inherit;font-size:.93rem;font-weight:500;transition:all .15s}
+.chip:hover{border-color:var(--teal2)}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.submit-row{margin-top:26px;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+@media(min-width:720px){.submit-row{align-items:flex-start}}
+.privacy{color:var(--muted);font-size:.84rem}
+/* result */
+#result{display:none;margin-top:28px;border:2px solid var(--teal2);border-radius:20px;padding:26px 22px;background:linear-gradient(180deg,#f0fdf9,#ffffff)}
+#result.show{display:block;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.score-row{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.score-ring{width:118px;height:118px;flex:none;position:relative}
+.score-ring svg{transform:rotate(-90deg)}
+.score-num{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.score-num b{font-size:1.9rem;line-height:1;color:var(--navy)}
+.score-num span{font-size:.72rem;color:var(--muted)}
+.score-bars{flex:1;min-width:240px;display:grid;gap:9px}
+.sbar{display:grid;grid-template-columns:118px 1fr 44px;align-items:center;gap:10px;font-size:.88rem}
+.sbar .track{height:9px;background:#e5efec;border-radius:99px;overflow:hidden}
+.sbar .fill{height:100%;background:linear-gradient(90deg,var(--teal2),var(--teal));border-radius:99px;width:0;transition:width .9s ease}
+.sbar b{text-align:left;direction:ltr}
+.match-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+@media(min-width:720px){.match-grid{grid-template-columns:repeat(3,1fr)}}
+.match{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.match .tag{color:var(--teal);font-size:.78rem;font-weight:800}
+.match b{display:block;font-size:1.02rem;margin:2px 0}
+.match span{color:var(--muted);font-size:.88rem}
+.next-step{margin-top:18px;background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px 18px;font-size:.95rem}
+.lead-box{margin-top:18px}
+.lead-box textarea{width:100%;font-family:inherit;font-size:.9rem;line-height:1.9;border:1.5px dashed #b9cdc9;border-radius:14px;padding:14px;background:#fbfcfb;min-height:150px;resize:vertical}
+.result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.btn-wa{background:#22c55e;color:#fff;box-shadow:0 10px 24px rgba(34,197,94,.35)}
+.btn-copy{background:var(--navy);color:#fff}
+/* agency */
+.agency{background:var(--navy);color:#fff}
+.agency .eyebrow{color:var(--amber2)}
+.agency .sec-sub{color:#b9cdc9}
+.ag-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
+@media(min-width:820px){.ag-grid{grid-template-columns:repeat(3,1fr)}}
+.ag-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:24px}
+.ag-card i{color:var(--amber2)}
+.ag-card b{display:block;font-size:1.08rem;margin:10px 0 6px}
+.ag-card p{color:#b9cdc9;font-size:.93rem}
+.pilot{margin-top:22px;background:linear-gradient(135deg,rgba(245,158,11,.18),rgba(20,184,166,.14));border:1px solid rgba(245,158,11,.4);border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.pilot b{font-size:1.15rem}
+.pilot .price-big{font-size:1.7rem;font-weight:900;color:var(--amber2);white-space:nowrap}
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:12px;overflow:hidden}
+.faq-q{width:100%;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:700;text-align:right;padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--ink)}
+.faq-q i{flex:none;color:var(--teal);transition:transform .25s}
+.faq-item.open .faq-q i{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* footer */
+footer{background:#071824;color:#9db8b2;padding:38px 0 30px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <div class="brand">
+      <div class="mark"><i data-lucide="graduation-cap" width="21" height="21"></i></div>
+      <div>مشاوره تحصیل در استانبول<small>مقایسه شهریه و بررسی صلاحیت برای خانواده‌های ایرانی</small></div>
+    </div>
+    <nav>
+      <a href="#tuition">جدول شهریه</a>
+      <a href="#check">بررسی صلاحیت</a>
+      <a href="#agency">برای آژانس‌ها</a>
+      <a href="#faq">سوالات رایج</a>
+    </nav>
+    <span class="sample-tag">نسخه نمونه</span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>شهریه دانشگاه‌های استانبول را <span class="hl">شفاف و کنار هم</span> ببینید؛ در دو دقیقه صلاحیت‌تان را بسنجید</h1>
+    <p class="lead">قبل از هر تماسی، بودجه و معدل و مدرک زبان‌تان را مشخص کنید تا مشاور فارسی‌زبان با پیشنهاد دقیق و متناسب با شرایط خانواده‌تان برگردد؛ بدون وعده پذیرش و بدون عدد ساختگی.</p>
+    <div class="hero-cta">
+      <a class="btn btn-amber" href="#check"><i data-lucide="clipboard-check" width="19" height="19"></i> بررسی صلاحیت در دو دقیقه</a>
+      <a class="btn btn-ghost" href="#tuition"><i data-lucide="table-2" width="19" height="19"></i> دیدن جدول شهریه</a>
+    </div>
+    <div class="hero-points">
+      <div class="hp"><i data-lucide="scale" width="22" height="22"></i><div><b>مقایسه واقعی شهریه</b><span>۸ دانشگاه خصوصی پرطرفدار استانبول با بازه شهریه سالانه به دلار</span></div></div>
+      <div class="hp"><i data-lucide="gauge" width="22" height="22"></i><div><b>امتیاز شفاف صلاحیت</b><span>بودجه، زبان، معدل و زمان‌بندی؛ هر بخش جدا دیده می‌شود</span></div></div>
+      <div class="hp"><i data-lucide="messages-square" width="22" height="22"></i><div><b>مشاور فارسی‌زبان</b><span>خلاصه درخواست‌تان مستقیم به واتساپ مشاور می‌رسد</span></div></div>
+    </div>
+  </div>
+</div>
+
+<section id="tuition">
+  <div class="wrap">
+    <div class="eyebrow rv">جدول مقایسه شهریه</div>
+    <h2 class="sec-title rv">شهریه سالانه دانشگاه‌های خصوصی استانبول</h2>
+    <p class="sec-sub rv">بازه‌ها برای دانشجوی بین‌المللی و سال تحصیلی ۲۰۲۵–۲۰۲۶ است. شهریه رشته‌های پزشکی و دندان‌پزشکی جدا آمده، چون چند برابر رشته‌های عمومی است.</p>
+    <div class="table-card rv">
+      <div class="tbl-scroll">
+      <table>
+        <thead><tr><th>دانشگاه</th><th>رشته‌های پرطرفدار</th><th>شهریه سالانه (دلار)</th><th>زبان تحصیل</th><th>بورسیه و تخفیف</th></tr></thead>
+        <tbody id="uni-rows"></tbody>
+      </table>
+      </div>
+      <div class="tbl-note">عددها بازه برنامه‌ریزی‌اند و هر سال به‌روز می‌شوند؛ مبلغ نهایی فقط در نامه پذیرش رسمی دانشگاه مشخص می‌شود. شهریه شامل خوابگاه، بیمه و هزینه زندگی نیست.</div>
+    </div>
+  </div>
+</section>
+
+<section id="check" class="form-sec">
+  <div class="wrap">
+    <div class="eyebrow rv">بررسی صلاحیت</div>
+    <h2 class="sec-title rv">در دو دقیقه ببینید کجا می‌ایستید</h2>
+    <p class="sec-sub rv">فرم را پر کنید؛ همان لحظه امتیازتان و سه دانشگاه متناسب با بودجه و رشته‌تان را می‌بینید. بعد خلاصه درخواست با یک ضربه به واتساپ مشاور می‌رود.</p>
+
+    <form class="form-card rv" id="lead-form" novalidate>
+      <div class="fgrid">
+        <div class="field" data-req>
+          <label for="level">مقطع تحصیلی <span class="req">*</span></label>
+          <select id="level"><option value="">انتخاب کنید</option><option>کارشناسی</option><option>کارشناسی ارشد</option><option>دکتری</option></select>
+          <div class="err-msg">لطفاً مقطع تحصیلی را انتخاب کنید.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="field">رشته مورد علاقه <span class="req">*</span></label>
+          <select id="field"><option value="">انتخاب کنید</option>
+            <option value="medicine">پزشکی</option><option value="dentistry">دندان‌پزشکی</option>
+            <option value="pharmacy">داروسازی</option><option value="health">علوم سلامت (پرستاری، فیزیوتراپی و…)</option>
+            <option value="engineering">مهندسی و کامپیوتر</option><option value="psychology">روان‌شناسی</option>
+            <option value="business">مدیریت و بازرگانی</option><option value="law">حقوق</option>
+            <option value="arts">هنر، رسانه و معماری</option><option value="other">سایر / هنوز مطمئن نیستم</option>
+          </select>
+          <div class="err-msg">لطفاً رشته مورد علاقه را انتخاب کنید.</div>
+        </div>
+        <div class="field full" data-req>
+          <label>بودجه سالانه شهریه (دلار) <span class="req">*</span></label>
+          <div class="chips" id="budget-chips">
+            <button type="button" class="chip" data-v="3000">زیر ۴٬۰۰۰</button>
+            <button type="button" class="chip" data-v="5000">۴٬۰۰۰ تا ۶٬۰۰۰</button>
+            <button type="button" class="chip" data-v="7500">۶٬۰۰۰ تا ۹٬۰۰۰</button>
+            <button type="button" class="chip" data-v="12000">۹٬۰۰۰ تا ۱۵٬۰۰۰</button>
+            <button type="button" class="chip" data-v="20000">۱۵٬۰۰۰ تا ۲۵٬۰۰۰</button>
+            <button type="button" class="chip" data-v="32000">بالای ۲۵٬۰۰۰</button>
+          </div>
+          <div class="err-msg">لطفاً بازه بودجه را انتخاب کنید.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="lang">مدرک زبان <span class="req">*</span></label>
+          <select id="lang"><option value="">انتخاب کنید</option>
+            <option value="has">دارم (آیلتس / تافل / تومر)</option>
+            <option value="preparing">در حال آماده‌سازی‌ام</option>
+            <option value="none">ندارم</option>
+          </select>
+          <div class="err-msg">لطفاً وضعیت مدرک زبان را انتخاب کنید.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="start">زمان شروع مورد نظر <span class="req">*</span></label>
+          <select id="start"><option value="">انتخاب کنید</option>
+            <option value="soon">ترم آینده (کمتر از ۳ ماه)</option>
+            <option value="mid">۳ تا ۶ ماه دیگر</option>
+            <option value="late">۶ تا ۱۲ ماه دیگر</option>
+            <option value="explore">فقط در حال بررسی‌ام</option>
+          </select>
+          <div class="err-msg">لطفاً زمان شروع را انتخاب کنید.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="gpa">معدل تقریبی (از ۲۰) <span class="req">*</span></label>
+          <input type="number" id="gpa" min="10" max="20" step="0.1" placeholder="مثلاً ۱۶٫۵" dir="ltr">
+          <div class="err-msg">معدل را بین ۱۰ تا ۲۰ وارد کنید.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="name">نام و نام خانوادگی <span class="req">*</span></label>
+          <input type="text" id="name" placeholder="نام دانشجو یا سرپرست خانواده">
+          <div class="err-msg">لطفاً نام را وارد کنید.</div>
+        </div>
+        <div class="field full" data-req>
+          <label for="phone">شماره واتساپ <span class="req">*</span></label>
+          <input type="tel" id="phone" placeholder="+98 9xx xxx xxxx" dir="ltr">
+          <div class="err-msg">شماره واتساپ معتبر وارد کنید (با کد کشور).</div>
+        </div>
+      </div>
+      <div class="submit-row">
+        <button type="submit" class="btn btn-amber"><i data-lucide="sparkles" width="19" height="19"></i> محاسبه امتیاز و دانشگاه‌های متناسب</button>
+        <span class="privacy">اطلاعات شما فقط برای پاسخ مشاور استفاده می‌شود؛ در این نسخه نمونه هیچ داده‌ای ذخیره یا ارسال خودکار نمی‌شود.</span>
+      </div>
+
+      <div id="result" aria-live="polite">
+        <div class="score-row">
+          <div class="score-ring">
+            <svg width="118" height="118"><circle cx="59" cy="59" r="52" fill="none" stroke="#e5efec" stroke-width="11"/><circle id="ring" cx="59" cy="59" r="52" fill="none" stroke="#0f766e" stroke-width="11" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" style="transition:stroke-dashoffset 1s ease"/></svg>
+            <div class="score-num"><div><b id="score-total">۰</b><br><span>از ۱۰۰</span></div></div>
+          </div>
+          <div class="score-bars" id="score-bars"></div>
+        </div>
+        <p id="score-verdict" style="margin-top:16px;font-weight:700"></p>
+        <h3 style="margin-top:22px">سه دانشگاه متناسب با شرایط شما</h3>
+        <div class="match-grid" id="match-grid"></div>
+        <div class="next-step" id="next-step"></div>
+        <div class="lead-box">
+          <label for="lead-text">خلاصه درخواست شما (آماده ارسال به مشاور)</label>
+          <textarea id="lead-text" readonly></textarea>
+        </div>
+        <div class="result-actions">
+          <a class="btn btn-wa" id="wa-btn" href="#" target="_blank" rel="noopener"><i data-lucide="message-circle" width="19" height="19"></i> ارسال به واتساپ مشاور</a>
+          <button type="button" class="btn btn-copy" id="copy-btn"><i data-lucide="copy" width="18" height="18"></i> کپی خلاصه</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="agency" class="agency">
+  <div class="wrap">
+    <div class="eyebrow rv">برای آژانس‌های آموزشی استانبول</div>
+    <h2 class="sec-title rv">لید خام نه؛ دانشجوی غربال‌شده تحویل بگیرید</h2>
+    <p class="sec-sub rv">این صفحه نمونه سیستمی است که برای آژانس شما ساخته می‌شود: خانواده ایرانی قبل از تماس، بودجه و معدل و زمان‌بندی‌اش را مشخص می‌کند.</p>
+    <div class="ag-grid">
+      <div class="ag-card rv"><i data-lucide="filter" width="26" height="26"></i><b>لید امتیازدار به واتساپ شما</b><p>هر درخواست با امتیاز صلاحیت، بودجه، رشته و دانشگاه‌های متناسب مستقیم به واتساپ آژانس می‌رسد؛ وقت تیم‌تان روی لید نامتناسب نمی‌سوزد.</p></div>
+      <div class="ag-card rv"><i data-lucide="phone-call" width="26" height="26"></i><b>پیگیری خانواده در ایران</b><p>خانواده‌ها در ایران پیگیری می‌شوند تا مدارک و تصمیم‌شان کامل شود و دانشجوی آماده ثبت‌نام به شما برسد.</p></div>
+      <div class="ag-card rv"><i data-lucide="table-properties" width="26" height="26"></i><b>جدول شهریه شفاف و به‌روز</b><p>شهریه دانشگاه‌هایی که نمایندگی‌شان را دارید با عدد تأییدشده خودتان منتشر می‌شود؛ اعتماد خانواده از همان صفحه اول ساخته می‌شود.</p></div>
+    </div>
+    <div class="pilot rv">
+      <div><b>پایلوت ۱۴ روزه</b><br><span style="color:#b9cdc9">صفحه و فرم با برند آژانس شما، اتصال واتساپ، پیگیری دستی لیدها و گزارش روزانه. یک ثبت‌نام دانشجو هزینه‌اش را برمی‌گرداند.</span></div>
+      <div class="price-big">۳۹۰ دلار</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow rv">سوالات رایج خانواده‌ها</div>
+    <h2 class="sec-title rv">قبل از تصمیم، این‌ها را بدانید</h2>
+    <div id="faq-list"></div>
+    <p style="color:var(--muted);font-size:.86rem;margin-top:14px">پاسخ‌ها راهنمای عمومی‌اند (متن نمونه) و جای مشاوره موردی و مقررات روز ترکیه را نمی‌گیرند.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">مشاوره تحصیل در استانبول</b> — نسخه نمونه برای نمایش سیستم غربال دانشجو؛ برند و شماره تماس آژانس در نسخه نهایی جایگزین می‌شود.</div>
+    <span class="sample-tag">نسخه نمونه</span>
+  </div>
+</footer>
+
+<script>
+const FA = n => n.toLocaleString('fa-IR');
+/* University data: general = typical bachelor range (non-medical), med/dent/pharm where offered.
+   Sources in the HTML comment at top of file. approx=true -> shown with «تقریبی — نیازمند استعلام» */
+const UNIS = [
+ {fa:'دانشگاه مدیپول استانبول', en:'Istanbul Medipol University', fields:'پزشکی، دندان‌پزشکی، داروسازی، مهندسی، روان‌شناسی', lang:'انگلیسی و ترکی', general:[5000,8000], medicine:34000, dentistry:33000, pharmacy:15000, tags:['medicine','dentistry','pharmacy','health','engineering','psychology','business','law'], schol:'پرداخت پیش‌پرداخت سالانه حدود ۱۰٪ تخفیف دارد', approx:false},
+ {fa:'دانشگاه بهچه‌شهیر (BAU)', en:'Bahçeşehir University', fields:'پزشکی، دندان‌پزشکی، هوش مصنوعی، مهندسی، معماری، مدیریت', lang:'بیشتر انگلیسی', general:[8500,12000], medicine:28000, dentistry:24000, pharmacy:15000, tags:['medicine','dentistry','pharmacy','health','engineering','psychology','business','law','arts'], schol:'بورسیه شایستگی محدود؛ ارشد و دکتری شهریه کل دوره است', approx:true},
+ {fa:'دانشگاه استانبول آیدین', en:'Istanbul Aydın University', fields:'پزشکی، دندان‌پزشکی، مهندسی، مدیریت، روان‌شناسی', lang:'انگلیسی و ترکی', general:[4000,6500], medicine:22000, dentistry:20000, pharmacy:null, tags:['medicine','dentistry','health','engineering','psychology','business','law','arts'], schol:'تخفیف شایستگی و پرداخت اقساطی در چند قسط', approx:false},
+ {fa:'دانشگاه ایستینیه', en:'İstinye University', fields:'پزشکی، دندان‌پزشکی، داروسازی، علوم سلامت، مهندسی', lang:'انگلیسی و ترکی', general:[5000,8000], medicine:29000, dentistry:24500, pharmacy:15000, tags:['medicine','dentistry','pharmacy','health','engineering','business'], schol:'بورسیه شایستگی بعد از سال اول بر اساس معدل', approx:false},
+ {fa:'دانشگاه بیلگی استانبول', en:'Istanbul Bilgi University', fields:'رسانه و ارتباطات، معماری، مدیریت، حقوق، مهندسی', lang:'بیشتر انگلیسی', general:[6600,12000], medicine:null, dentistry:null, pharmacy:null, tags:['engineering','psychology','business','law','arts'], schol:'قیمت فهرست ۱۲٬۰۰۰ دلار؛ تخفیف کشورهای خاص تا حدود ۶٬۶۰۰ دلار', approx:true},
+ {fa:'دانشگاه اسکودار', en:'Üsküdar University', fields:'روان‌شناسی، علوم سلامت، پزشکی، مهندسی', lang:'ترکی و انگلیسی', general:[3600,5600], medicine:17000, dentistry:13000, pharmacy:null, tags:['medicine','dentistry','health','engineering','psychology'], schol:'تخفیف‌های کشوری و شایستگی؛ روان‌شناسی نقطه قوت دانشگاه', approx:true},
+ {fa:'دانشگاه گلیشیم استانبول', en:'Istanbul Gelişim University', fields:'دندان‌پزشکی، مهندسی، روان‌شناسی، معماری، مدیریت', lang:'انگلیسی و ترکی', general:[3500,6000], medicine:null, dentistry:13000, pharmacy:null, tags:['dentistry','health','engineering','psychology','business','arts'], schol:'پرداخت سالانه پیش‌پرداخت ۷٪ تخفیف؛ بورسیه تا ۵۰٪ برخی رشته‌ها', approx:false},
+ {fa:'دانشگاه بیکنت', en:'Beykent University', fields:'پزشکی، دندان‌پزشکی، مهندسی، حقوق، روان‌شناسی، هنر', lang:'ترکی و انگلیسی', general:[3056,3565], medicine:12000, dentistry:11000, pharmacy:null, tags:['medicine','dentistry','health','engineering','psychology','business','law','arts'], schol:'بورسیه خودکار حدود ۵۰٪ برای دانشجوی بین‌المللی اعمال شده است', approx:true},
+];
+const MEDICAL = {medicine:'پزشکی', dentistry:'دندان‌پزشکی', pharmacy:'داروسازی'};
+
+/* render table */
+document.getElementById('uni-rows').innerHTML = UNIS.map(u=>{
+  const med = ['medicine','dentistry','pharmacy'].filter(k=>u[k]).map(k=>`${MEDICAL[k]} از ${FA(u[k])}`).join('، ');
+  return `<tr>
+    <td class="uni"><b>${u.fa}</b><span>${u.en}</span></td>
+    <td>${u.fields}</td>
+    <td class="price">${FA(u.general[0])} تا ${FA(u.general[1])} دلار<small>رشته‌های عمومی${med? '؛ '+med+' دلار':''}</small>${u.approx?'<span class="approx">تقریبی — نیازمند استعلام</span>':''}</td>
+    <td>${u.lang}</td>
+    <td>${u.schol}</td>
+  </tr>`;
+}).join('');
+
+/* FAQ */
+const FAQS = [
+ ['برای تحصیل در ترکیه ویزا لازم است؟','ایرانی‌ها برای ورود به ترکیه ویزای توریستی نمی‌خواهند، اما برای تحصیل باید بعد از ثبت‌نام دانشگاه، مجوز اقامت دانشجویی بگیرید. دانشگاه در فرایند ثبت‌نام راهنمایی‌تان می‌کند و اقامت معمولاً سالانه تمدید می‌شود.'],
+ ['اقامت دانشجویی چطور گرفته می‌شود؟','بعد از پذیرش و ثبت‌نام، با نامه دانشجویی دانشگاه، بیمه سلامت و مدارک هویتی برای کارت اقامت دانشجویی اقدام می‌کنید. زمان و مدارک دقیق به مقررات روز ترکیه بستگی دارد و مشاور قبل از حرکت چک‌لیست کامل می‌دهد.'],
+ ['دانشجو اجازه کار دارد؟','دانشجویان بین‌المللی در ترکیه با شرایط و محدودیت‌هایی می‌توانند کار پاره‌وقت داشته باشند و برای آن مجوز کار لازم است. روی درآمد کار دانشجویی برای پرداخت شهریه حساب نکنید؛ بودجه تحصیل باید از قبل مشخص باشد.'],
+ ['بورسیه برای ایرانی‌ها هست؟','دانشگاه‌های خصوصی معمولاً تخفیف و بورسیه شایستگی بر اساس معدل و رشته می‌دهند و بعضی بورسیه خودکار برای دانشجوی بین‌المللی دارند. بورسیه دولتی ترکیه (Türkiye Burslari) رقابتی و جدا از پذیرش دانشگاه خصوصی است. مبلغ دقیق فقط در نامه پذیرش مشخص می‌شود.'],
+ ['شهریه چطور پرداخت می‌شود؟','شهریه به حساب رسمی دانشگاه و معمولاً به دلار پرداخت می‌شود؛ بسیاری از دانشگاه‌ها پرداخت اقساطی یا تخفیف پرداخت یک‌جای سالانه دارند. رسید رسمی دانشگاه را نگه دارید و هیچ مبلغی را به حساب شخصی واریز نکنید.'],
+];
+document.getElementById('faq-list').innerHTML = FAQS.map(([q,a])=>`
+  <div class="faq-item rv"><button type="button" class="faq-q">${q}<i data-lucide="chevron-down" width="20" height="20"></i></button><div class="faq-a">${a}</div></div>`).join('');
+document.querySelectorAll('.faq-q').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('open')));
+
+/* budget chips */
+let budget = null, budgetLabel = '';
+document.querySelectorAll('#budget-chips .chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('#budget-chips .chip').forEach(x=>x.classList.remove('on'));
+  c.classList.add('on'); budget = +c.dataset.v; budgetLabel = c.textContent.trim();
+  c.closest('.field').classList.remove('invalid');
+}));
+
+/* scoring: budget fit 40 + language 25 + GPA 20 + timeline 15 = 100 (transparent, shown to user) */
+function uniCost(u, field){
+  if (MEDICAL[field] && u[field]) return u[field];
+  if (MEDICAL[field]) return null; /* university does not offer it */
+  return u.general[0];
+}
+function scoreLead(d){
+  /* budget: compare budget midpoint to cheapest matching university cost */
+  const costs = UNIS.map(u=>uniCost(u,d.field)).filter(v=>v!==null);
+  const cheapest = Math.min(...costs);
+  let budgetScore;
+  if (d.budget >= cheapest*1.6) budgetScore = 40;
+  else if (d.budget >= cheapest) budgetScore = 34;
+  else if (d.budget >= cheapest*0.75) budgetScore = 24;
+  else if (d.budget >= cheapest*0.5) budgetScore = 14;
+  else budgetScore = 6;
+  const langScore = d.lang==='has' ? 25 : d.lang==='preparing' ? 16 : 8;
+  const gpaScore = d.gpa>=18 ? 20 : d.gpa>=16 ? 17 : d.gpa>=14 ? 13 : d.gpa>=12 ? 9 : 5;
+  const timeScore = d.start==='soon' ? 15 : d.start==='mid' ? 13 : d.start==='late' ? 10 : 6;
+  return {budgetScore, langScore, gpaScore, timeScore, total: budgetScore+langScore+gpaScore+timeScore, cheapest};
+}
+function matchUnis(d){
+  return UNIS.map(u=>{
+    const cost = uniCost(u,d.field);
+    if (cost===null) return null;
+    let s = 0;
+    if (u.tags.includes(d.field)) s += 50;
+    if (cost <= d.budget) s += 40; else if (cost <= d.budget*1.35) s += 22; else if (cost <= d.budget*1.8) s += 8;
+    if (d.gpa>=17 && ['دانشگاه مدیپول استانبول','دانشگاه بهچه‌شهیر (BAU)','دانشگاه بیلگی استانبول'].includes(u.fa)) s += 6;
+    return {u, cost, s};
+  }).filter(Boolean).sort((a,b)=>b.s-a.s || a.cost-b.cost).slice(0,3);
+}
+
+const FIELD_FA = {medicine:'پزشکی',dentistry:'دندان‌پزشکی',pharmacy:'داروسازی',health:'علوم سلامت',engineering:'مهندسی و کامپیوتر',psychology:'روان‌شناسی',business:'مدیریت و بازرگانی',law:'حقوق',arts:'هنر، رسانه و معماری',other:'سایر / نامطمئن'};
+const LANG_FA = {has:'دارم',preparing:'در حال آماده‌سازی',none:'ندارم'};
+const START_FA = {soon:'ترم آینده (کمتر از ۳ ماه)',mid:'۳ تا ۶ ماه دیگر',late:'۶ تا ۱۲ ماه دیگر',explore:'در حال بررسی'};
+
+document.getElementById('lead-form').addEventListener('submit', e=>{
+  e.preventDefault();
+  const level = document.getElementById('level'), field = document.getElementById('field'),
+        lang = document.getElementById('lang'), start = document.getElementById('start'),
+        gpaEl = document.getElementById('gpa'), nameEl = document.getElementById('name'),
+        phoneEl = document.getElementById('phone');
+  let ok = true;
+  const mark = (el, valid)=>{ el.closest('.field').classList.toggle('invalid', !valid); if(!valid) ok=false; };
+  mark(level, !!level.value); mark(field, !!field.value); mark(lang, !!lang.value); mark(start, !!start.value);
+  const gpa = parseFloat(gpaEl.value);
+  mark(gpaEl, gpa>=10 && gpa<=20);
+  mark(nameEl, nameEl.value.trim().length>=3);
+  const phoneDigits = phoneEl.value.replace(/\D/g,'');
+  mark(phoneEl, phoneDigits.length>=10 && phoneDigits.length<=15);
+  if (!budget){ document.getElementById('budget-chips').closest('.field').classList.add('invalid'); ok=false; }
+  if (!ok){ document.querySelector('.field.invalid').scrollIntoView({behavior:'smooth',block:'center'}); return; }
+
+  const d = {level:level.value, field:field.value, budget, lang:lang.value, start:start.value, gpa, name:nameEl.value.trim(), phone:phoneEl.value.trim()};
+  const sc = scoreLead(d), matches = matchUnis(d);
+
+  document.getElementById('score-total').textContent = FA(sc.total);
+  document.getElementById('ring').style.strokeDashoffset = (326.7*(1-sc.total/100)).toFixed(1);
+  const bars = [['تناسب بودجه',sc.budgetScore,40],['مدرک زبان',sc.langScore,25],['معدل',sc.gpaScore,20],['زمان‌بندی شروع',sc.timeScore,15]];
+  document.getElementById('score-bars').innerHTML = bars.map(([t,v,m])=>`
+    <div class="sbar"><span>${t}</span><div class="track"><div class="fill" data-w="${v/m*100}"></div></div><b>${FA(v)}/${FA(m)}</b></div>`).join('');
+  requestAnimationFrame(()=>document.querySelectorAll('.sbar .fill').forEach(f=>f.style.width=f.dataset.w+'%'));
+
+  document.getElementById('score-verdict').textContent =
+    sc.total>=75 ? 'وضعیت شما برای شروع فرایند پذیرش خوب است؛ قدم بعدی انتخاب دانشگاه و آماده‌سازی مدارک است.' :
+    sc.total>=55 ? 'شرایط شما قابل کار است؛ با انتخاب درست دانشگاه و تکمیل یک یا دو مورد (زبان یا بودجه) به نتیجه می‌رسید.' :
+    'هنوز چند مانع جدی دارید؛ مشاور صادقانه می‌گوید اول کدام را حل کنید تا پول و وقت‌تان هدر نرود.';
+
+  document.getElementById('match-grid').innerHTML = matches.map((m,i)=>`
+    <div class="match"><span class="tag">پیشنهاد ${FA(i+1)}</span><b>${m.u.fa}</b>
+    <span>${FIELD_FA[d.field]} — شهریه سالانه از حدود ${FA(m.cost)} دلار${m.u.approx?' (تقریبی)':''}<br>${m.u.lang}؛ ${m.u.schol}</span></div>`).join('');
+
+  document.getElementById('next-step').innerHTML = '<b>قدم بعدی:</b> خلاصه زیر را به واتساپ مشاور بفرستید تا با عدد دقیق شهریه رشته‌تان و چک‌لیست مدارک برگردد. هیچ تعهدی برای شما ایجاد نمی‌شود.';
+
+  const lead =
+`درخواست بررسی تحصیل در استانبول
+نام: ${d.name}
+واتساپ: ${d.phone}
+مقطع: ${d.level}
+رشته: ${FIELD_FA[d.field]}
+بودجه سالانه: ${budgetLabel} دلار
+مدرک زبان: ${LANG_FA[d.lang]}
+زمان شروع: ${START_FA[d.start]}
+معدل تقریبی: ${FA(d.gpa)} از ۲۰
+امتیاز صلاحیت: ${FA(sc.total)} از ۱۰۰ (بودجه ${FA(sc.budgetScore)}/۴۰، زبان ${FA(sc.langScore)}/۲۵، معدل ${FA(sc.gpaScore)}/۲۰، زمان‌بندی ${FA(sc.timeScore)}/۱۵)
+دانشگاه‌های متناسب: ${matches.map(m=>m.u.fa).join('، ')}`;
+  document.getElementById('lead-text').value = lead;
+  /* TODO: replace placeholder agency WhatsApp number 905000000000 with the real agency number */
+  document.getElementById('wa-btn').href = 'https://wa.me/905000000000?text=' + encodeURIComponent(lead);
+
+  const res = document.getElementById('result');
+  res.classList.add('show');
+  res.scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+document.getElementById('copy-btn').addEventListener('click', async ()=>{
+  const t = document.getElementById('lead-text');
+  try{ await navigator.clipboard.writeText(t.value); }
+  catch(e){ t.select(); document.execCommand('copy'); }
+  const b = document.getElementById('copy-btn');
+  b.innerHTML = 'کپی شد';
+  setTimeout(()=>{ b.innerHTML = '<i data-lucide="copy" width="18" height="18"></i> کپی خلاصه'; lucide.createIcons(); }, 1800);
+});
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+lucide.createIcons();
+</script>
+</body>
+</html>
