@@ -11,56 +11,138 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/#org", "name": "مرجع فارسی مشاوران املاک و وام کانادا", "alternateName": "Persian-Speaking Realtors & Mortgage Brokers in Canada", "url": "https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/"}, {"@type": "WebSite", "@id": "https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/#website", "name": "مرجع فارسی مشاوران املاک و وام کانادا", "url": "https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/", "inLanguage": ["fa-CA", "en-CA"], "publisher": {"@id": "https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/#org"}}, {"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Laya Naghizadeh", "alternateName": "لایا نقی‌زاده", "jobTitle": "Real estate", "worksFor": {"@type": "Organization", "name": "RE/MAX Your Community Realty"}, "sameAs": ["https://layarealty.com/", "https://www.instagram.com/layahomez/"]}}]}</script>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;background:#f3f7fb;color:#15242f;line-height:1.95}
-a{color:#1d6fb8;text-decoration:none}a:hover{text-decoration:underline}
-.top{background:linear-gradient(140deg,#0d3b5e,#1d6fb8 60%,#3E8CC8);color:#fff;padding:52px 20px 44px;text-align:center}
-.top .badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:2px 16px;font-size:13px;margin-bottom:12px}
-.top h1{margin:6px auto;font-size:clamp(26px,4.5vw,40px);line-height:1.5;max-width:820px}
-.top p{margin:8px auto;max-width:720px;opacity:.95}
-.top .en{direction:ltr;font-size:15px;opacity:.85}
-.wrap{max-width:1080px;margin:0 auto;padding:26px 16px 44px}
-.card{background:#fff;border:1px solid #dbe7f2;border-radius:18px;padding:22px 24px;margin:18px 0;box-shadow:0 2px 12px rgba(13,59,94,.05)}
-.card h2{margin:0 0 8px;font-size:22px;color:#0d3b5e}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
-.filters input,.filters select{padding:11px 14px;border:1px solid #c9dff2;border-radius:12px;font-family:inherit;font-size:15px;background:#fff}
-.filters input{flex:1;min-width:210px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}
-.person{background:#fff;border:1px solid #dbe7f2;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:4px}
-.person h3{margin:0;font-size:18px;color:#0d3b5e}
-.person .en{direction:ltr;text-align:right;color:#5a7186;font-size:13px}
-.tag{display:inline-block;background:#e8f2fa;border:1px solid #c9dff2;border-radius:999px;padding:0 12px;font-size:13px;margin-inline-end:6px}
+:root{--navy:#0B2A44;--blue:#3E8CC8;--blue2:#1d6fb8;--gold:#C79A3B;--gold2:#a97f27;--ivory:#FAF7F2;--ink:#16242f;--mut:#5a7186;--line:#e3e9f0;--r:20px}
+body{margin:0;font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.95}
+a{color:var(--blue2);text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%}
+nav.main{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+ padding:10px 22px;background:rgba(11,42,68,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+ border-bottom:1px solid rgba(255,255,255,.14)}
+nav.main .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:16px}
+nav.main .brand:hover{text-decoration:none}
+nav.main .links{display:flex;gap:16px;flex-wrap:wrap;margin-inline-start:auto;font-size:14.5px}
+nav.main .links a{color:#dcebf7}nav.main .links a:hover{color:#fff;text-decoration:none}
+nav.main .lang{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:2px 14px;color:#fff!important}
+.hero{position:relative;color:#fff;padding:84px 20px 70px;text-align:center;background-size:cover;background-position:center 62%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,28,47,.45),rgba(7,28,47,.66) 70%,rgba(11,42,68,.9))}
+.hero>*{position:relative;max-width:860px;margin-inline:auto}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);
+ border-radius:999px;padding:3px 18px;font-size:13px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.45;margin:6px 0 12px;font-weight:800}
+.hero p{font-size:clamp(15px,2vw,18.5px);opacity:.96;margin:8px auto}
+.hero .en{direction:ltr;font-size:14.5px;opacity:.82}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:12px 26px;min-width:132px}
+.stat b{display:block;font-size:30px;line-height:1.3;color:#fff}
+.stat span{font-size:13px;color:#dcebf7}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;border:0;border-radius:14px;padding:13px 30px;font-size:16px;font-weight:700;
+ font-family:inherit;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,#dcb45e,var(--gold));color:#241a04;box-shadow:0 10px 26px rgba(199,154,59,.4)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-blue{background:var(--blue2);color:#fff}
+.wrap{max-width:1160px;margin:0 auto;padding:34px 18px 54px}
+.sec-h{font-size:clamp(23px,3.4vw,32px);color:var(--navy);margin:8px 0 6px;font-weight:800}
+.sec-p{color:#42586a;max-width:820px;margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;margin:20px 0;
+ box-shadow:0 6px 24px rgba(11,42,68,.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.city-card{position:relative;border-radius:var(--r);overflow:hidden;min-height:210px;display:flex;align-items:flex-end;
+ background-size:cover;background-position:center;color:#fff;transition:transform .2s,box-shadow .2s}
+.city-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(11,42,68,.28);text-decoration:none}
+.city-card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(7,28,47,.88))}
+.city-card div{position:relative;padding:20px}
+.city-card h3{margin:0;font-size:20px;line-height:1.6;color:#fff}
+.city-card p{margin:4px 0 0;color:#dcebf7;font-size:14px}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;
+ box-shadow:0 4px 18px rgba(11,42,68,.05);transition:transform .2s,box-shadow .2s}
+.person:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(11,42,68,.14)}
+.person .ph{height:230px;background-size:cover;background-position:center 18%}
+.person .mono{height:230px;display:flex;align-items:center;justify-content:center;color:#fff;
+ font-size:84px;font-weight:800;background:linear-gradient(140deg,var(--navy),var(--blue))}
+.person .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:5px;flex:1}
+.person h3{margin:0;font-size:19px;color:var(--navy);line-height:1.6}
+.person h3 a{color:var(--navy)}
+.person .en{direction:ltr;text-align:right;color:var(--mut);font-size:13px}
+[dir=ltr] .person .en{direction:rtl;text-align:left}
+.tag{display:inline-block;background:#e8f2fa;border:1px solid #c9dff2;color:#17507e;border-radius:999px;
+ padding:1px 13px;font-size:13px;margin-inline-end:6px}
+.person .broker{font-weight:800;color:var(--navy);font-size:14.5px}
 .person .meta{color:#42586a;font-size:14px}
-.person .links{margin-top:auto;padding-top:10px;font-size:14px}
-.guide{background:#fff;border:1px solid #dbe7f2;border-radius:16px;padding:20px}
-.guide h3{margin:0 0 6px;font-size:18px;line-height:1.7}
+.person .demo-btn{margin-top:auto;padding-top:14px}
+.person .demo-btn a{display:block;text-align:center;background:linear-gradient(135deg,#dcb45e,var(--gold));
+ color:#241a04;font-weight:800;border-radius:13px;padding:12px 16px;font-size:15.5px;
+ box-shadow:0 8px 20px rgba(199,154,59,.35);transition:transform .18s,box-shadow .18s}
+.person .demo-btn a:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 26px rgba(199,154,59,.45)}
+.person .links{margin-top:auto;padding-top:12px;font-size:14px;display:flex;gap:14px;flex-wrap:wrap}
+.person .demo-btn + .links{margin-top:0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 6px}
+.filters input,.filters select{padding:12px 16px;border:1.5px solid #c9dff2;border-radius:13px;font-family:inherit;
+ font-size:15px;background:#fff}
+.filters input{flex:1;min-width:220px}
+.count{color:var(--mut);font-size:14px}
+.guide{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:transform .2s,box-shadow .2s}
+.guide:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(11,42,68,.12)}
+.guide .ic{width:46px;height:46px;border-radius:14px;background:#e8f2fa;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.guide h3{margin:0 0 6px;font-size:17.5px;line-height:1.75}
 .guide p{margin:0;color:#42586a;font-size:14px}
-.count{color:#5a7186;font-size:14px}
-.foot{text-align:center;color:#5a7186;font-size:13px;padding:24px 16px 38px;line-height:2.1;max-width:820px;margin:0 auto}
-.small{font-size:13px;color:#5a7186}
-.src li{margin:6px 0;word-break:break-word}
-.note{background:#fff8ec;border:1px solid #f0dcb4;border-radius:14px;padding:14px 18px;margin:16px 0}
-
-nav.main{background:#0d3b5e;color:#fff;padding:10px 16px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;font-size:14px}
-nav.main a{color:#fff}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{border:1px solid #dbe7f2;padding:9px 10px;text-align:right;vertical-align:top}
-th{background:#e8f2fa;color:#0d3b5e}
-.tblwrap{overflow-x:auto}
-.answer{background:#eef6fd;border:1px solid #bcd8f0;border-radius:14px;padding:16px 20px;margin:16px 0;font-size:17px}
-details{border:1px solid #dbe7f2;border-radius:12px;padding:10px 16px;margin:8px 0;background:#fbfdff}
-summary{cursor:pointer;font-weight:bold;color:#0d3b5e}
-label{display:block;margin:12px 0 4px;font-weight:bold;font-size:14px}
-input,select{padding:11px 14px;border:1px solid #c9dff2;border-radius:12px;font-family:inherit;font-size:15px;background:#fff;width:100%}
-.btn{display:inline-block;background:#1d6fb8;color:#fff;border:0;border-radius:12px;padding:12px 28px;font-size:16px;cursor:pointer;font-family:inherit;margin-top:16px}
-.calc-out{background:#eef6fd;border:1px dashed #3E8CC8;border-radius:12px;padding:14px 18px;margin-top:14px;font-weight:bold}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+th,td{padding:11px 13px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-weight:700}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f4f9fd}
 [dir=ltr] th,[dir=ltr] td{text-align:left}
-.crumb{font-size:13px;color:#5a7186;margin-bottom:6px}
-</style></head><body><nav class="main"><a href="../../en/index.html">Home</a><a href="../../en/toronto-persian-realtors.html">Toronto realtors</a><a href="../../en/toronto-persian-mortgage-brokers.html">Toronto mortgage</a><a href="../../en/vancouver-persian-realtors.html">Vancouver realtors</a><a href="../../en/vancouver-persian-mortgage-brokers.html">Vancouver mortgage</a><a href="../../en/about.html">About &amp; method</a><a href="../../index.html">فارسی</a></nav><header class="top"><span class="badge">Free profile · Updated 2026-12-13</span>
-<h1>Laya Naghizadeh</h1><p>لایا نقی‌زاده — Real estate, Newmarket</p></header>
-<main class="wrap"><section class="card">
-<p><span class="tag">Real estate</span><span class="tag">Newmarket</span></p>
-<p>Brokerage: <b>RE/MAX Your Community Realty</b></p>
-<p><a href="https://mobomas2.github.io/sitepine-demos/p/ca-laya-naghizadeh/">Persian personal page</a> · <a href="https://layarealty.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.instagram.com/layahomez/" target="_blank" rel="noopener">Instagram</a></p><p><a href="../../en/toronto-persian-realtors.html">Persian-Speaking Realtors in Toronto &amp; the GTA</a></p>
+.answer{background:linear-gradient(135deg,#eef6fd,#e2effa);border:1.5px solid #bcd8f0;border-radius:16px;
+ padding:20px 24px;margin:0 0 20px;font-size:17.5px;color:#123a5c}
+.note{background:#fff8ec;border:1px solid #f0dcb4;border-radius:14px;padding:15px 19px;margin:18px 0}
+details{border:1px solid var(--line);border-radius:13px;padding:12px 17px;margin:9px 0;background:#fbfdff}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+label{display:block;margin:14px 0 5px;font-weight:700;font-size:14px}
+input[type=number]{padding:12px 16px;border:1.5px solid #c9dff2;border-radius:13px;font-family:inherit;font-size:16px;width:100%;background:#fff}
+.calc-out{background:linear-gradient(135deg,#eef6fd,#e2effa);border:1.5px dashed var(--blue);border-radius:16px;
+ padding:18px 22px;margin-top:18px;font-weight:800;font-size:19px;color:var(--navy);text-align:center}
+.small{font-size:13px;color:var(--mut)}
+.src li{margin:7px 0;word-break:break-word}
+.profile-hero{background:linear-gradient(140deg,var(--navy),#17507e 60%,var(--blue));color:#fff;
+ padding:52px 20px 46px;text-align:center}
+.profile-hero .avatar{width:176px;height:176px;border-radius:50%;object-fit:cover;object-position:center 15%;
+ border:5px solid rgba(255,255,255,.85);box-shadow:0 18px 42px rgba(0,0,0,.35);display:block;margin:0 auto 18px}
+.profile-hero .mono{width:176px;height:176px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;
+ justify-content:center;font-size:76px;font-weight:800;color:#fff;background:linear-gradient(140deg,var(--blue),var(--gold));
+ border:5px solid rgba(255,255,255,.85)}
+.profile-hero h1{margin:4px 0;font-size:clamp(28px,4.6vw,42px)}
+.profile-hero .sub{opacity:.92}
+.demo-big{display:inline-block;margin-top:24px;background:linear-gradient(135deg,#dcb45e,var(--gold));color:#241a04;
+ font-weight:800;font-size:18px;border-radius:16px;padding:16px 42px;box-shadow:0 14px 34px rgba(199,154,59,.45);
+ transition:transform .18s}
+.demo-big:hover{text-decoration:none;transform:translateY(-2px)}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:20px 0}
+.info{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.info .k{font-size:13px;color:var(--mut)} .info .v{font-weight:800;color:var(--navy);font-size:16.5px}
+.guide-hero{height:300px;background-size:cover;background-position:center;position:relative}
+.guide-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(7,28,47,.55))}
+footer.foot{background:var(--navy);color:#c8dcee;text-align:center;font-size:13.5px;padding:34px 20px 40px;line-height:2.15}
+footer.foot a{color:#fff}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media (max-width:640px){.hero{padding:56px 16px 48px}nav.main{gap:10px;padding:10px 14px}
+ nav.main .links{gap:11px;font-size:13.5px}.person .ph,.person .mono{height:200px}.guide-hero{height:200px}}
+</style></head><body><nav class="main"><a class="brand" href="../../en/index.html"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 24 24 8l18 16" stroke="#dcb45e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 22v16h24V22" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 38c-4-4.5-6-7.4-6-10.4C18 24.4 20 22 22.4 22c.9 0 1.6.5 1.6 1.2.4-.7 1.1-1.2 2-1.2C28.4 22 30 24.4 30 27.6c0 3-2 5.9-6 10.4Z" fill="#3E8CC8"/></svg>Persian Reference Canada</a><div class="links"><a href="../../en/index.html#directory">Advisors</a><a href="../../en/toronto-persian-realtors.html">Toronto realtors</a><a href="../../en/toronto-persian-mortgage-brokers.html">Toronto mortgage</a><a href="../../en/vancouver-persian-realtors.html">Vancouver realtors</a><a href="../../en/vancouver-persian-mortgage-brokers.html">Vancouver mortgage</a><a href="../../en/index.html#guides">Guides</a><a href="../../en/about.html">About</a><a class="lang" href="../../fa/advisors/laya-naghizadeh.html">فارسی</a></div></nav><header class="profile-hero"><img class="avatar" src="data:image/jpeg;base64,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" alt="لایا نقی‌زاده">
+<span class="badge" style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 18px;font-size:13px">Free profile · Updated 2026-12-13</span>
+<h1>Laya Naghizadeh</h1>
+<p class="sub">لایا نقی‌زاده — Real estate, Newmarket</p>
+<p><span class="tag">Real estate</span><span class="tag">Newmarket</span></p><div><a class="demo-big" href="https://mobomas2.github.io/sitepine-demos/p/ca-laya-naghizadeh/">View Persian personal page</a></div></header>
+<main class="wrap"><div class="info-grid">
+<div class="info"><div class="k">Brokerage</div><div class="v">RE/MAX Your Community Realty</div></div>
+<div class="info"><div class="k">City</div><div class="v">Newmarket</div></div>
+<div class="info"><div class="k">Public links</div><div class="v" style="font-size:15px"><a href="https://layarealty.com/" target="_blank" rel="noopener">Website</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/layahomez/" target="_blank" rel="noopener">Instagram</a></div></div></div>
+<section class="card"><p><a href="../../en/toronto-persian-realtors.html">Persian-Speaking Realtors in Toronto &amp; the GTA</a></p>
 <p class="small">Built from the advisor's own public information; directory order is not a ranking. Licence numbers and public reviews are added in the next data review — no numbers are invented meanwhile.</p>
-</section><section class="card"><h2>Related Persian guides</h2><ul><li><a href="../../guide-work-permit.html">با ورک پرمیت می‌شود در کانادا خانه خرید؟</a></li><li><a href="../../guide-mortgage-no-credit.html">وام مسکن کانادا بدون سابقه اعتباری؛ تازه‌وارد چطور وام می‌گیرد؟</a></li><li><a href="../../guide-down-payment-from-iran.html">آوردن پیش‌پرداخت از ایران به کانادا؛ مسیر درست و مدارک لازم</a></li></ul></section></main>
-<footer class="foot">Advisor information comes from their own public sources, checked 2026-12-13; verify with the advisor and brokerage before any decision.<br>General information only, not legal or financial advice. No sale, ranking or mortgage approval is guaranteed.</footer></body></html>
+</section><section class="card"><h2 class="sec-h">Related Persian guides</h2><ul><li><a href="../../guide-work-permit.html">با ورک پرمیت می‌شود در کانادا خانه خرید؟</a></li><li><a href="../../guide-mortgage-no-credit.html">وام مسکن کانادا بدون سابقه اعتباری؛ تازه‌وارد چطور وام می‌گیرد؟</a></li><li><a href="../../guide-down-payment-from-iran.html">آوردن پیش‌پرداخت از ایران به کانادا؛ مسیر درست و مدارک لازم</a></li></ul></section></main>
+<footer class="foot">Advisor information comes from their own public sources, checked 2026-12-13; verify with the advisor and brokerage before any decision.<br>General information only, not legal or financial advice. No sale, ranking or mortgage approval is guaranteed.</footer>
+<script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});</script>
+</body></html>
