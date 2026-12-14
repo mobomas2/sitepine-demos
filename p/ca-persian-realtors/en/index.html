@@ -132,6 +132,10 @@ footer.foot a{color:var(--strong)}
 @keyframes aiUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .ai-dots::after{content:"";animation:aiDots 1.2s steps(4) infinite}
 @keyframes aiDots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+
+.ai-box{position:relative;overflow:hidden}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.ai-inner{position:relative;z-index:2}
 .ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
 .ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .ai-row{display:flex;gap:10px}
@@ -168,7 +172,11 @@ footer.foot a{color:var(--strong)}
  .hero{padding:110px 40px 90px}
  .hero h1{font-size:clamp(44px,5.2vw,68px)}
  .ai-box{max-width:860px;padding:30px 34px}
- .ai-box h2{font-size:24px}
+ 
+.ai-box{position:relative;overflow:hidden}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.ai-inner{position:relative;z-index:2}
+.ai-box h2{font-size:24px}
  .feat-grid{max-width:1080px;margin-inline:auto}
  .wrap{max-width:1180px;margin-inline:auto;padding-inline:28px}
 }
