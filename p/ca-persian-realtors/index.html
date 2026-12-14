@@ -174,9 +174,12 @@ var top=recs(q);
 var ctx=top.map(function(p){return p.fa+' ('+p.en+')، '+p.kind+'، '+p.city+'، منطقه '+p.region+(p.broker?'، دفتر '+p.broker:'')+(p.rate?'، امتیاز گوگل '+p.rate+' از '+p.reviews+' ریویو':'')+(p.notes?String.fromCharCode(10)+'پرونده پژوهشی او:'+String.fromCharCode(10)+p.notes.slice(0,2600):'');}).join(String.fromCharCode(10)+'---'+String.fromCharCode(10));
 var words=q.split(/\s+/).filter(function(w){return w.length>2;});var kb=KB.map(function(c){var sc=0;words.forEach(function(w){if(c.x.indexOf(w)>-1)sc++;if(c.t.indexOf(w)>-1)sc+=3;});return{c:c,sc:sc};}).sort(function(a,b){return b.sc-a.sc;}).slice(0,3).map(function(r){return '## '+r.c.t+String.fromCharCode(10)+r.c.x.slice(0,2200);}).join(String.fromCharCode(10));var prompt='تو دستیار فارسی مرجع فارسی‌نست (FarsiNest) هستی، مرجع فارسی مشاوران املاک و وام کانادا. به فارسی روان و کوتاه جواب بده: اول جواب دقیق سؤال کاربر، بعد بگو برای ادامه با کدام مشاورها صحبت کند و چرا. فقط از این مشاورهای مرجع و پرونده پژوهشی‌شان استفاده کن و اطلاعات دیگری درباره‌شان نساز؛ ادعای خود مشاور را با «به گفته خودش» بگو: '+ctx+'. هیچ تضمین تأیید وام، رتبه یا فروش نده. دانشنامه مرجع :'+String.fromCharCode(10)+kb+String.fromCharCode(10)+'سؤال کاربر: '+q;
 var localAns=(kb.split(String.fromCharCode(10)).slice(1,4).join(' ').slice(0,600))+String.fromCharCode(10)+'برای ادامه، با مشاورهای زیر مستقیم صحبت کنید:';
-fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'user',content:prompt}]})})
+fetch('https://farsinest-ai.irangamal.workers.dev',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:prompt})})
 .then(function(r){return r.json();})
-.then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;ans.textContent=t&&t.length>20?t:localAns;})
+.then(function(j){var t=j&&j.answer;if(t&&t.length>20){ans.textContent=t;return;}
+return fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'user',content:prompt}]})})
+.then(function(r){return r.json();})
+.then(function(j2){var t2=j2&&j2.choices&&j2.choices[0]&&j2.choices[0].message&&j2.choices[0].message.content;ans.textContent=t2&&t2.length>20?t2:localAns;});})
 .catch(function(){ans.textContent=localAns;});}
 </script><div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="#directory">پیدا کردن مشاور شهر من</a>
 <a class="btn btn-ghost" href="#guides">راهنمای فارسی خرید و وام</a></div>
