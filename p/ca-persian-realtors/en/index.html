@@ -136,6 +136,20 @@ footer.foot a{color:var(--strong)}
 .ai-box{position:relative;overflow:hidden}
 #neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
+.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
 .ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
 .ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .ai-row{display:flex;gap:10px}
@@ -176,6 +190,20 @@ footer.foot a{color:var(--strong)}
 .ai-box{position:relative;overflow:hidden}
 #neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
+.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
 .ai-box h2{font-size:24px}
  .feat-grid{max-width:1080px;margin-inline:auto}
  .wrap{max-width:1180px;margin-inline:auto;padding-inline:28px}

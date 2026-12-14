@@ -136,6 +136,20 @@ footer.foot a{color:var(--strong)}
 .ai-box{position:relative;overflow:hidden}
 #neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
+.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
 .ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
 .ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .ai-row{display:flex;gap:10px}
@@ -176,6 +190,20 @@ footer.foot a{color:var(--strong)}
 .ai-box{position:relative;overflow:hidden}
 #neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
+.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
 .ai-box h2{font-size:24px}
  .feat-grid{max-width:1080px;margin-inline:auto}
  .wrap{max-width:1180px;margin-inline:auto;padding-inline:28px}
@@ -198,7 +226,7 @@ footer.foot a{color:var(--strong)}
 <p class="hero-sub">مشاور شهرتان را پیدا و مقایسه کنید؛<br>با چهره، دفتر و ریویوی واقعی.</p>
 <p class="en">Persian-speaking realtors &amp; mortgage brokers in Toronto, Vancouver, Montreal and across Canada</p>
 <div class="ai-box" id="ai"><canvas id="neural"></canvas><div class="ai-inner">
-<h2>از هوش مصنوعی فارسی‌نست بپرسید</h2>
+<div class="ai-head"><span class="ai-orb"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="2"><circle cx="32" cy="32" r="5" fill="#fff"/><circle cx="14" cy="18" r="3"/><circle cx="50" cy="16" r="3"/><circle cx="52" cy="46" r="3"/><circle cx="14" cy="48" r="3"/><circle cx="32" cy="10" r="2.5"/><path d="M32 32L14 18M32 32L50 16M32 32L52 46M32 32L14 48M32 32L32 10M14 18L32 10M50 16L32 10"/></svg></span><h2>از هوش مصنوعی فارسی‌نست بپرسید</h2></div>
 <p class="sub">سؤالتان را همین‌جا به فارسی بپرسید؛ دستیار ما از میان ۳۹ مشاور وریفای‌شده مرجع، فرد مناسب شهر و نیاز شما را با عکس و راه تماس پیشنهاد می‌دهد و جواب سؤالتان را هم می‌دهد.</p>
 <div class="ai-row"><input id="ai-q" type="text" placeholder="مثلاً: در تورنتو وام بدون سابقه اعتباری می‌خواهم، با کی صحبت کنم؟">
 <button onclick="askAI()">بپرس</button></div>
@@ -241,7 +269,7 @@ var demo=p.demo?'<a target="_blank" rel="noopener" href="'+p.demo+'">صفحه ف
 return '<div class="ai-rec">'+(p.photo?'<img src="'+p.photo+'" alt="">':'')+'<div><b>'+p.fa+(p.feat?' · جایگاه ویژه':'')+'</b><span class="m">'+p.kind+' · '+p.city+(p.broker?' · '+p.broker:'')+(p.rate?' · ★ '+p.rate+' ('+p.reviews+' ریویو گوگل)':'')+'</span><br>'+wa+'<a href="'+p.profile+'">پروفایل مرجع</a> '+demo+'</div></div>';}).join('');
 return ranked.map(function(r){return r.p;});}
 function askAI(){var q=document.getElementById('ai-q').value.trim();if(!q)return;
-var ans=document.getElementById('ai-ans');ans.innerHTML='<span class="ai-dots">در حال فکر کردن</span>';
+var ans=document.getElementById('ai-ans');ans.innerHTML='<div class="ai-think"><span class="ai-spin"></span><div class="ai-steps">در حال فکر کردن<span class="ai-dots"></span><br><span style="color:#999;font-size:12.5px">خواندن دانشنامه مرجع و انتخاب مشاور مناسب شهر و نیاز شما</span><div class="ai-bar"><i></i></div></div></div>';
 var top=recs(q);
 var ctx=top.map(function(p){return p.fa+' ('+p.en+')، '+p.kind+'، '+p.city+'، منطقه '+p.region+(p.broker?'، دفتر '+p.broker:'')+(p.rate?'، امتیاز گوگل '+p.rate+' از '+p.reviews+' ریویو':'')+(p.notes?String.fromCharCode(10)+'پرونده پژوهشی او:'+String.fromCharCode(10)+p.notes.slice(0,2600):'');}).join(String.fromCharCode(10)+'---'+String.fromCharCode(10));
 var words=q.split(/\s+/).filter(function(w){return w.length>2;});var kb=KB.map(function(c){var sc=0;words.forEach(function(w){if(c.x.indexOf(w)>-1)sc++;if(c.t.indexOf(w)>-1)sc+=3;});return{c:c,sc:sc};}).sort(function(a,b){return b.sc-a.sc;}).slice(0,3).map(function(r){return '## '+r.c.t+String.fromCharCode(10)+r.c.x.slice(0,2200);}).join(String.fromCharCode(10));var prompt='تو دستیار فارسی مرجع فارسی‌نست (FarsiNest) هستی، مرجع فارسی مشاوران املاک و وام کانادا. به فارسی روان و کوتاه جواب بده: اول جواب دقیق سؤال کاربر، بعد بگو برای ادامه با کدام مشاورها صحبت کند و چرا. فقط از این مشاورهای مرجع و پرونده پژوهشی‌شان استفاده کن و اطلاعات دیگری درباره‌شان نساز؛ ادعای خود مشاور را با «به گفته خودش» بگو: '+ctx+'. هیچ تضمین تأیید وام، رتبه یا فروش نده. دانشنامه مرجع :'+String.fromCharCode(10)+kb+String.fromCharCode(10)+'سؤال کاربر: '+q;
