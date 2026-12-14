@@ -114,6 +114,24 @@ footer.foot a{color:var(--strong)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 
 .ai-box{margin:28px auto 0;max-width:760px;background:rgba(10,10,10,.82);border:1px solid var(--line2);border-radius:24px;padding:22px;text-align:start;backdrop-filter:blur(10px)}
+
+.ai-box{transition:border-color .4s,box-shadow .4s}
+.ai-box:focus-within{border-color:#fff;box-shadow:0 0 0 1px #fff,0 24px 60px rgba(0,0,0,.55)}
+.ai-row input{transition:border-color .3s,background .3s}
+.ai-row input:focus{outline:none;border-color:#fff;background:#111}
+.ai-row button{transition:transform .25s,background .25s}
+.ai-row button:hover{transform:translateY(-2px)}
+.ai-row button:active{transform:scale(.97)}
+.ai-chips button{transition:all .3s}
+.ai-chips button:hover{background:#fff;color:#000;border-color:#fff;transform:translateY(-2px)}
+.ai-ans{animation:aiFade .6s ease both}
+.ai-rec{animation:aiUp .55s cubic-bezier(.2,.8,.2,1) both;transition:border-color .3s,transform .3s}
+.ai-rec:hover{border-color:#fff;transform:translateY(-3px)}
+.ai-rec:nth-child(2){animation-delay:.08s}.ai-rec:nth-child(3){animation-delay:.16s}.ai-rec:nth-child(4){animation-delay:.24s}
+@keyframes aiFade{from{opacity:0}to{opacity:1}}
+@keyframes aiUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ai-dots::after{content:"";animation:aiDots 1.2s steps(4) infinite}
+@keyframes aiDots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 .ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
 .ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .ai-row{display:flex;gap:10px}
@@ -182,7 +200,7 @@ var demo=p.demo?'<a target="_blank" rel="noopener" href="'+p.demo+'">صفحه ف
 return '<div class="ai-rec">'+(p.photo?'<img src="'+p.photo+'" alt="">':'')+'<div><b>'+p.fa+(p.feat?' · جایگاه ویژه':'')+'</b><span class="m">'+p.kind+' · '+p.city+(p.broker?' · '+p.broker:'')+(p.rate?' · ★ '+p.rate+' ('+p.reviews+' ریویو گوگل)':'')+'</span><br>'+wa+'<a href="'+p.profile+'">پروفایل مرجع</a> '+demo+'</div></div>';}).join('');
 return ranked.map(function(r){return r.p;});}
 function askAI(){var q=document.getElementById('ai-q').value.trim();if(!q)return;
-var ans=document.getElementById('ai-ans');ans.textContent='در حال فکر کردن…';
+var ans=document.getElementById('ai-ans');ans.innerHTML='<span class="ai-dots">در حال فکر کردن</span>';
 var top=recs(q);
 var ctx=top.map(function(p){return p.fa+' ('+p.en+')، '+p.kind+'، '+p.city+'، منطقه '+p.region+(p.broker?'، دفتر '+p.broker:'')+(p.rate?'، امتیاز گوگل '+p.rate+' از '+p.reviews+' ریویو':'')+(p.notes?String.fromCharCode(10)+'پرونده پژوهشی او:'+String.fromCharCode(10)+p.notes.slice(0,2600):'');}).join(String.fromCharCode(10)+'---'+String.fromCharCode(10));
 var words=q.split(/\s+/).filter(function(w){return w.length>2;});var kb=KB.map(function(c){var sc=0;words.forEach(function(w){if(c.x.indexOf(w)>-1)sc++;if(c.t.indexOf(w)>-1)sc+=3;});return{c:c,sc:sc};}).sort(function(a,b){return b.sc-a.sc;}).slice(0,3).map(function(r){return '## '+r.c.t+String.fromCharCode(10)+r.c.x.slice(0,2200);}).join(String.fromCharCode(10));var prompt='تو دستیار فارسی مرجع فارسی‌نست (FarsiNest) هستی، مرجع فارسی مشاوران املاک و وام کانادا. به فارسی روان و کوتاه جواب بده: اول جواب دقیق سؤال کاربر، بعد بگو برای ادامه با کدام مشاورها صحبت کند و چرا. فقط از این مشاورهای مرجع و پرونده پژوهشی‌شان استفاده کن و اطلاعات دیگری درباره‌شان نساز؛ ادعای خود مشاور را با «به گفته خودش» بگو: '+ctx+'. هیچ تضمین تأیید وام، رتبه یا فروش نده. دانشنامه مرجع :'+String.fromCharCode(10)+kb+String.fromCharCode(10)+'سؤال کاربر: '+q;
