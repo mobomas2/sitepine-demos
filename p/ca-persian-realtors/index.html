@@ -158,8 +158,8 @@ document.getElementById('ai-q').addEventListener('keydown',function(e){if(e.key=
 function score(q,p){var s=p.feat*3+(p.rate?p.rate:0)+(p.reviews?Math.min(p.reviews/100,4):0);
 var cities={'تورنتو':'تورنتو','ونکوور':'ونکوور','مونترال':'مونترال','کلگری':'کلگری','اتاوا':'اتاوا','ادمونتون':'ادمونتون','میسیساگا':'میسیساگا','مارکهام':'مارکهام','تورنهیل':'تورنهیل','ریچموندهیل':'ریچموند هیل'};
 for(var k in cities){if(q.indexOf(k)>-1&&(p.city===cities[k]||p.region.indexOf(cities[k])>-1))s+=10;}
-if(/وام|مورگیج|mortgage|پیش‌پرداخت|قسط/.test(q)&&p.kind==='وام')s+=10;
-if(/املاک|خرید خانه|فروش خانه|realtor|خانه/.test(q)&&p.kind!=='وام')s+=6;
+if(/وام|مورگیج|mortgage|پیش‌پرداخت|قسط/i.test(q)&&p.kind==='وام')s+=10;var enc={'vancouver':'ونکوور','toronto':'تورنتو','montreal':'مونترال','calgary':'کلگری','ottawa':'اتاوا','edmonton':'ادمونتون'};for(var e in enc){if(q.toLowerCase().indexOf(e)>-1&&(p.city===enc[e]||p.region.indexOf(enc[e])>-1))s+=10;}
+if(/املاک|خرید خانه|فروش خانه|realtor|خانه/i.test(q)&&p.kind!=='وام')s+=6;
 if(q.indexOf(p.fa)>-1||q.toLowerCase().indexOf(p.en.toLowerCase())>-1)s+=20;
 return s;}
 function recs(q){var ranked=DB.map(function(p){return{p:p,s:score(q,p)};}).sort(function(a,b){return b.s-a.s;}).slice(0,4);
