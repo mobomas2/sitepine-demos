@@ -139,8 +139,6 @@ footer.foot a{color:var(--strong)}
 <h1>مشاوران املاک و وام<br>فارسی‌زبان کانادا</h1>
 <p>خانواده فارسی‌زبان در کانادا اینجا مشاور املاک و وام شهر خودش را با چهره و دفتر واقعی پیدا و مقایسه می‌کند، راهنمای فارسی خرید خانه و وام را می‌خواند و با چشم باز سراغ مشاور می‌رود؛ بدون فشار فروش و بدون ادعای «بهترین».</p>
 <p class="en">Persian-speaking realtors &amp; mortgage brokers in Toronto, Vancouver, Montreal and across Canada</p>
-<div class="cta-row"><a class="btn btn-gold" href="#directory">پیدا کردن مشاور شهر من</a>
-<a class="btn btn-ghost" href="#guides">راهنمای فارسی خرید و وام</a></div>
 <div class="ai-box" id="ai">
 <h2>از هوش مصنوعی فارسی‌نست بپرسید</h2>
 <p class="sub">سؤالتان را همین‌جا به فارسی بپرسید؛ دستیار ما از میان ۳۹ مشاور وریفای‌شده مرجع، فرد مناسب شهر و نیاز شما را با عکس و راه تماس پیشنهاد می‌دهد و جواب سؤالتان را هم می‌دهد.</p>
@@ -183,11 +181,16 @@ var words=q.split(/\s+/).filter(function(w){return w.length>2;});var kb=KB.map(f
 ');var prompt='تو دستیار فارسی مرجع فارسی‌نست (FarsiNest) هستی، مرجع فارسی مشاوران املاک و وام کانادا. به فارسی روان و کوتاه جواب بده: اول جواب دقیق سؤال کاربر، بعد بگو برای ادامه با کدام مشاورها صحبت کند و چرا. فقط از این مشاورهای مرجع و پرونده پژوهشی‌شان استفاده کن و اطلاعات دیگری درباره‌شان نساز؛ ادعای خود مشاور را با «به گفته خودش» بگو: '+ctx+'. هیچ تضمین تأیید وام، رتبه یا فروش نده. دانشنامه مرجع:
 '+kb+'
 سؤال کاربر: '+q;
-fetch('https://text.pollinations.ai/'+encodeURIComponent(prompt)+'?model=openai')
-.then(function(r){return r.text();})
-.then(function(t){ans.textContent=t&&t.length>20?t:'برای این سؤال، این مشاورهای مرجع مناسب‌ترین‌اند؛ از کارت‌های زیر مستقیم با خودشان صحبت کنید.';})
-.catch(function(){ans.textContent='برای این سؤال، این مشاورهای مرجع مناسب‌ترین‌اند؛ از کارت‌های زیر مستقیم با خودشان صحبت کنید. راهنمای فارسی خرید و وام هم در همین صفحه هست.';});}
-</script><div class="stats"><div class="stat"><b>۳۹</b><span>مشاور وریفای‌شده</span></div>
+var localAns=(kb.split('
+').slice(1,4).join(' ').slice(0,600))+'
+برای ادامه، با مشاورهای زیر مستقیم صحبت کنید:';
+fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'user',content:prompt}]})})
+.then(function(r){return r.json();})
+.then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;ans.textContent=t&&t.length>20?t:localAns;})
+.catch(function(){ans.textContent=localAns;});}
+</script><div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="#directory">پیدا کردن مشاور شهر من</a>
+<a class="btn btn-ghost" href="#guides">راهنمای فارسی خرید و وام</a></div>
+<div class="stats"><div class="stat"><b>۳۹</b><span>مشاور وریفای‌شده</span></div>
 <div class="stat"><b>۶</b><span>شهر و محدوده</span></div>
 <div class="stat"><b>۶</b><span>راهنمای منبع‌دار</span></div>
 <div class="stat"><b>۱۰</b><span>صفحه فارسی شخصی</span></div></div></header>
