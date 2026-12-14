@@ -112,6 +112,26 @@ footer.foot a{color:var(--strong)}
 .reveal{animation:rise .7s ease both}@keyframes rise{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+.ai-box{margin:28px auto 0;max-width:760px;background:rgba(10,10,10,.82);border:1px solid var(--line2);border-radius:24px;padding:22px;text-align:start;backdrop-filter:blur(10px)}
+.ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
+.ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
+.ai-row{display:flex;gap:10px}
+.ai-row input{flex:1;background:#000;border:1px solid var(--line2);border-radius:999px;color:#fff;padding:13px 20px;font:inherit;font-size:15px;min-width:0}
+.ai-row button{background:#fff;color:#000;border:0;border-radius:999px;padding:13px 26px;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.ai-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ai-chips button{background:transparent;border:1px solid var(--line2);color:var(--strong);border-radius:999px;padding:5px 14px;font:inherit;font-size:12.5px;cursor:pointer}
+.ai-ans{margin-top:16px;color:var(--strong);font-size:15px;white-space:pre-wrap}
+.ai-recs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.ai-rec{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.ai-rec img{width:56px;height:70px;object-fit:cover;border-radius:8px}
+.ai-rec b{color:#fff;display:block}
+.ai-rec .m{color:var(--mut);font-size:12.5px}
+.ai-rec .wa{display:inline-block;margin-top:4px;background:#25d366;color:#04240f;border-radius:999px;padding:2px 14px;font-size:12.5px;font-weight:600}
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.feat{position:relative}
+.feat .slot{position:absolute;top:14px;inset-inline-start:14px;z-index:2;background:#fff;color:#000;border-radius:999px;padding:3px 16px;font-size:12.5px;font-weight:700}
+@media(max-width:640px){.feat-grid,.ai-recs{grid-template-columns:1fr}.ai-row{flex-direction:column}}
 @media (max-width:640px){.hero{padding:72px 16px 60px}nav.main{gap:10px;padding:12px 16px}
  nav.main .links{gap:12px;font-size:13px}.guide-hero{height:220px}.stat{padding:14px 20px;min-width:110px}}
 </style></head><body><nav class="main"><a class="brand" href="../../index.html"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 24 24 8l18 16" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 22v16h24V22" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 38c-4-4.5-6-7.4-6-10.4C18 24.4 20 22 22.4 22c.9 0 1.6.5 1.6 1.2.4-.7 1.1-1.2 2-1.2C28.4 22 30 24.4 30 27.6c0 3-2 5.9-6 10.4Z" fill="#fff"/></svg>فارسی‌نست <span style="color:#999;font-size:13px">FarsiNest</span></a><div class="links"><a href="../../index.html#directory">مشاوران</a><a href="../../fa/toronto-realtors.html">املاک تورنتو</a><a href="../../fa/toronto-mortgage.html">وام تورنتو</a><a href="../../fa/vancouver-realtors.html">املاک ونکوور</a><a href="../../fa/vancouver-mortgage.html">وام ونکوور</a><a href="../../index.html#guides">راهنما</a><a href="../../calculator.html">محاسبه‌گر</a><a href="../../about.html">درباره</a><a class="lang" href="../../en/advisors/mary-akbari.html">English</a></div></nav><header class="profile-hero"><div class="mono" aria-hidden="true">M</div>
