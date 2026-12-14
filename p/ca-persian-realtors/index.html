@@ -134,19 +134,19 @@ footer.foot a{color:var(--strong)}
 @keyframes aiDots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 
 .ai-box{position:relative;overflow:hidden}
-#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
 
 .ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
-.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
-.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb{flex:0 0 auto;width:76px;height:76px;border:2px solid rgba(255,255,255,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000;box-shadow:0 0 34px rgba(255,255,255,.22),inset 0 0 22px rgba(255,255,255,.12)}
+.ai-orb svg{width:54px;height:54px;animation:orbPulse 2.6s ease-in-out infinite}
 .ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
 @keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
 @keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
-.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
-.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+.ai-think{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.4);padding:20px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;animation:aiSpin .8s linear infinite}
 @keyframes aiSpin{to{transform:rotate(360deg)}}
-.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-steps{color:#fff;font-size:16.5px;font-weight:600;line-height:1.9}
 .ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
 .ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
 @keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
@@ -188,19 +188,19 @@ footer.foot a{color:var(--strong)}
  .ai-box{max-width:860px;padding:30px 34px}
  
 .ai-box{position:relative;overflow:hidden}
-#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.38;pointer-events:none}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
 .ai-inner{position:relative;z-index:2}
 
 .ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
-.ai-orb{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000}
-.ai-orb svg{width:40px;height:40px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb{flex:0 0 auto;width:76px;height:76px;border:2px solid rgba(255,255,255,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000;box-shadow:0 0 34px rgba(255,255,255,.22),inset 0 0 22px rgba(255,255,255,.12)}
+.ai-orb svg{width:54px;height:54px;animation:orbPulse 2.6s ease-in-out infinite}
 .ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
 @keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
 @keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
-.ai-think{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line2);padding:16px 18px;margin-top:16px}
-.ai-spin{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+.ai-think{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.4);padding:20px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;animation:aiSpin .8s linear infinite}
 @keyframes aiSpin{to{transform:rotate(360deg)}}
-.ai-steps{color:#fff;font-size:14.5px;line-height:1.9}
+.ai-steps{color:#fff;font-size:16.5px;font-weight:600;line-height:1.9}
 .ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
 .ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
 @keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
@@ -228,7 +228,15 @@ footer.foot a{color:var(--strong)}
 <section class="ai2" id="ai">
 <canvas id="neural"></canvas>
 <div class="ai2-in">
-<div class="ai2-cap">FARSINEST · AI</div>
+<div class="ai2-brain"><svg viewBox="0 0 200 200" fill="none">
+<defs><radialGradient id="bg1" cx="50%" cy="42%"><stop offset="0%" stop-color="#ffffff" stop-opacity=".28"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="100" cy="100" r="92" fill="url(#bg1)"/>
+<g stroke="#fff" stroke-width="1.6" opacity=".9">
+<path d="M100 100L52 62M100 100L148 58M100 100L158 122M100 100L46 128M100 100L100 34M100 100L72 158M100 100L134 156M52 62L100 34M148 58L100 34M52 62L46 128M148 58L158 122M46 128L72 158M158 122L134 156M72 158L134 156"/></g>
+<g fill="#fff"><circle class="nd" cx="100" cy="100" r="7"/><circle class="nd" cx="52" cy="62" r="5"/><circle class="nd" cx="148" cy="58" r="5"/><circle class="nd" cx="158" cy="122" r="5"/><circle class="nd" cx="46" cy="128" r="5"/><circle class="nd" cx="100" cy="34" r="4.5"/><circle class="nd" cx="72" cy="158" r="4.5"/><circle class="nd" cx="134" cy="156" r="4.5"/></g>
+<circle class="ring" cx="100" cy="100" r="78" stroke="#fff" stroke-width="1" opacity=".35"/>
+<circle class="ring2" cx="100" cy="100" r="90" stroke="#fff" stroke-width="1" stroke-dasharray="4 10" opacity=".4"/>
+</svg></div><div class="ai2-cap">FARSINEST · AI</div>
 <h2 class="ai2-title">از هوش مصنوعی فارسی‌نست بپرسید</h2>
 <p class="ai2-sub">سؤالتان را به فارسی بپرسید؛ جواب کوتاه و دقیق از دانشنامه مرجع می‌گیرید و مشاور مناسب شهر و نیازتان معرفی می‌شود.</p>
 <div class="ai2-row"><input id="ai-q" type="text" placeholder="مثلاً: در تورنتو وام بدون سابقه اعتباری می‌خواهم، با کی صحبت کنم؟">
@@ -245,6 +253,20 @@ footer.foot a{color:var(--strong)}
 .ai2{position:relative;background:#000;border:1px solid #3a3a3a;margin:34px auto 0;max-width:920px;text-align:start;overflow:hidden}
 #neural{position:absolute;inset:0;width:100%;height:100%;opacity:.4;pointer-events:none}
 .ai2-in{position:relative;z-index:2;padding:44px 40px 40px}
+
+.ai2-brain{width:168px;height:168px;margin:0 auto 6px;animation:brainFloat 5s ease-in-out infinite;filter:drop-shadow(0 0 26px rgba(255,255,255,.28))}
+.ai2-brain svg{width:100%;height:100%}
+.ai2-brain .nd{animation:nodePulse 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+.ai2-brain .nd:nth-child(2){animation-delay:.25s}.ai2-brain .nd:nth-child(3){animation-delay:.5s}
+.ai2-brain .nd:nth-child(4){animation-delay:.75s}.ai2-brain .nd:nth-child(5){animation-delay:1s}
+.ai2-brain .ring{transform-origin:center;animation:ringSpin 14s linear infinite}
+.ai2-brain .ring2{transform-origin:center;animation:ringSpinR 22s linear infinite}
+@keyframes brainFloat{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-10px) rotate(1.2deg)}}
+@keyframes nodePulse{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.55);opacity:1}}
+@keyframes ringSpin{to{transform:rotate(360deg)}}
+@keyframes ringSpinR{to{transform:rotate(-360deg)}}
+.ai2{transition:transform .35s ease}
+@media(max-width:640px){.ai2-brain{width:132px;height:132px}}
 .ai2-cap{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:4px;color:#999;margin-bottom:18px}
 .ai2-title{color:#fff;font-size:clamp(26px,3.4vw,38px);font-weight:400;line-height:1.6;margin:0 0 10px}
 .ai2-sub{color:#ccc;font-size:15.5px;line-height:2;margin:0 0 26px;max-width:640px}
@@ -286,7 +308,7 @@ var n=Math.min(80,Math.floor(W*H/12000));
 for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,r:1+Math.random()*1.9});}
 size();addEventListener('resize',size);
 c.parentElement.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;});
-c.parentElement.addEventListener('pointerleave',function(){mx=-999;my=-999;});
+c.parentElement.addEventListener('pointerleave',function(){mx=-999;my=-999;c.parentElement.style.transform='';});c.parentElement.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();var rx=((e.clientY-r.top)/r.height-.5)*-4;var ry=((e.clientX-r.left)/r.width-.5)*5;c.parentElement.style.transform='perspective(1100px) rotateX('+rx+'deg) rotateY('+ry+'deg)';});
 (function tick(){x.clearRect(0,0,W,H);
 for(var i=0;i<pts.length;i++){var p=pts[i];
 var dxm=p.x-mx,dym=p.y-my,dm=dxm*dxm+dym*dym;
