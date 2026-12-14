@@ -113,7 +113,7 @@ footer.foot a{color:var(--strong)}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 
-.ai-box{margin:28px auto 0;max-width:760px;background:rgba(10,10,10,.82);border:1px solid var(--line2);border-radius:24px;padding:22px;text-align:start;backdrop-filter:blur(10px)}
+.ai-box{margin:28px auto 0;max-width:760px;background:#000;border:1px solid var(--line2);border-radius:0;padding:22px;text-align:start;backdrop-filter:blur(10px)}
 
 .ai-box{transition:border-color .4s,box-shadow .4s}
 .ai-box:focus-within{border-color:#fff;box-shadow:0 0 0 1px #fff,0 24px 60px rgba(0,0,0,.55)}
@@ -132,6 +132,24 @@ footer.foot a{color:var(--strong)}
 @keyframes aiUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .ai-dots::after{content:"";animation:aiDots 1.2s steps(4) infinite}
 @keyframes aiDots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+
+.ai-box{position:relative;overflow:hidden}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
+.ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:76px;height:76px;border:2px solid rgba(255,255,255,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000;box-shadow:0 0 34px rgba(255,255,255,.22),inset 0 0 22px rgba(255,255,255,.12)}
+.ai-orb svg{width:54px;height:54px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.4);padding:20px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:16.5px;font-weight:600;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
 .ai-box h2{color:#fff;font-size:20px;margin:0 0 6px;font-weight:500}
 .ai-box .sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .ai-row{display:flex;gap:10px}
@@ -150,17 +168,17 @@ footer.foot a{color:var(--strong)}
 .feat{position:relative}
 
 .feat-tile{position:relative;display:block;overflow:hidden;background:#000;aspect-ratio:4/5}
-.feat-tile img{width:100%;height:100%;object-fit:cover;object-position:center 12%;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}
+.feat-tile img{width:100%;height:100%;object-fit:cover;object-position:center 0%;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}
 .feat-tile:hover img{transform:scale(1.07);filter:brightness(1.08)}
-.feat-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(0,0,0,.88) 88%)}
+.feat-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(0,0,0,.92) 92%)}
 .feat-shine{position:absolute;top:0;bottom:0;width:45%;inset-inline-start:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-18deg);transition:inset-inline-start .9s ease;z-index:2}
 .feat-tile:hover .feat-shine{inset-inline-start:120%}
-.feat-info{position:absolute;z-index:3;inset-inline:0;bottom:0;padding:20px;color:#fff;display:flex;flex-direction:column;gap:2px}
+.feat-info{position:absolute;z-index:3;inset-inline:0;bottom:0;padding:12px 16px;color:#fff;display:flex;flex-direction:column;gap:2px}
 .feat-info b{font-size:21px;font-weight:600}
 .feat-info span{color:#d8d8d8;font-size:13.5px}
-.feat-cta{margin-top:10px;align-self:flex-start;background:#fff;color:#000!important;border-radius:999px;padding:7px 20px;font-weight:700;font-size:13.5px!important;transition:transform .35s,background .35s}
+.feat-cta{margin-top:7px;align-self:flex-start;background:#fff;color:#000!important;border-radius:999px;padding:5px 16px;font-weight:700;font-size:12.5px!important;white-space:nowrap;line-height:1.6;transition:transform .35s,background .35s}
 .feat-tile:hover .feat-cta{transform:translateY(-3px);background:#e8f2fb}
-@media(max-width:640px){.feat-info{padding:13px}.feat-info b{font-size:16px}.feat-cta{padding:5px 14px;font-size:12px!important}}
+@media(max-width:640px){.feat-info{padding:10px 12px}.feat-info b{font-size:15px}.feat-info span{font-size:11.5px}.feat-cta{padding:4px 12px;font-size:11.5px!important}}
 .feat .slot{position:absolute;top:14px;inset-inline-start:14px;z-index:2;background:#fff;color:#000;border-radius:999px;padding:3px 16px;font-size:12.5px;font-weight:700}
 @media(max-width:640px){.ai-recs{grid-template-columns:1fr}.feat-grid{grid-template-columns:1fr 1fr;gap:1px}.feat .bd{padding:14px}.feat h3{font-size:16px}.feat .meta,.feat .broker{font-size:12px}.ai-row{flex-direction:column}}
 
@@ -168,7 +186,25 @@ footer.foot a{color:var(--strong)}
  .hero{padding:110px 40px 90px}
  .hero h1{font-size:clamp(44px,5.2vw,68px)}
  .ai-box{max-width:860px;padding:30px 34px}
- .ai-box h2{font-size:24px}
+ 
+.ai-box{position:relative;overflow:hidden}
+#neural{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
+.ai-inner{position:relative;z-index:2}
+
+.ai-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.ai-orb{flex:0 0 auto;width:76px;height:76px;border:2px solid rgba(255,255,255,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:#000;box-shadow:0 0 34px rgba(255,255,255,.22),inset 0 0 22px rgba(255,255,255,.12)}
+.ai-orb svg{width:54px;height:54px;animation:orbPulse 2.6s ease-in-out infinite}
+.ai-orb::after{content:"";position:absolute;inset:-7px;border:1px solid rgba(255,255,255,.28);border-radius:50%;animation:orbRing 2.6s ease-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+@keyframes orbRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.ai-think{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.4);padding:20px;margin-top:16px}
+.ai-spin{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.18);border-top-color:#fff;animation:aiSpin .8s linear infinite}
+@keyframes aiSpin{to{transform:rotate(360deg)}}
+.ai-steps{color:#fff;font-size:16.5px;font-weight:600;line-height:1.9}
+.ai-bar{height:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.ai-bar i{display:block;height:100%;width:38%;background:#fff;animation:aiBar 1.4s ease-in-out infinite}
+@keyframes aiBar{0%{transform:translateX(260%)}100%{transform:translateX(-260%)}}
+.ai-box h2{font-size:24px}
  .feat-grid{max-width:1080px;margin-inline:auto}
  .wrap{max-width:1180px;margin-inline:auto;padding-inline:28px}
 }
@@ -188,7 +224,7 @@ footer.foot a{color:var(--strong)}
 <span class="badge">Transparency · 2026-12-13</span><h1>About this reference &amp; our method</h1></header>
 <main class="wrap"><section class="card">
 <h2 class="sec-h" style="font-size:23px">What this is and who runs it</h2>
-<p>A Persian-language reference of Persian-speaking realtors and mortgage brokers in Canada, operated transparently from Iran by Taghizadeh. The operating location is stated openly from the start.</p>
+<p>A Persian-language reference of Persian-speaking realtors and mortgage brokers in Canada, operated by Taghizadeh.</p>
 <h2 class="sec-h" style="font-size:23px">Listing criteria</h2>
 <p>Each profile is built from the advisor's own public information: registered name, brokerage, city, service area and public website and Instagram links. Directory order is not a ranking and no 'best' or '#1' claim is made. Public reviews and licence numbers are added in later data reviews, with dates.</p>
 <h2 class="sec-h" style="font-size:23px">Free and paid</h2>
