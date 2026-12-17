@@ -368,6 +368,71 @@ main.wrap.fn-home>.fn-sec-selected{order:4}
  .wrap{padding:36px 16px 60px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style id="fn-mercury">
+/* ===== Mercury language × FarsiNest palette ===== */
+body{background:#F7F6FC!important;line-height:1.9}
+nav.main{background:rgba(247,246,252,.88)!important;box-shadow:none;border-bottom:1px solid #E6E2F4}
+.hero{background:#F7F6FC!important;padding:84px 20px 64px}
+.hero::before{background:linear-gradient(180deg,rgba(247,246,252,.96),rgba(236,234,246,.88) 78%,#F7F6FC)!important}
+.hero h1{font-weight:550!important;letter-spacing:-.01em;line-height:1.45;color:#2C2868}
+.hero .badge{background:transparent;border-color:#C9C3E6;color:#57509E;letter-spacing:.02em}
+.hero-sub{font-weight:400}
+.sec-h{font-weight:550!important;letter-spacing:-.01em;color:#1E1B3A}
+.wrap{padding-top:72px}
+main.wrap.fn-home>section{margin-top:72px!important}
+.stats{border:0;gap:8px}
+.stat{border-inline-start:1px solid #E0DCF2}
+.stat:first-child{border-inline-start:0}
+.stat b{font-weight:550;color:#2C2868}
+.btn,.btn-gold,.btn-blue,.btn-ghost{border-radius:999px;padding:13px 30px;font-weight:600;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+/* 94 Liquid Glass secondary */
+.btn-ghost{background:rgba(255,255,255,.65)!important;backdrop-filter:blur(8px);border:1px solid #C9C3E6!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.9)}
+/* cards: hairline, calm */
+.person,.guide,.card,.feat,.info{border:1px solid #E6E2F4!important;box-shadow:0 1px 2px rgba(30,27,58,.04),0 12px 32px rgba(44,40,104,.05)!important;border-radius:18px}
+.person:hover,.guide:hover,.feat:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(30,27,58,.05),0 20px 44px rgba(44,40,104,.10)!important}
+.person h3{font-weight:600}
+.person .demo-btn a{border-radius:999px;font-weight:600;transition:background .2s,transform .2s}
+.person .demo-btn a:hover{transform:translateY(-1px)}
+/* 11 Pour filter bar */
+.filters{background:rgba(255,255,255,.92);border:1px solid #E6E2F4;border-radius:999px;padding:10px;box-shadow:0 12px 36px rgba(44,40,104,.08)}
+.filters input,.filters select{border:1px solid transparent;background:#F7F6FC;border-radius:999px;transition:background .25s,box-shadow .25s}
+.filters input:focus,.filters select:focus{background:#fff;box-shadow:0 0 0 2px #8F86C9}
+.count{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+/* 98 Morph Pill featured profiles: person first, info below photo */
+.feat-grid{grid-template-columns:1fr 1fr;gap:24px}
+.feat-tile img{aspect-ratio:4/3.4}
+.feat-info{padding:20px 22px 22px}
+.feat-info b{font-size:22px;font-weight:600}
+.feat-cta{border-radius:999px;padding:8px 22px;transition:transform .25s,background .25s}
+.feat:hover .feat-cta{transform:translateY(-2px);background:#57509E}
+.feat .slot{background:#ECEAF6;color:#57509E;border-radius:999px}
+/* assistant in hero, calm white panel */
+.ai2,.ai-box{border:1px solid #E6E2F4!important;border-radius:24px!important;box-shadow:0 24px 60px rgba(44,40,104,.10)!important}
+.ai2-title{font-weight:550!important;color:#1E1B3A!important}
+.ai2-cap{color:#8F86C9!important;letter-spacing:.35em}
+/* 14 Glass Tabs chips */
+.ai2-chips button,.ai-chips button{background:rgba(236,234,246,.7)!important;backdrop-filter:blur(6px);transition:all .2s}
+.profile-hero{background:linear-gradient(180deg,#ECEAF6,#F7F6FC)!important}
+.profile-hero h1{font-weight:550!important;color:#1E1B3A}
+footer.foot{background:#211E4E!important}
+.city-card{border-radius:18px}
+.city-card::before{background:linear-gradient(180deg,transparent 30%,rgba(33,30,78,.88))!important}
+th{background:#2C2868;font-weight:600}
+details,summary{transition:background .2s}
+summary:hover{color:#57509E}
+/* 38/48 calm reveal — light, internal, no parallax */
+html.fn-js .person,html.fn-js .guide,html.fn-js .feat,html.fn-js .city-card,html.fn-js .info{
+ opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+html.fn-js .fn-in{opacity:1!important;transform:none!important}
+html.fn-js .hero h1{animation:fnFocus .9s ease both}
+@keyframes fnFocus{from{opacity:.25;filter:blur(6px)}to{opacity:1;filter:blur(0)}}
+@media(max-width:640px){.hero{padding:52px 16px 44px}.filters{border-radius:24px}
+ .feat-grid{grid-template-columns:1fr 1fr;gap:12px}.feat-info b{font-size:16px}
+ main.wrap.fn-home>section{margin-top:48px!important}}
+@media(prefers-reduced-motion:reduce){html.fn-js .person,html.fn-js .guide,html.fn-js .feat,
+ html.fn-js .city-card,html.fn-js .info{opacity:1;transform:none;transition:none}
+ html.fn-js .hero h1{animation:none}}
 </style></head><body><nav class="main"><a class="brand" href="../../en/index.html"><picture><source type="image/svg+xml" srcset="../../assets/brand/svg/lockup-horizontal.svg"><img class="fn-logo-h" src="../../assets/brand/png/lockup-horizontal-640.png" srcset="../../assets/brand/png/lockup-horizontal-320.png 320w,../../assets/brand/png/lockup-horizontal-640.png 640w,../../assets/brand/png/lockup-horizontal-960.png 960w" sizes="152px" alt="FarsiNest" width="152"></picture></a><div class="links"><a href="../../en/index.html#directory">Advisors</a><a href="../../en/toronto-persian-realtors.html">Toronto realtors</a><a href="../../en/toronto-persian-mortgage-brokers.html">Toronto mortgage</a><a href="../../en/vancouver-persian-realtors.html">Vancouver realtors</a><a href="../../en/vancouver-persian-mortgage-brokers.html">Vancouver mortgage</a><a href="../../en/index.html#guides">Guides</a><a href="../../en/about.html">About</a><a class="lang" href="../../fa/advisors/mondona-mostowfi.html">فارسی</a></div></nav><header class="profile-hero"><div class="mono" aria-hidden="true">M</div>
 <span class="badge" style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 18px;font-size:13px">Free profile · Updated 2026-12-13</span>
 <h1>Mondona Mostowfi</h1>
@@ -383,4 +448,10 @@ main.wrap.fn-home>.fn-sec-selected{order:4}
 <footer class="foot"><picture><source type="image/svg+xml" srcset="../../assets/brand/svg/lockup-stacked-dark.svg"><img class="fn-foot-logo" src="../../assets/brand/png/lockup-stacked-640.png" srcset="../../assets/brand/png/lockup-stacked-320.png 320w,../../assets/brand/png/lockup-stacked-640.png 640w,../../assets/brand/png/lockup-stacked-960.png 960w" sizes="158px" alt="FarsiNest" width="158"></picture><div class="fn-foot-txt">FarsiNest, your Persian nest in Canada: Persian-speaking realtors and mortgage brokers, Persian home-buying and mortgage guides, and a personal page for every advisor, in one reference.</div></footer>
 <script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});</script>
-</body></html>
+<script id="fn-mercury-js">document.documentElement.classList.add('fn-js');
+(function(){var els=document.querySelectorAll('.person,.guide,.feat,.city-card,.info');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('fn-in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){
+en.target.style.transitionDelay=(([...els].indexOf(en.target)%4)*60)+'ms';
+en.target.classList.add('fn-in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+els.forEach(function(e){io.observe(e)});})();</script></body></html>
