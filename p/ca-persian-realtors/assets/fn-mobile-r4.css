@@ -1,0 +1,55 @@
+/* FarsiNest mobile round 4 — one unified mobile pattern (2026-12-17).
+   Single breakpoint responsibility: hamburger nav up to 820px, normal nav above.
+   Supersedes the older horizontal-scroll nav and conflicting featured-grid rules. */
+html,body{overflow-x:clip}
+img{max-width:100%}
+.person,.feat-tile,.city-card,.guide,.card,.info{min-width:0}
+.person h3,.person .en,.person .broker,.person .meta,.feat-info b,.feat-info span{overflow-wrap:anywhere}
+.tbl-hint{display:none}
+@media(max-width:820px){
+  /* nav: menu on start side, logo centered, language opposite (Masoud lock) */
+  html body nav.main{position:sticky!important;top:0;z-index:60;display:flex!important;align-items:center!important;min-height:64px;padding:8px 14px!important;flex-wrap:nowrap!important}
+  html body nav.main .burger{display:inline-flex!important;align-items:center;justify-content:center;order:1;width:44px;height:44px;min-width:44px;border-radius:999px;border:1.5px solid #57509E;background:#fff;color:#2C2868;font-size:19px;cursor:pointer;padding:0}
+  html body nav.main .brand{position:absolute!important;left:50%!important;transform:translateX(-50%)!important;order:2;margin:0!important}
+  html body nav.main .brand img.fn-logo-h{width:128px;max-width:38vw}
+  html body nav.main .lang{order:3;margin-inline-start:auto!important;min-height:44px;display:inline-flex;align-items:center}
+  html body nav.main .links{display:none!important}
+  html body nav.main .links.open{display:flex!important;position:absolute;top:100%;inset-inline:0;flex-direction:column;flex-wrap:nowrap;overflow:visible;max-width:none;max-height:calc(100dvh - 72px);overflow-y:auto;background:#F7F6FC;padding:10px 16px 16px;box-shadow:0 18px 40px rgba(33,30,78,.16);z-index:59;gap:2px;white-space:normal}
+  html body nav.main .links.open a{display:flex;align-items:center;min-height:48px;padding:10px 12px;border-radius:12px;font-size:16px}
+  html body nav.main .links.open a:active{background:#ECEAF6}
+  /* no-JS: links stay reachable instead of hidden */
+  html:not(.fn-r4-js) body nav.main .links{display:flex!important;position:absolute;top:100%;inset-inline:0;flex-direction:column;background:#F7F6FC;padding:10px 16px;z-index:59}
+  /* filters: not sticky on mobile, compact, keyboard-safe */
+  .filters{position:static!important;top:auto!important;flex-direction:column;gap:10px;padding:12px!important;border-radius:20px!important}
+  .filters input,.filters select,.filters button{width:100%;min-height:48px;font-size:16px}
+  .filters .clear-search{width:auto;align-self:flex-start;min-height:44px}
+  /* featured: one readable column on phones */
+  .feat-grid{grid-template-columns:1fr!important;gap:16px!important}
+  .feat-tile[href*="ca-shima-shirkhodaei"]{order:-1}
+  .grid{grid-template-columns:1fr!important}
+  /* tables: clear horizontal-scroll hint */
+  .tbl-hint{display:block;font-size:13.5px;color:#57509E;margin:0 0 8px}
+  .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+  .tblwrap table{min-width:520px}
+  /* profile: direct-contact CTA early, big touch target */
+  .profile-hero .fn-contact{margin:18px auto 0;max-width:420px}
+  .profile-hero .fn-contact-btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:14px 24px;border-radius:999px;background:#2C2868;color:#fff!important;font-weight:700;font-size:16px}
+  .profile-hero .fn-contact p{font-size:13.5px;color:#57509E;margin:10px 0 0;line-height:1.9}
+  /* calculator + forms: comfortable touch */
+  input,select,textarea,button{min-height:48px}
+  .calc-grid input,.calc-grid select{font-size:16px}
+  /* images: reserved space + calm fallback while loading / on weak network */
+  .person .ph,.feat-tile img,.city-art img{background:#ECEAF6}
+  img.fn-img-failed{object-fit:contain;background:#ECEAF6}
+}
+@media(min-width:821px){
+  html body nav.main .burger{display:none!important}
+  .tbl-hint{display:none!important}
+}
+@media(min-width:641px) and (max-width:820px){
+  .feat-grid{grid-template-columns:1fr 1fr!important}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))!important}
+  .filters{flex-direction:row;flex-wrap:wrap}
+  .filters input{flex:1 1 220px;width:auto}
+  .filters select{flex:1 1 160px;width:auto}
+}
