@@ -3,104 +3,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إيران جمال — عمليات تجميل الأنف في إيران</title>
+<title>إيران جمال — خطة قرار تجميل الأنف</title>
 <style>
-:root{--blue:#3E8CC8;--blue-ink:#256b9e;--ink:#1c2b36;--mut:#667784;--line:#d9e4ec;--soft:#f4f8fb;--radius:10px}
+:root{--blue:#3E8CC8;--blue-ink:#256b9e;--ink:#1c2b36;--mut:#667784;--line:#d9e4ec;--soft:#f4f8fb;--radius:12px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;background:#fff;color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
-header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px;color:var(--ink)}
+body{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;background:#fff;color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}
+button{cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 110px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px}
 .brand img{width:44px;height:44px;object-fit:contain}
 .head-note{font-size:13.5px;color:var(--mut)}
-.hero{padding:44px 0 30px;max-width:760px}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--blue-ink);margin-bottom:10px}
-.hero h1{font-size:clamp(30px,4.6vw,44px);line-height:1.35;font-weight:700;letter-spacing:-.01em}
+.hero{padding:34px 0 24px;max-width:820px}
+.eyebrow{font-size:13px;font-weight:700;color:var(--blue-ink);margin-bottom:8px}
+.hero h1{font-size:clamp(30px,4.6vw,44px);line-height:1.35}
 .hero h1 span{color:var(--blue)}
-.hero p{color:var(--mut);font-size:17px;margin-top:12px;max-width:640px}
-.facts{display:flex;flex-wrap:wrap;margin-top:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fact{padding:12px 0;margin-inline-end:34px;font-size:15px;color:var(--mut)}
-.fact b{color:var(--ink);font-weight:700}
-.assistant{border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.hero p{color:var(--mut);font-size:17px;margin-top:10px;max-width:680px}
+.facts{display:flex;flex-wrap:wrap;margin-top:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{padding:11px 0;margin-inline-end:32px;font-size:15px;color:var(--mut)}
+.fact b{color:var(--ink)}
+.app{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
 .a-head{display:flex;align-items:center;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line)}
 .a-head img{width:52px;height:52px;border-radius:50%;object-fit:cover}
-.a-head .t{font-size:18px;font-weight:700;line-height:1.45}
+.a-head .t{font-size:19px;font-weight:700;line-height:1.4}
 .a-head .s{font-size:13.5px;color:var(--mut)}
-.a-body{padding:22px}
-.typing{font-size:18px;font-weight:600;min-height:32px;color:var(--ink)}
-.typing .cursor{display:inline-block;width:2px;height:19px;background:var(--blue);vertical-align:-3px;margin-inline-start:3px;animation:blink 1.1s infinite}
-@keyframes blink{50%{opacity:0}}
-.paths{display:flex;gap:28px;margin:18px 0 20px;border-bottom:1px solid var(--line)}
-.path{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:8px 2px 12px;font:inherit;font-size:16px;font-weight:600;color:var(--mut);cursor:pointer;min-height:48px}
-.path:hover{color:var(--ink)}
-.path.active{color:var(--blue-ink);border-bottom-color:var(--blue)}
+.progress{padding:18px 22px 0}
+.progress-meta{display:flex;justify-content:space-between;gap:16px;color:var(--mut);font-size:13.5px;margin-bottom:8px}
+.progress-meta b{color:var(--blue-ink)}
+.track{height:6px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar{height:100%;background:var(--blue);border-radius:99px;transition:width .35s ease}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.step-label{font-size:13px;color:var(--mut);text-align:center;padding:7px 4px;border-radius:8px;background:#fff}
+.step-label.active{color:var(--blue-ink);font-weight:700;background:var(--soft)}
+.step-label.done{color:var(--ink);font-weight:600}
+.summary{display:flex;flex-wrap:wrap;gap:9px;padding:16px 22px 0}
+.chip{min-height:44px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 15px;color:var(--mut);font-size:14px}
+.chip b{color:var(--ink)}
+.chip.filled{border-color:var(--blue);background:var(--soft);color:var(--blue-ink)}
+.chip.filled:hover{border-color:var(--blue-ink)}
+.ask-wrap{padding:16px 22px 0}
 .ask{display:flex;gap:10px}
-.ask input{flex:1;min-width:0;min-height:52px;border:1px solid var(--line);border-radius:8px;padding:0 16px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.ask input{flex:1;min-width:0;min-height:54px;border:1px solid var(--line);border-radius:10px;padding:0 16px;font-size:16px;color:var(--ink)}
 .ask input:focus{outline:2px solid rgba(62,140,200,.35);border-color:var(--blue)}
-.ask button{min-height:52px;padding:0 28px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
-.ask button:hover{background:var(--blue-ink)}
-.wait{display:none;color:var(--mut);font-size:15px;margin-top:18px}
-.wait.show{display:block}
-.panel{display:none;margin-top:24px;animation:fade .3s ease}
-.panel.show{display:block}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.answer{font-size:16.5px;max-width:760px}
-.answer h2{font-size:19px;font-weight:700;margin:22px 0 6px}
-.answer h2:first-child{margin-top:0}
-.answer .price{font-size:28px;font-weight:700;color:var(--blue-ink)}
-.includes{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:16px 0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.inc{padding:14px 18px;font-size:15px;background:#fff}
+.btn{min-height:52px;border:1px solid var(--blue);border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:15.5px;padding:0 22px}
+.btn:hover{background:var(--blue-ink)}
+.btn.secondary{background:#fff;color:var(--blue-ink)}
+.btn.secondary:hover{background:var(--soft)}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue-ink)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.small{min-height:46px;padding:0 16px;font-size:14.5px}
+.free-answer{display:none;margin:18px 22px 0;border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#fff}
+.free-answer.show{display:block}
+.stage{padding:26px 22px 24px;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.stage h2{font-size:25px;line-height:1.45;margin-bottom:6px}
+.stage .lead{color:var(--mut);font-size:16px;max-width:760px;margin-bottom:20px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.option{text-align:right;border:1px solid var(--line);background:#fff;border-radius:14px;padding:22px;min-height:150px;color:var(--ink);transition:border-color .2s,background .2s}
+.option:hover{border-color:var(--blue)}
+.option.selected{border:2px solid var(--blue);background:var(--soft);padding:21px}
+.option .k{font-size:13px;font-weight:700;color:var(--blue-ink);margin-bottom:6px}
+.option .name{font-size:21px;font-weight:700;line-height:1.45}
+.option .desc{color:var(--mut);font-size:15px;margin-top:7px}
+.option .go{margin-top:16px;color:var(--blue-ink);font-weight:700;font-size:15px}
+.doctors{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.doctor{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;text-align:right;color:var(--ink)}
+.doctor.selected{border:2px solid var(--blue)}
+.doctor-main{display:block;width:100%;border:0;background:#fff;text-align:right;color:inherit;padding:0}
+.doctor-top{display:flex;gap:16px;align-items:center;padding:18px}
+.doctor-top img{width:92px;height:92px;border-radius:10px;object-fit:contain;background:var(--soft)}
+.doctor .name{font-size:19px;font-weight:700;line-height:1.45}
+.doctor .meta{color:var(--mut);font-size:14.5px}
+.doctor .price-line{margin-inline-start:auto;text-align:left;flex:0 0 auto}
+.doctor .price-line b{display:block;font-size:25px;color:var(--blue-ink);line-height:1.25}
+.doctor .price-line span{font-size:13px;color:var(--mut)}
+.selected-mark{display:none;margin:0 18px 14px;color:var(--blue-ink);font-weight:700;font-size:14.5px}
+.doctor.selected .selected-mark{display:block}
+.doctor-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:0 18px 18px}
+.doctor-actions .btn{width:100%}
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.action-row .btn{flex:1 1 180px}
+.compare-box{margin-top:24px;border-top:1px solid var(--line);padding-top:22px}
+.compare-box h3,.plan h3{font-size:20px;margin-bottom:6px}
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.compare-card{border:1px solid var(--line);border-radius:14px;padding:18px}
+.compare-card.selected{border:2px solid var(--blue)}
+.compare-head{display:flex;gap:14px;align-items:center}
+.compare-head img{width:76px;height:76px;border-radius:10px;object-fit:contain;background:var(--soft)}
+.compare-head .name{font-weight:700;font-size:17px;line-height:1.45}
+.compare-head .meta{color:var(--mut);font-size:14px}
+.price-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.price-table th,.price-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.price-table th{color:var(--mut);font-weight:600;width:42%}
+.price-table .total td{font-size:19px;font-weight:700;color:var(--blue-ink);border-bottom:0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ba figure{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.ba img{width:100%;height:auto;aspect-ratio:31/50;object-fit:contain;display:block}
+.ba figcaption{text-align:center;font-weight:600;font-size:14px;padding:7px;border-top:1px solid var(--line)}
+.case-note,.note,.source{font-size:13.5px;color:var(--mut);margin-top:9px}
+.plan-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:18px}
+.plan-card{border:1px solid var(--line);border-radius:14px;padding:20px}
+.plan-doctor{display:flex;gap:16px;align-items:center}
+.plan-doctor img{width:96px;height:96px;border-radius:10px;object-fit:contain;background:var(--soft)}
+.plan-doctor .name{font-size:20px;font-weight:700;line-height:1.45}
+.plan-doctor .meta{color:var(--mut)}
+.includes{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:16px}
+.inc{padding:14px 16px;font-size:15px}
 .inc+.inc{border-inline-start:1px solid var(--line);background:var(--soft)}
-.inc b{display:block;font-size:13px;letter-spacing:.03em;color:var(--blue-ink);margin-bottom:3px}
-.source{font-size:13px;color:var(--mut);margin-top:10px}
-.doc{display:flex;gap:18px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:18px}
-.doc img.face{width:96px;height:96px;border-radius:8px;object-fit:contain;background:var(--soft)}
-.doc .name{font-size:18px;font-weight:700}
+.inc b{display:block;font-size:13px;color:var(--blue-ink);margin-bottom:3px}
+.timeline{margin-top:10px;border-top:1px solid var(--line)}
+.day{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day .n{flex:0 0 76px;font-weight:700;color:var(--blue-ink)}
+.day .d{font-size:15.5px}
+.answer{font-size:16.5px}
+.answer h2{font-size:19px;margin:20px 0 6px}
+.answer h2:first-child{margin-top:0}
+.answer .price{font-size:27px;font-weight:700;color:var(--blue-ink)}
+.doc{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px;flex-wrap:wrap}
+.doc img.face{width:88px;height:88px;border-radius:10px;object-fit:contain;background:var(--soft)}
+.doc .name{font-weight:700}
 .doc .meta{color:var(--mut);font-size:14.5px}
 .doc .p{margin-inline-start:auto;text-align:left}
-.doc .p b{font-size:24px;color:var(--blue-ink);display:block;line-height:1.3}
+.doc .p b{font-size:23px;color:var(--blue-ink);display:block}
 .doc .p span{font-size:13px;color:var(--mut)}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px auto 0;max-width:560px}
-.ba figure{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
-.ba img{width:100%;height:auto;aspect-ratio:1/2;object-fit:contain;display:block}
-.ba figcaption{text-align:center;font-weight:600;font-size:14.5px;padding:8px;border-top:1px solid var(--line);color:var(--ink)}
-.ba.mini{max-width:none;width:100%;margin-top:14px;gap:8px}
-.ba.mini img{aspect-ratio:31/50}
-.ba.mini figcaption{padding:5px;font-size:13.5px}
-.case-note{font-size:13px;color:var(--mut);margin-top:8px}
-.honest{border-inline-start:3px solid var(--blue);background:var(--soft);padding:14px 18px;font-size:16px;max-width:760px}
+.doc .ba{flex-basis:100%}
+.honest{border-inline-start:3px solid var(--blue);background:var(--soft);padding:14px 18px;font-size:16px}
 .honest b{color:var(--blue-ink)}
-.next{display:flex;align-items:center;gap:14px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.next{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
 .next img{width:48px;height:48px;border-radius:50%;object-fit:cover}
-.next .txt{flex:1;font-size:15px;color:var(--mut)}
-.next .txt b{display:block;font-size:16px;color:var(--ink)}
-.wa{min-height:50px;border:0;border-radius:8px;background:#1f9d55;color:#fff;font:inherit;font-weight:700;font-size:15.5px;padding:0 24px;cursor:pointer}
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.compare .doc{flex-direction:column;text-align:center;margin-top:0;align-items:center}
-.compare .doc img.face{width:112px;height:112px}
-.compare .doc .p{margin:0;text-align:center}
-.note{font-size:14px;color:var(--mut);margin-top:14px}
-.timeline{margin-top:14px;border-top:1px solid var(--line)}
-.day{display:flex;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
-.day .n{flex:0 0 82px;font-weight:700;color:var(--blue-ink);font-size:15px}
-.day .d{font-size:15.5px}
-.toast{display:none;margin-top:14px;border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:11px 16px;font-size:14.5px;text-align:center;color:var(--mut)}
+.next .txt{flex:1;min-width:220px;color:var(--mut);font-size:15px}
+.next .txt b{display:block;color:var(--ink);font-size:16px}
+.wa{min-height:54px;border:0;border-radius:10px;background:#1f9d55;color:#fff;font-weight:700;font-size:16px;padding:0 26px}
+.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(28,43,54,.48);z-index:50;padding:22px;overflow:auto}
+.modal-backdrop.show{display:block}
+.modal{max-width:860px;margin:4vh auto;background:#fff;border-radius:16px;padding:24px;animation:fade .25s ease}
+.modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+.modal-head h3{font-size:22px;line-height:1.45}
+.modal-head p{color:var(--mut);font-size:15px}
+.close{min-width:48px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:22px;line-height:1}
+.modal .ba{max-width:620px;margin-inline:auto}
+.toast{display:none;position:fixed;inset-inline:20px;bottom:92px;z-index:60;max-width:720px;margin:auto;border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px 18px;text-align:center;color:var(--ink);box-shadow:0 12px 34px rgba(28,43,54,.16)}
 .toast.show{display:block}
-.foot{text-align:center;color:var(--mut);font-size:13.5px;margin-top:28px}
+.sticky-bar{display:none}
+.foot{text-align:center;color:var(--mut);font-size:13.5px;margin-top:26px}
 body.shot *{animation:none!important;transition:none!important}
-@media(max-width:640px){
- .hero{padding:30px 0 22px}
- .paths{gap:18px;overflow-x:auto}
- .path{font-size:15px;white-space:nowrap}
- .includes,.compare{grid-template-columns:1fr}
- .inc+.inc{border-inline-start:0;border-top:1px solid var(--line)}
- .doc{flex-direction:column;align-items:flex-start}
- .doc .p{margin-inline-start:0;text-align:right}
- .next{flex-direction:column;text-align:center}
- .wa{width:100%}
- .a-body{padding:18px 16px}
+@media(max-width:760px){
+ .wrap{padding:0 14px 118px}
  .head-note{display:none}
- .fact{margin-inline-end:20px}
+ .hero{padding:26px 0 20px}
+ .a-head,.progress,.summary,.ask-wrap,.stage{padding-inline:16px}
+ .free-answer{margin-inline:16px;padding:17px}
+ .steps{gap:4px}.step-label{font-size:12px}
+ .options,.doctors,.compare-grid,.plan-grid,.includes{grid-template-columns:1fr}
+ .option{min-height:0;padding:19px}.option.selected{padding:18px}
+ .doctor-top{align-items:flex-start}
+ .doctor-top img{width:78px;height:78px}
+ .doctor .price-line b{font-size:22px}
+ .inc+.inc{border-inline-start:0;border-top:1px solid var(--line)}
+ .ask button{padding:0 18px}
+ .action-row .btn{flex-basis:calc(50% - 5px)}
+ .sticky-bar{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:40;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+ .sticky-bar .btn{flex:1;min-height:56px}
+ .sticky-bar .back{flex:0 0 112px}
+ .modal-backdrop{padding:12px}.modal{margin:2vh auto;padding:19px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -114,8 +181,8 @@ body.shot *{animation:none!important;transition:none!important}
 
 <section class="hero">
   <div class="eyebrow">تجميل الأنف في إيران</div>
-  <h1>عمليات تجميل الأنف في <span>إيران</span></h1>
-  <p>السعر واضح باسم الطبيب، والخطة واضحة من الوصول حتى العودة. اسأل سارة وخذ قرارك بهدوء.</p>
+  <h1>ابنِ خطة قرارك في <span>أربع خطوات</span></h1>
+  <p>اختر نوع العملية والمدينة والطبيب، وشاهد النتائج والسعر الكامل وخطة السفر قبل أن تتحدث مع سارة.</p>
   <div class="facts">
     <div class="fact">الباقة الشاملة <b>2000$</b></div>
     <div class="fact">العودة في <b>اليوم السابع</b></div>
@@ -123,7 +190,7 @@ body.shot *{animation:none!important;transition:none!important}
   </div>
 </section>
 
-<section class="assistant" aria-label="دليل قرار سارة">
+<main class="app" aria-label="دليل قرار سارة">
   <div class="a-head">
     <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFhYjAxMDAwMDlmMDMwMDAwZGUwNTAwMDA2MjA2MDAwMGUzMDYwMDAwNTIwODAwMDBlNDBiMDAwMDNkMGMwMDAwZjAwYzAwMDA3YjBkMDAwMDljMTIwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAlgCWAwEiAAIRAQMRAf/EAHYAAAEFAQEAAAAAAAAAAAAAAAQBAgMFBgAHEAACAgEEAQMDAwUBAAAAAAAAAQIDEQQQEiExEyIyIEFRBSMzFENhcYFiEQACAQIEBAYCAAYCAwAAAAAAAREhMUFRYXEQgaGxAiCRwdHwMOEDEiJSYnIjMkKi8f/aAAwDAQACAAMAAAAB9BIpXDT37KWRqngHzKmc4utXinNL5GAX/OTP9LVK00FXclfaK5UJzOkzbl0pDYGOVSXNV1EbjWPsD6uaOYXNehGc+PVZAVzN1n7gR8FOyUV8b+VFR9Jb1Cu1UjnvZFxD1TFhtmCMAts/pGEWhwpapOOU1W1h9LecytBuK+cSOSCZkjqa9omSbvh3GiMbzGrhKknPjFmT1p69rr/yv1KObPijBObrZqU1i6+k0dESFnm3mehl4iku4SNc+KeyrlEMga7ysOW9EModLYGtlxXoXn/oPcJSbB/dRJeAJ1/TW9QVXx5vSZtUqbqluhi9UWI44ORwtc1cEWRXiGXNjlD2z5zdUWpVpJhVE11pHCbzCwJIC69+e0b1TB2lhXimXdzSXxYs70SaLP8AmvtPiwhb42kRTh3odupMtkR0TSrKrv3D5xao0oGxrSM09Lyvp7gUq9vqO7KHmkilmiB8p9g8cBNpSRm8ut0Xm93HNtAUs0ad0WgfF5zBsQJYKEfTSI7LGXdIyXRW9NfEQTcPSL1j5lsMqITWDXEnKDpKa77tI8kVWV2qx+0e3s5qGTwYiy0QTXA5XV5RV3EON7k2IWb5UPCbw84otp0cpwPcnaaHP89ml0nm3EQelJ5t0sfoyedcnekeb9yL/9oACAEBAAEFAlMUzkPDHSiWnPTaMGDgcet8k5LauTe2TJyFI5nMt1RGRyI9mBxTLa3Ewzgen244I7cW3wZhnIUi/Ud5I5ZdeyMtVCWm/UVZvZDG3LDyKRy2yKTHMtmlGL2WZiQkWaaMyq6Wnlkm9nHtQHHG2DBgwa6WFxJTy6yItrIKS008FvxmPzyMmfp/UH+5qp8StEERQtmXe1yeYSXsXmce41npoxvg1fu1Gpt5SzYiOtnEo1XM5Fn6g0LVXWCViVM/28ftZw52NS9ZnqnIW1j4wulmyUvcrRfuKEuEoL2XPDheVX5afu/t4HWi9YYxbaj+PJGvkRqaKYcS2CTq+FtOSOnacNOTWJy+O2p8/Raswl8Lfa4djLHmVa9sWYJFy6n421PyF9FkeJnnVRMsn07sFWr9sJc4wsG8lncrH0jBqIPPF7zTwoWGsrcJU/x1Mc8i06kU0Rr2n04dmMzsl2mZMj9zyV+EM19POul9w+V0WVxkyNEyEJZ4YKylE33HaUvcutq/G1mON8OL5ZF2LTshppkK+JIisiHYVSHYkXW+7+omYK/D21P8dzyY7jPJVcRvHYepkqWC9vHBmHngOtGNq/C2sXttWBrB5I5K4TZDTkIqLUnmOJqceLfnAq0z0ltDwZwXWjl3OHA9MjW0UoiNmZFLyrIKZLStPiyPW2MkFxUpnI8t1ZVVhPTYIycSvVkZJqduBSciCwtmskqRxwc8bPw0S6KHk1NOCm5xOKsPS7jBpOpRIL1Poe//2gAIAQMAAT8BzvxOJjZ7YORkiiMMjqX5JVfg4jQt8kCI2Iku8/kl9yNbZ6LGLbP/AKESX5Y10T6yVWnPaPlCRwwY3tKfO2DAn4FISPJMsfkp87T2p8f6YiE8L7knksZNFS7Mk9qfiJnqDmSGRZzJLIofkj4MDjtazImZM7QFtkt875P/2gAIAQIAAT8BcTsycjkZM7IyOJxZJjYrMfYUzkcjO+CXkYkMTIjsSP6hbMwY/wADE/8AAyPZZUentLw9uWyGVlvjbI2eP+DGeNofYt8bQ2u+X+1tyJPJFEGTML8le13z/wCbcTiR76MDOBF4JWP7D89mTO1S8nE4mDG0/oq8b4P/2gAIAQEBBj8C/FbzUK/gheali/C3kuZluP8AKufCbLM/40/Ez+eXth6Ff6fFin+VsnMk/qtlhxsfy+Ovgdn+RLPhou/lhj8Duu2YxP8AuSf4UvuBGPu/15141/43/wBST+HtwoXL+Xw6+L4ObfwUKrj/AE+EyK/1rFYnjWS7Hh0jt+DxPLws/h+Ln/6D9OGXW2ePkai2tSMVgzxrNd1+Hx/6s8D0fwbljfjQmK5ku54XnQ5fg8S/xZs31PB/p4e3GPL4P9/xePw/aH8Pxf2r+X048+H8yXH+F4cpfkt5KcE3iePw5eLv+BvZG34dfDUf+S6rhKZdEfzIp4y88JHxjzeKbQPRkrhQvxjyyj/r5fHsT9knw8/CZPLyf01NSmP4nsdzTsVqUZcq2yzbMhrJxzRD/C4/tfD/ABKUK+Cdi/qjAt1P+vUnMqUr+BrNPhHiJ8NV24V4vxYLqxcalOFFHkk3qTwtD4QitRZfH78//9oACAEBAQE/IYOLTDGrMZlI84hNiVkxQaZPQfFoSFiOlZpimiOC4LMLELD5nElEqHFBdUV6rqQ23CXVilQG3mPgsIIyWg0urDrRJiSYBXZvIRgYG4gRmjD1+CNmvGUussEFLTmJbZoTTqrDJ8q3YsToOJHO742wpMQxMxJkHYaHNTu0iVG1kYxKWWz5e5HhwbhB4NXFRtpkvJkXDVmeh7fajd07omoZPdiGoQOQqRPwxjjQoxkkubdkUVfJifwNxEh6RKY6T1c8HyF5CFr+xVXqM0EEpEYhMk2sYMLF9dl6k3kgkIK/mw1/S4lyZE79vRMV4ZKnAT5PJTYpXKDoGZiswdJjoQqqG1DE7lAnQxUGMkUqOoiHp3GqaZyGMFa4nXHY+wxDA6VNQb5lQxBnkx0Z9ATV3Og+gbZS4yIzQ2UzllFFlx6tSaRREruhXmzCji0uKKzrcex5Vyg1ubyH9dURUskukFTHLoXEieBBFJj+ismGJMVq9SnVLYYjpGLD9ixCSixa5EebkbkVCdfugpOCrETh1XuvcohqFcdztiQ3LExUNauwV0YTknyyEG3sB0gsI5uIk4GgaBM+MV0Y/Sl6sVx3LWwhKtiagkkkZc9TRrSRzx2jgwidOIY2cN0sqzsNmC3o+IqUsjfVJFBq55IuGGaWY1XTEiGSWIauYTWvZ+w8ar5J8ohLAZKYqOoSUNFIpYe1iNJCzFCeVX3LTZ6FYQapVZUPAoxKlEGJl/oOjIEPI7PqimonUUYGe2smkdcSlbkKnVlWrbxEquyKDa7bfqSbz4ETy24USJC8Fc3ITzoNjX7FmNI87Rjesdchm4gcFB6tiimHsioSyXBkVwICgWRhI+hqUWN32XT3vzJJmVxPYVQtwQ0YoQxypVHRZSWV8TE4plnTEeSLPDnckEFhwsiY8JV5irxVvke0PENYG5XP2Nf2YC9P2LcPTMPSwzNMlFcFolEFJVzFwwzuOp0I1Qi9JEwg0+FsgjRNSzsTOagS3mzLpVbpoxI75ZOxgUz+SFYOtJutGI0sfNr2YxYfQOaVVOMPY3kbE8Ls8UT6hpf0JXSVuK7nwT0dCCTo8sSG1+i+RtLc3J0SeqKkriFSlWG+jcf0LcyOEpMlHoWqgkDG+Be/oQLTgxFie5Ld6jLlBRhXd6ktixMpxkc4kSX9J/Yt4GooVWCLgLccvFi+tvlZfIplazRZJNRLq8lgiT//2gAMAwEBAgEDAQAAEACN4AziIhiLJgzpMOgHCADMlfdjXxIgdsB5MOTEiTTo2V9ncLALMokZ5R4oQoi5ivHGImg/yaaWlwhris/Gf5Rq1xgIkY8gwIUYwv/aAAgBAwEBPxBSEkRwMMNawQ1YnPAtAlJKji9ipkYrS1hmVUIbCu/BkhKLZFCjgNUj+iSl7iI4SCS0syxoZdhpVbiV2EZicR5CsloT4dQu5WhiXVuK7dDycczCu3B2yBha4JJZrqTIYpmqE7BqEwfpZJYNjPnPvUqUc0IqJH0JUmD6jUmxnoJZFiGd1kAsykySlTmMViRAoLxcl8lFGBBjBESS1MnEthD34U76F29/ISzP/9oACAECAQE/EAcOKnEdop0Ru4NVjRjJgwQjsDg0C5BcCGg/cLwEKAkpE/WxriY0JvIwGwUsc1QXZFJFNvUgQJ6D7Ek2fHBdw9wkSGjJ3BajcCciwF6iFmLViRCjILORrwGMJbSHULcZLuXDtODyGsrBBCAtpeRgEav4LzufkazDFBASIYtR8I8g0P/aAAgBAQEBPxAmYyD1Luhh8V1GwtvMEcInyEtmuouUYLqJJw6PIkkQu0htTao3Hn7IHysRPBUSGFNxkWDIiKZtwkqt2E2FOddCw512LxuXi2XN1eGY/DQT6hTCnlmudyzuO+7mtVzMJNhi8hFKaFUcQiT4zg7ehF3aCVctUQpJW6IAa19l+ge4fMzXFk3LEHsSH3rl+wi0j7sP3BQnkZNmrqeolTp7B01BTGt1Wb4eHoJsOuEFRzTJuxCmo0G7hsitwhIvVEUIdg8jEan526GHUPObLdiIWyNvrqS0FwSRITl0F9hySPR3H4GczhaLzGi3Nti0q6Huo/SnIVUYY091QSjIE4QaE08DKm6ZEISUok1VGMpD3+CjRRUvqMypUvcfZ0FBEGKKIvzh/rVYFaqy2N3lTUmOlxZ2Y+Hbm3tgkbDbNjjcvgpW1iOouEhIsSf7n0zAf2Cu0FFBZ4VGxMOL4Twv08HYetKv5Q+xAuHRSIi1FR7rA9W2gaLoJU2JKouyuOZuhIfIO79ox9PqhYFhcyC2X0YCOIoSTzGbVQcp1jRFEj8kighm5c6kYYmfUYB/SWfccmKEYvEjRcOsKajoNaabFGYq2M9wEouo/FIf2Mo5aPQfIvRRdR3Y78e0mqI0aSXY6iLsudPVPFakdnXsSdTQJVe2bYz0ljbSocgw2MkrLBs0QWQ3OAmIjttLYgphQSllFqFEbIaT9oFuSyUVIVzvuG7RW3oZF9PD4llcQhLULW4/o9hBqWFTLUz8oJ3CAxzKja4gP0OlEb6HBF7hWRUYhKyuIdEQGg16xatzrmgzZtWsuFCnMS2CgtGw3LqKiXK9UKsQoGMbS2TmVX0SF4uFQGqyWYKahSIRDs6PZ3G7MfQs0Sx8jyiqkm5wJKupMKXftAslDcc9j9oWIndLuLkSqpKjMV9VLsKmZ/QIuDW5FNoIukMaLkPMlMpab4YoTOffUauvIwa8ZF0dyTqyxZusBQlIQ2WGz8gY0ZYNOh3ukS3w0+7qIlBIylBbjR0NKJidLkNmNSMgorspnLYeg+nY+qqMLxKyYZK4AbW+RzjMJPcyJoVa+5AQNU4egOMsSl5c8oRgIht7IbiSeb/4uQtjN3Um24KSRYoqRFNJ4jnjAjIx5kx0yI2fsOT3ZvR3+UIMRZ9OXBJQQLsnXApVniIqDoONdAiqsSr0TLGN4Uou1C1pZOSgyB8yJOYgwQsyEq+ywvWjVlQ0lClxwNuQ3sO5yzKSg0KRUx1ZzoKQJEuL3JXbsiOpSVzs+WQ4vzPSSzd22kTmsShRQcsMyuNS0K0DsoHgmNyvgVYt3ZiGyYsGWXsehjJf6o9MmdEfskXGNLBaPUPFTWhImSsSXTgR5QG9MhRJYlEFCkgPeCURQZbSWpLwJ3bDMQ1RAkyJKVY3usBURUhYiMpNUrnRYvJCO662DGUuVuMbeN1LoZPkVX61jIu1v3pVKOf+6nvFAfbYkicNenxIoReQpvMqItmMOhXjesTONzBcrjOnuhwt+Pve0lESB1hEchLEzZTEcKpt4KtkYcn7U5kVqL9XyOg45chvGF+z6RWR1HQlBKzGqfcQ3euP5upFylGAx5LCb9xeU6egTKA9EiuH7C09mzM5LO8V6klx1oYNnckSl5Kh+tuw/hzakYE5q7e4dY3cmsT96CySmrqmvQQs1ReTGurkTTh4jxLkC7nCSh7jsIaSmYQlpRk4xtdb1kvQSCTJw2EUXM0MFwY8B5HhcNaqT//Z" alt="سارة">
     <div>
@@ -131,28 +198,39 @@ body.shot *{animation:none!important;transition:none!important}
       <div class="s">منسّقة إيران جمال، لست طبيبة؛ التقييم النهائي عند الطبيب حضورياً. الأسعار هنا معلنة وثابتة.</div>
     </div>
   </div>
-  <div class="a-body">
-    <div class="typing"><span id="typed"></span><span class="cursor"></span></div>
 
-    <nav class="paths" aria-label="مسارات المساعدة">
-      <button class="path" data-panel="price">السعر والباقة</button>
-      <button class="path" data-panel="compare">اختيار الطبيب</button>
-      <button class="path" data-panel="travel">السفر والتعافي</button>
-    </nav>
-
-    <form class="ask" id="askForm">
-      <input id="askInput" type="text" placeholder="اكتب سؤالك هنا…" aria-label="اكتب سؤالك">
-      <button type="submit">اسأل</button>
-    </form>
-
-    <div class="wait" id="wait">لحظة واحدة…</div>
-    <div class="panel" id="panel-answer" aria-live="polite"></div>
-    <div class="toast" id="toast">هذه معاينة تصميم فقط؛ زر واتساب في النسخة الحية يفتح محادثة سارة مباشرة.</div>
+  <div class="progress" aria-label="تقدم الخطة">
+    <div class="progress-meta"><span id="progressText">الخطوة 1 من 4</span><b id="progressName">نوع العملية</b></div>
+    <div class="track"><div class="bar" id="progressBar" style="width:25%"></div></div>
+    <div class="steps" id="stepLabels"></div>
   </div>
-</section>
+
+  <div class="summary" id="summary" aria-label="اختياراتك الحالية"></div>
+
+  <div class="ask-wrap">
+    <form class="ask" id="askForm">
+      <input id="askInput" type="text" placeholder="أو اكتب سؤالك هنا…" aria-label="اكتب سؤالك">
+      <button class="btn" type="submit">اسأل</button>
+    </form>
+  </div>
+  <section class="free-answer" id="freeAnswer" aria-live="polite"></section>
+  <section class="stage" id="stage" aria-live="polite"></section>
+</main>
 
 <p class="foot">إيران جمال — أسعار معلنة باسم الطبيب، وقرارك بهدوء ودون ضغط.</p>
 </div>
+
+<div class="sticky-bar" id="stickyBar"></div>
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div><h3 id="modalTitle"></h3><p id="modalSub"></p></div>
+      <button class="close" id="modalClose" type="button" aria-label="إغلاق">×</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 /* ENGINE-START */
@@ -326,50 +404,291 @@ function panelAnswer(name){
 }
 /* ENGINE-END */
 
-const questions=[
- "كم تكلفة عملية تجميل الأنف في إيران؟",
- "من الطبيب المناسب لي في مشهد؟",
- "كم يوماً أبقى بعد العملية؟",
- "ماذا تشمل الباقة الشاملة؟"
-];
-const typed=document.getElementById('typed');
-let qi=0;
-function showQuestion(){typed.textContent=questions[qi];qi=(qi+1)%questions.length}
-showQuestion();setInterval(showQuestion,3600);
+const DOCTORS={
+  ramezani:{...LOCKED.doctors.ramezani,short:'رمضاني'},
+  khadivi:{...LOCKED.doctors.khadivi,short:'خديوي'},
+  peyravi:{...LOCKED.doctors.peyravi,short:'بيروي حسيني'}
+};
+const STEP_NAMES=['نوع العملية','المدينة','الطبيب','خطة القرار'];
+const state={step:1,operation:null,city:null,doctor:null,compare:[],showCompare:false,saved:false};
+const stage=document.getElementById('stage');
+const summary=document.getElementById('summary');
+const sticky=document.getElementById('stickyBar');
+const toast=document.getElementById('toast');
+let toastTimer=null;
 
-const wait=document.getElementById('wait');
-const panel=document.getElementById('panel-answer');
-function render(result,activeName){
-  document.querySelectorAll('.path').forEach(b=>b.classList.toggle('active',b.dataset.panel===activeName));
-  wait.classList.add('show');panel.classList.remove('show');
-  setTimeout(()=>{
-    wait.classList.remove('show');
-    panel.innerHTML=result.html;
-    panel.classList.add('show');
-    panel.querySelectorAll('.wa').forEach(b=>b.addEventListener('click',()=>{
-      document.getElementById('toast').classList.add('show');
-    }));
-  },650);
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function opLabel(){return state.operation==='revision'?'عملية ترميمية':state.operation==='primary'?'عملية أولى':null}
+function priceFor(key){
+  const d=DOCTORS[key];
+  if(!d)return null;
+  return state.operation==='revision'?d.revision:d.primary;
 }
-document.querySelectorAll('.path').forEach(b=>b.addEventListener('click',()=>render(panelAnswer(b.dataset.panel),b.dataset.panel)));
+function priceText(key){
+  const p=priceFor(key);
+  return p?money(p):'يؤكد قبل القرار';
+}
+function showToast(text){
+  toast.textContent=text;toast.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),4200);
+}
+function baHtml(key){
+  const d=DOCTORS[key];
+  if(!d.before)return '<p class="note">حالات هذا الطبيب ترسلها لك سارة على واتساب قبل القرار.</p>';
+  return '<div class="ba"><figure><img src="'+d.before+'" alt="قبل العملية عند '+d.name+'"><figcaption>قبل</figcaption></figure><figure><img src="'+d.after+'" alt="بعد العملية عند '+d.name+'"><figcaption>بعد</figcaption></figure></div><div class="case-note">نتيجة حقيقية من حالات '+d.name+'، قبل وبعد بالمقياس نفسه.</div>';
+}
+function includesHtml(){
+  return '<div class="includes"><div class="inc"><b>يشمل</b>العملية والباقة الذهبية: الإقامة والتنقلات والترجمة والمتابعة، ومرافق واحد يقيم معك مجاناً سبع ليالٍ في الغرفة نفسها.</div><div class="inc"><b>لا يشمل</b>تذكرة الطيران الدولية والليالي الإضافية خارج الباقة.</div></div>';
+}
+function travelHtml(){
+  return '<div class="timeline">'+
+  '<div class="day"><div class="n">اليوم 1</div><div class="d">الوصول والاستقبال في المطار والانتقال إلى الفندق.</div></div>'+
+  '<div class="day"><div class="n">اليوم 2</div><div class="d">معاينة الطبيب والفحوصات، ثم العملية في اليوم نفسه أو التالي.</div></div>'+
+  '<div class="day"><div class="n">اليوم 4</div><div class="d">إزالة الجبيرة ومراجعة الطبيب والاطمئنان على النتيجة الأولى.</div></div>'+
+  '<div class="day"><div class="n">اليوم 7</div><div class="d">المراجعة الأخيرة والعودة إلى بلدك، والمتابعة مع سارة بعد العودة.</div></div></div>'+
+  '<p class="note">مرافق واحد يقيم معك مجاناً سبع ليالٍ في الغرفة نفسها. الرياضة الخفيفة من نحو ستة أسابيع، والسباحة بعد شهرين دون غطس وبتأكيد الجراح.</p>';
+}
+function priceTableHtml(key){
+  const d=DOCTORS[key],p=priceFor(key);
+  return '<table class="price-table"><tbody>'+
+  '<tr><th>العملية</th><td>'+esc(opLabel()||'عملية تجميل الأنف')+'</td></tr>'+
+  '<tr><th>الطبيب والمدينة</th><td>'+d.name+' — '+d.city+'</td></tr>'+
+  '<tr><th>الباقة</th><td>الإقامة والتنقلات والترجمة والمتابعة ومرافق واحد مجاناً سبع ليالٍ</td></tr>'+
+  '<tr><th>خارج الباقة</th><td>تذكرة الطيران الدولية والليالي الإضافية</td></tr>'+
+  '<tr class="total"><td>السعر الكامل المعلن</td><td>'+(p?money(p)+(state.operation==='revision'?d.revisionNote:''):'تؤكده سارة قبل أي قرار')+'</td></tr>'+
+  '</tbody></table>';
+}
+function openModal(title,sub,html){
+  document.getElementById('modalTitle').textContent=title;
+  document.getElementById('modalSub').textContent=sub||'';
+  document.getElementById('modalBody').innerHTML=html;
+  document.getElementById('modalBackdrop').classList.add('show');
+  document.getElementById('modalClose').focus();
+}
+function closeModal(){document.getElementById('modalBackdrop').classList.remove('show')}
+document.getElementById('modalClose').addEventListener('click',closeModal);
+document.getElementById('modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+function renderChrome(){
+  document.getElementById('progressText').textContent='الخطوة '+state.step+' من 4';
+  document.getElementById('progressName').textContent=STEP_NAMES[state.step-1];
+  document.getElementById('progressBar').style.width=(state.step*25)+'%';
+  document.getElementById('stepLabels').innerHTML=STEP_NAMES.map((n,i)=>{
+    const cls=i+1===state.step?'active':i+1<state.step?'done':'';
+    return '<div class="step-label '+cls+'">'+(i+1)+'. '+n+'</div>';
+  }).join('');
+  const chips=[
+    {step:1,label:'العملية',value:opLabel()},
+    {step:2,label:'المدينة',value:state.city},
+    {step:3,label:'الطبيب',value:state.doctor?DOCTORS[state.doctor].short:null}
+  ];
+  summary.innerHTML=chips.map(c=>'<button type="button" class="chip '+(c.value?'filled':'')+'" data-edit="'+c.step+'">'+c.label+': <b>'+esc(c.value||'لم تختر بعد')+'</b>'+(c.value?' — تعديل':'')+'</button>').join('');
+  summary.querySelectorAll('[data-edit]').forEach(b=>b.addEventListener('click',()=>goTo(Number(b.dataset.edit))));
+  renderSticky();
+}
+function primaryAction(){
+  if(state.step===1)return{label:state.operation?'التالي: اختيار المدينة':'اختر نوع العملية أولاً',disabled:!state.operation,fn:()=>goTo(2)};
+  if(state.step===2)return{label:state.city?'التالي: اختيار الطبيب':'اختر المدينة أولاً',disabled:!state.city,fn:()=>goTo(3)};
+  if(state.step===3)return{label:state.doctor?'اعرض خطة القرار':'اختر طبيباً أولاً',disabled:!state.doctor,fn:()=>goTo(4)};
+  return{label:'تحدث مع سارة في واتساب',disabled:false,fn:whatsappDemo};
+}
+function renderSticky(){
+  const p=primaryAction();
+  sticky.innerHTML=(state.step>1?'<button type="button" class="btn ghost back" id="stickyBack">رجوع</button>':'')+
+    '<button type="button" class="btn" id="stickyPrimary" '+(p.disabled?'disabled':'')+'>'+p.label+'</button>';
+  const back=document.getElementById('stickyBack');
+  if(back)back.addEventListener('click',()=>goTo(state.step-1));
+  document.getElementById('stickyPrimary').addEventListener('click',p.fn);
+}
+function goTo(step){
+  state.step=Math.min(4,Math.max(1,step));
+  render();
+  document.querySelector('.app').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function whatsappDemo(){
+  const d=state.doctor?DOCTORS[state.doctor]:null;
+  showToast(d?'معاينة تصميم: في النسخة الحية تفتح محادثة سارة برسالة جاهزة عن '+(opLabel()||'العملية')+' عند '+d.name+' في '+d.city+' بسعر '+priceText(state.doctor)+'.':'معاينة تصميم: في النسخة الحية تفتح محادثة سارة مباشرة.');
+}
+function bindCommon(){
+  stage.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>goTo(Number(b.dataset.go))));
+  stage.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>handleAction(b.dataset.action,b.dataset.doctor)));
+}
+function handleAction(action,key){
+  const doctorKey=key||state.doctor;
+  if(action==='results'&&doctorKey){
+    const d=DOCTORS[doctorKey];
+    openModal('نتائج '+d.name,d.city+' — '+(opLabel()||'عملية تجميل الأنف')+' — '+priceText(doctorKey),baHtml(doctorKey));
+  }
+  if(action==='calculate'){
+    if(!doctorKey){showToast('اختر الطبيب أولاً حتى أحسب السعر الكامل باسمه.');goTo(3);return}
+    openModal('احسب السعر الكامل','كل ما يشمله السعر المعلن وما يبقى خارجه',priceTableHtml(doctorKey)+includesHtml());
+  }
+  if(action==='travel')openModal('خطة السفر والتعافي','سبعة أيام، والعودة في اليوم السابع',travelHtml());
+  if(action==='change-city')goTo(2);
+  if(action==='compare'){
+    if(doctorKey&&!state.compare.includes(doctorKey))state.compare.push(doctorKey);
+    if(state.compare.length===1){
+      const other=state.compare[0]==='ramezani'?'khadivi':'ramezani';
+      state.compare.push(other);
+    }
+    state.compare=state.compare.slice(0,2);state.showCompare=true;state.step=3;render();
+    setTimeout(()=>document.getElementById('compareBox')?.scrollIntoView({behavior:'smooth',block:'start'}),60);
+  }
+  if(action==='add-compare'&&doctorKey){
+    if(state.compare.includes(doctorKey))state.compare=state.compare.filter(k=>k!==doctorKey);
+    else{state.compare.push(doctorKey);if(state.compare.length>2)state.compare.shift()}
+    state.showCompare=state.compare.length>0;render();
+  }
+  if(action==='select'&&doctorKey){state.doctor=doctorKey;state.saved=false;render()}
+  if(action==='save'){
+    try{localStorage.setItem('irangamal-decision-plan',JSON.stringify({operation:state.operation,city:state.city,doctor:state.doctor,savedAt:new Date().toISOString()}))}catch(e){}
+    state.saved=true;render();showToast('تم حفظ خطة القرار في هذه المعاينة على جهازك.');
+  }
+  if(action==='whatsapp')whatsappDemo();
+  if(action==='primary')primaryAction().fn();
+}
+
+function step1Html(){
+  return '<h2>ما نوع العملية التي تفكر فيها؟</h2><p class="lead">اختيارك يغيّر السعر والأطباء المعروضين في الخطوات التالية. تستطيع تعديله في أي وقت من الأعلى.</p>'+
+  '<div class="options">'+
+  '<button type="button" class="option '+(state.operation==='primary'?'selected':'')+'" data-operation="primary"><div class="k">المرة الأولى</div><div class="name">عملية تجميل أنف أولى</div><div class="desc">الباقة الشاملة بسعر معلن 2000$ عند أطباء هذه الصفحة.</div><div class="go">اختر وتابع إلى المدينة</div></button>'+
+  '<button type="button" class="option '+(state.operation==='revision'?'selected':'')+'" data-operation="revision"><div class="k">بعد عملية سابقة</div><div class="name">عملية ترميمية</div><div class="desc">رمضاني 2500$ وخديوي 2400$ مع الباقة الذهبية، وكلاهما في مشهد.</div><div class="go">اختر وتابع إلى المدينة</div></button>'+
+  '</div>';
+}
+function step2Html(){
+  return '<h2>في أي مدينة تفضّل إجراء العملية؟</h2><p class="lead">نعرض فقط أطباء المدينة التي تختارها، بسعر كل طبيب المعلن واسمه ومدينته معاً.</p>'+
+  '<div class="options">'+
+  '<button type="button" class="option '+(state.city==='مشهد'?'selected':'')+'" data-city="مشهد"><div class="k">طبيبان للمقارنة</div><div class="name">مشهد</div><div class="desc">الدكتور مهدي رمضاني والدكتور إحسان خديوي، مع نتائج حقيقية قبل وبعد لكل منهما.</div><div class="go">اختر وتابع إلى الطبيب</div></button>'+
+  '<button type="button" class="option '+(state.city==='طهران'?'selected':'')+'" data-city="طهران"><div class="k">طبيب معلن</div><div class="name">طهران</div><div class="desc">الدكتور علي أكبر بيروي حسيني، وسعر العملية الأولى عنده 2000$ مع الباقة.</div><div class="go">اختر وتابع إلى الطبيب</div></button>'+
+  '</div><div class="action-row"><button type="button" class="btn ghost" data-go="1">رجوع وتغيير نوع العملية</button></div>';
+}
+function doctorCardHtml(key){
+  const d=DOCTORS[key],selected=state.doctor===key,inCompare=state.compare.includes(key);
+  const face=d.face?'<img src="'+d.face+'" alt="'+d.name+'">':'<img src="data:image/jpeg;base64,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" alt="سارة">';
+  return '<article class="doctor '+(selected?'selected':'')+'">'+
+  '<button type="button" class="doctor-main" data-action="select" data-doctor="'+key+'" aria-pressed="'+selected+'"><span class="doctor-top">'+face+
+  '<span><span class="name">'+d.name+'</span><br><span class="meta">'+d.city+' — '+(opLabel()||'عملية تجميل الأنف')+(state.operation==='revision'&&d.revision?'<br>الترميمية '+money(d.revision)+d.revisionNote:'')+'</span></span>'+
+  '<span class="price-line"><b>'+priceText(key)+'</b><span>مع الباقة</span></span></span></button>'+
+  '<div class="selected-mark">هذا الطبيب مختار في خطتك الآن. السعر والنتائج والخطوة التالية تحدثت باسمه.</div>'+
+  '<div class="doctor-actions">'+
+  '<button type="button" class="btn secondary small" data-action="results" data-doctor="'+key+'">شاهد النتائج</button>'+
+  '<button type="button" class="btn ghost small" data-action="add-compare" data-doctor="'+key+'">'+(inCompare?'أزل من المقارنة':'أضف طبيباً للمقارنة')+'</button>'+
+  '<button type="button" class="btn small" data-action="select" data-doctor="'+key+'">'+(selected?'الطبيب مختار':'اختر هذا الطبيب')+'</button>'+
+  '<button type="button" class="btn ghost small" data-action="calculate" data-doctor="'+key+'">احسب السعر الكامل</button>'+
+  '</div></article>';
+}
+function compareHtml(){
+  if(!state.showCompare||state.compare.length===0)return '';
+  const cards=state.compare.map(key=>{
+    const d=DOCTORS[key];
+    return '<article class="compare-card '+(state.doctor===key?'selected':'')+'"><div class="compare-head">'+(d.face?'<img src="'+d.face+'" alt="'+d.name+'">':'')+
+    '<div><div class="name">'+d.name+'</div><div class="meta">'+d.city+'</div></div></div>'+
+    '<table class="price-table"><tbody><tr><th>العملية الأولى</th><td>'+money(d.primary)+' مع الباقة</td></tr>'+
+    '<tr><th>الترميمية</th><td>'+(d.revision?money(d.revision)+d.revisionNote:'تؤكد قبل القرار')+'</td></tr>'+
+    '<tr><th>سعر اختيارك الحالي</th><td><b>'+priceText(key)+'</b></td></tr></tbody></table>'+baHtml(key)+
+    '<div class="action-row"><button type="button" class="btn small" data-action="select" data-doctor="'+key+'">اختر '+d.short+'</button>'+
+    '<button type="button" class="btn ghost small" data-action="results" data-doctor="'+key+'">شاهد النتائج أكبر</button></div></article>';
+  }).join('');
+  const diff=state.compare.length===2?compareDiffText():'اختر طبيباً ثانياً لتظهر المقارنة الكاملة.';
+  return '<section class="compare-box" id="compareBox"><h3>قارن بين طبيبين</h3><p class="lead">'+diff+' الترتيب هنا ليس تصنيفاً للأفضلية.</p><div class="compare-grid">'+cards+'</div></section>';
+}
+function compareDiffText(){
+  const [a,b]=state.compare.map(k=>DOCTORS[k]);
+  if(state.operation==='revision'&&a.revision&&b.revision){
+    const diff=Math.abs(a.revision-b.revision);
+    return 'فرق سعر الترميمية بينهما '+money(diff)+'.';
+  }
+  return 'سعر العملية الأولى واحد عند الطبيبين: 2000$ مع الباقة، والفرق الذي تراه هنا هو النتيجة والطبيب نفسه.';
+}
+function step3Html(){
+  const keys=Object.keys(DOCTORS).filter(k=>DOCTORS[k].city===state.city);
+  return '<h2>اختر الطبيب في '+esc(state.city||'')+'</h2><p class="lead">المس بطاقة الطبيب لاختياره، أو شاهد نتائجه، أو أضفه للمقارنة قبل أن تقرر. اختيارك يحدّث السعر وخطة القرار فوراً.</p>'+
+  '<div class="doctors">'+keys.map(doctorCardHtml).join('')+'</div>'+compareHtml()+
+  '<div class="action-row">'+
+  '<button type="button" class="btn secondary" data-action="compare" '+(state.doctor?'data-doctor="'+state.doctor+'"':'')+'>قارن بين طبيبين</button>'+
+  '<button type="button" class="btn ghost" data-action="calculate">احسب السعر الكامل</button>'+
+  '<button type="button" class="btn ghost" data-action="travel">اعرض خطة السفر</button>'+
+  '<button type="button" class="btn ghost" data-action="change-city">غيّر المدينة</button>'+
+  '</div>';
+}
+function step4Html(){
+  const d=DOCTORS[state.doctor];
+  if(!d)return '<h2>خطة قرارك</h2><p class="lead">اختر الطبيب أولاً حتى تكتمل الخطة.</p><div class="action-row"><button type="button" class="btn" data-go="3">اختر الطبيب</button></div>';
+  return '<div class="plan"><h2>خطة قرارك في صفحة واحدة</h2><p class="lead">هذه خلاصة اختياراتك. عدّل أي خطوة من الأعلى وستتحدث الخطة فوراً.</p>'+
+  '<div class="plan-grid"><section class="plan-card"><div class="plan-doctor">'+(d.face?'<img src="'+d.face+'" alt="'+d.name+'">':'')+
+  '<div><div class="name">'+d.name+'</div><div class="meta">'+d.city+' — '+esc(opLabel()||'عملية تجميل الأنف')+'</div></div></div>'+
+  priceTableHtml(state.doctor)+includesHtml()+'</section>'+
+  '<section class="plan-card"><h3>أيام السفر والتعافي</h3>'+travelHtml()+'</section></div>'+
+  (d.before?'<h3 style="margin-top:24px">نتيجة حقيقية عند '+d.name+'</h3>'+baHtml(state.doctor):'')+
+  '<div class="action-row">'+
+  '<button type="button" class="btn secondary" data-action="save">'+(state.saved?'تم حفظ الخطة':'احفظ الخطة')+'</button>'+
+  '<button type="button" class="btn ghost" data-action="calculate">احسب السعر الكامل</button>'+
+  '<button type="button" class="btn ghost" data-action="travel">اعرض خطة السفر</button>'+
+  '<button type="button" class="btn ghost" data-go="3">غيّر الطبيب</button>'+
+  '<button type="button" class="btn ghost" data-action="change-city">غيّر المدينة</button>'+
+  '</div>'+
+  '<div class="next"><img src="data:image/jpeg;base64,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" alt="سارة"><div class="txt"><b>الخطوة التالية مع سارة</b>رسالتك الجاهزة تحمل '+(opLabel()||'العملية')+' عند '+d.name+' في '+d.city+' بسعر '+priceText(state.doctor)+'، دون أي التزام.</div>'+
+  '<button type="button" class="wa" data-action="whatsapp">تحدث مع سارة في واتساب</button></div></div>';
+}
+function render(){
+  renderChrome();
+  stage.innerHTML=state.step===1?step1Html():state.step===2?step2Html():state.step===3?step3Html():step4Html();
+  stage.querySelectorAll('[data-operation]').forEach(b=>b.addEventListener('click',()=>{
+    state.operation=b.dataset.operation;state.saved=false;
+    if(state.operation==='revision'&&state.city==='طهران'){state.city=null;state.doctor=null}
+    goTo(2);
+  }));
+  stage.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',()=>{
+    if(state.city!==b.dataset.city){state.city=b.dataset.city;state.doctor=null;state.compare=[];state.showCompare=false;state.saved=false}
+    goTo(3);
+  }));
+  bindCommon();
+  renderSticky();
+}
+
 document.getElementById('askForm').addEventListener('submit',e=>{
   e.preventDefault();
-  render(answerQuestion(document.getElementById('askInput').value),null);
+  const raw=document.getElementById('askInput').value;
+  const d=detect(raw),result=answerQuestion(raw);
+  if(d.revision)state.operation='revision';
+  else if(d.primary)state.operation='primary';
+  if(d.city)state.city=d.city;
+  if(d.doctorKey){state.doctor=d.doctorKey;state.city=DOCTORS[d.doctorKey].city}
+  if(result.cats.includes('price')||result.cats.includes('doctor'))state.step=state.doctor?4:3;
+  if(result.cats.includes('travel')&&!state.doctor)state.step=state.city?3:2;
+  const box=document.getElementById('freeAnswer');
+  box.innerHTML=result.html+'<div class="action-row"><button type="button" class="btn secondary" id="continueFlow">تابع بناء خطة القرار</button>'+
+    (state.doctor?'<button type="button" class="btn ghost" id="askResults">شاهد النتائج</button><button type="button" class="btn ghost" id="askCalculate">احسب السعر الكامل</button>':'')+
+    '<button type="button" class="btn ghost" id="askTravel">اعرض خطة السفر</button></div>';
+  box.classList.add('show');
+  box.querySelectorAll('.wa').forEach(b=>b.addEventListener('click',whatsappDemo));
+  document.getElementById('continueFlow').addEventListener('click',()=>goTo(state.step));
+  document.getElementById('askTravel').addEventListener('click',()=>handleAction('travel'));
+  const ar=document.getElementById('askResults');if(ar)ar.addEventListener('click',()=>handleAction('results',state.doctor));
+  const ac=document.getElementById('askCalculate');if(ac)ac.addEventListener('click',()=>handleAction('calculate',state.doctor));
+  render();
+  box.scrollIntoView({behavior:'smooth',block:'start'});
 });
 
-// للقطات المعاينة: ?state=price|compare|travel|ready|ask&q=...
+// للقطات المعاينة: ?state=step1|doctor|compare|plan|ask&q=...
 const params=new URLSearchParams(location.search);
-const state=params.get('state');
-if(state){
+const shotState=params.get('state');
+if(shotState){
   document.body.classList.add('shot');
-  let result=null,active=null;
-  if(state==='ask')result=answerQuestion(params.get('q')||'');
-  else if(state!=='ready'){result=panelAnswer(state);active=state}
-  if(result){
-    document.querySelectorAll('.path').forEach(b=>b.classList.toggle('active',b.dataset.panel===active));
-    panel.innerHTML=result.html;panel.classList.add('show');
+  if(shotState==='doctor'||shotState==='compare'||shotState==='plan'){
+    state.operation='primary';state.city='مشهد';state.doctor='ramezani';
+    state.step=shotState==='plan'?4:3;
+    if(shotState==='compare'){state.compare=['ramezani','khadivi'];state.showCompare=true}
+  }
+  if(shotState==='ask'){
+    state.operation='revision';state.city='مشهد';state.doctor='khadivi';state.step=4;
+    const box=document.getElementById('freeAnswer');
+    box.innerHTML=answerQuestion(params.get('q')||'كم سعر الترميمية عند خديوي ومتى أسبح ومتى أعود للرياضة؟').html;
+    box.classList.add('show');
   }
 }
+render();
 </script>
 </body>
 </html>
