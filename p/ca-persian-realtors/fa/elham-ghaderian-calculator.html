@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محاسبه‌گر هزینه واقعی ماهانه خانه با الهام قادریان در تورنتو و حومه | FarsiNest</title><meta name="description" content="قسط وام، مالیات ملک، بیمه خانه، شارژ کاندو و گرمایش را کنار هم حساب کنید و جمع هزینه واقعی ماهانه خانه و نسبت آن به درآمد را ببینید.">
+<link rel="canonical" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/fa/elham-ghaderian-calculator.html"><link rel="alternate" hreflang="en" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/fa/elham-ghaderian-calculator.html">
+<meta property="og:title" content="محاسبه‌گر هزینه واقعی ماهانه خانه در کانادا | FarsiNest"><meta property="og:description" content="قسط وام، مالیات ملک، بیمه خانه، شارژ کاندو و گرمایش را کنار هم حساب کنید و جمع هزینه واقعی ماهانه خانه و نسبت آن به درآمد را ببینید."><meta property="og:type" content="website"><meta property="og:url" content="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/fa/elham-ghaderian-calculator.html">
+<meta name="theme-color" content="#2C2868">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml"><link rel="manifest" href="../assets/brand/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F7F6FC;color:#1E1B3A;font-family:Vazirmatn,Inter,system-ui,sans-serif;line-height:1.9}
+a{color:#2C2868}nav.main{position:relative;display:flex;align-items:center;min-height:68px;padding:10px 22px;background:#fff;border-bottom:1px solid #E6E2F4}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;max-width:44%}nav .links a{text-decoration:none;font-weight:600;font-size:15px}
+nav .brand{position:absolute;left:50%;transform:translateX(-50%)}nav .brand img{height:42px;display:block}
+nav .lang{margin-inline-start:auto;border:1.5px solid #C9C3E6;border-radius:999px;padding:6px 18px;text-decoration:none;font-weight:700;background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:44px 20px 70px}.eyebrow{color:#57509E;font-weight:700;font-size:14px}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.55;margin:6px 0 10px;color:#2C2868;font-weight:800}
+.lead{max-width:780px;color:#45406E;font-size:17px;margin:0 0 28px}
+.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+.card{background:#fff;border:1px solid #E6E2F4;border-radius:24px;padding:28px;box-shadow:0 14px 40px rgba(44,40,104,.06)}
+.card h2{margin:0 0 6px;color:#2C2868;font-size:22px;line-height:1.6}.sub{color:#5A558F;font-size:14px;margin:0 0 18px}
+.field{margin:0 0 16px}label{display:block;font-weight:700;color:#2C2868;margin-bottom:2px}
+.hint{display:block;color:#6B66A0;font-size:13px;line-height:1.8;margin-bottom:6px}
+input{width:100%;border:1.5px solid #C9C3E6;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;background:#FBFAFF;color:#1E1B3A;min-height:50px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #8F86C9;outline-offset:2px}
+input[aria-invalid=true]{border-color:#B3261E;background:#FFF7F6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{flex:1;min-width:0;white-space:nowrap;border:1.5px solid #C9C3E6;background:#fff;color:#2C2868;border-radius:999px;padding:10px 6px;font:inherit;font-weight:700;cursor:pointer;min-height:48px}
+.seg button[aria-pressed=true]{background:#2C2868;color:#fff;border-color:#2C2868}
+.total{background:#2C2868;color:#fff;border-radius:20px;padding:22px;text-align:center;margin-bottom:18px}
+.total .cap{color:#CFC9EC;font-size:14px}.total .num{font-size:clamp(34px,5vw,46px);font-weight:800;line-height:1.4}
+.bar{display:flex;height:20px;border-radius:999px;overflow:hidden;background:#ECEAF6;margin:8px 0 16px}
+.bar i{display:block;height:100%;transition:width .35s ease}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #EEEAF8}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}.rows .nm{flex:1}.rows .vl{font-weight:800;color:#2C2868;white-space:nowrap}.rows .sh{color:#6B66A0;font-size:13px;min-width:52px;text-align:end}
+.note{background:#ECEAF6;border-radius:16px;padding:14px 16px;font-size:14.5px;margin-top:16px}
+.warn{background:#FFF4E5;border:1px solid #F0D9AE;color:#6B4A00}
+.ok{background:#EAF4EC;border:1px solid #BFDCC6;color:#1E5631}
+.bad{background:#FDECEA;border:1px solid #F3C2BE;color:#7A1F1A}
+.src{font-size:13.5px;color:#5A558F;margin-top:18px}.src a{font-weight:600}
+.guides{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.guides a{border:1.5px solid #C9C3E6;background:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700}
+footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}footer img{height:74px}footer a{color:#fff}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav .links{display:none}nav{min-height:62px}}
+@media(max-width:560px){.two{grid-template-columns:1fr}.card{padding:20px}.wrap{padding:30px 14px 56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<nav class="main"><div class="links"><a href="../index.html">خانه</a><a href="../index.html#directory">مشاوران</a><a href="../index.html#guides">راهنما</a><a href="elham-ghaderian-calculator.html">محاسبه‌گر</a><a href="../about.html">درباره</a></div><a class="brand" href="../index.html" aria-label="FarsiNest"><img src="../assets/brand/svg/lockup-horizontal.svg" alt="FarsiNest"></a><a class="lang" lang="en" href="../en/elham-ghaderian-calculator.html">English</a></nav>
+<main class="wrap"><style>
+.fn-adv{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #ECEAF6;border-radius:20px;padding:16px 18px;margin:0 0 22px;flex-wrap:wrap}
+.fn-adv img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:top center;flex:none}
+.fn-adv .who{flex:1 1 220px;min-width:200px}
+.fn-adv .who b{color:#2C2868;font-size:1.15rem}
+.fn-adv .who span{display:block;color:#57509E;font-size:.95rem}
+.fn-adv .cta{display:flex;gap:10px;flex-wrap:wrap}
+.fn-adv .cta a{background:#2C2868;color:#fff;text-decoration:none;border-radius:999px;padding:10px 20px;font-weight:700}
+.fn-adv .cta a.alt{background:#ECEAF6;color:#2C2868}
+@media(max-width:560px){.fn-adv{justify-content:center;text-align:center}.fn-adv .who{flex-basis:100%}.fn-adv .cta{justify-content:center}}
+</style><section class="fn-adv" data-advisor="elham-ghaderian"><img src="../assets/portraits/elham-ghaderian.svg" alt="الهام قادریان"><div class="who"><b>الهام قادریان</b><span>مشاور املاک در تورنتو و حومه</span><span>این محاسبه‌گر را الهام قادریان برای مشتریانش به اشتراک گذاشته است. عددهای خانه‌تان را وارد کنید و هزینه واقعی ماهانه را ببینید.</span></div><div class="cta"><a href="tel:+14167107104">تماس با مشاور</a><a class="alt" href="advisors/elham-ghaderian.html">پروفایل مشاور</a></div></section>
+<p class="eyebrow">محاسبه‌گر FarsiNest</p><h1>هزینه واقعی ماهانه خانه چقدر است؟</h1><p class="lead">فقط قسط وام کافی نیست. مالیات ملک، بیمه خانه، شارژ کاندو و گرمایش هم هر ماه کنار قسط می‌نشینند؛ این محاسبه‌گر همه را با هم جمع می‌کند تا بار واقعی ماهانه خانه روشن شود.</p>
+<div class="layout">
+<section class="card" aria-label="عددهای خانه شما"><h2>عددهای خانه شما</h2><p class="sub">هر عدد را تغییر دهید؛ نتیجه همان لحظه با کد حساب می‌شود.</p>
+<div class="field"><label for="price">قیمت خانه (دلار کانادا)</label><span class="hint" id="price-hint">قیمت خرید خانه؛ مثلاً ۸۰۰ هزار دلار.</span><input id="price" name="price" type="number" inputmode="decimal" min="0" step="1000" value="800000" aria-describedby="price-hint"></div><div class="field"><label for="down">پیش‌پرداخت (دلار کانادا)</label><span class="hint" id="down-hint">پولی که روز خرید از جیب می‌دهید؛ حداقل قانونی پایین نتیجه نشان داده می‌شود.</span><input id="down" name="down" type="number" inputmode="decimal" min="0" step="1000" value="160000" aria-describedby="down-hint"></div><div class="field"><label for="rate">نرخ بهره سالانه (درصد)</label><span class="hint" id="rate-hint">نرخ وام شما؛ اگر نمی‌دانید، یک نرخ نمونه بگذارید و با مشاور وام دقیقش کنید.</span><input id="rate" name="rate" type="number" inputmode="decimal" min="0" step="0.01" value="4.5" aria-describedby="rate-hint"></div>
+<div class="field"><label id="seg-label">مدت اقساط (آمورتیزیشن)</label><span class="hint">کل مدت بازپرداخت وام، نه مدت قرارداد نرخ. مدت طولانی‌تر قسط را کمتر و مجموع بهره را بیشتر می‌کند؛ ۳۰ سال برای همه وام‌های بیمه‌شده در دسترس نیست.</span><div class="seg" role="group" aria-labelledby="seg-label"><button type="button" data-years="15" aria-pressed="false">15 سال</button><button type="button" data-years="20" aria-pressed="false">20 سال</button><button type="button" data-years="25" aria-pressed="true">25 سال</button><button type="button" data-years="30" aria-pressed="false">30 سال</button></div></div>
+<div class="two"><div class="field"><label for="tax">مالیات سالانه ملک (دلار کانادا)</label><span class="hint" id="tax-hint">مالیات شهرداری یک سال کامل؛ در آگهی خانه معمولاً نوشته شده است.</span><input id="tax" name="tax" type="number" inputmode="decimal" min="0" step="1000" value="4800" aria-describedby="tax-hint"></div><div class="field"><label for="ins">بیمه سالانه خانه (دلار کانادا)</label><span class="hint" id="ins-hint">حق بیمه خانه برای یک سال؛ جدا از بیمه وام مسکن است.</span><input id="ins" name="ins" type="number" inputmode="decimal" min="0" step="1000" value="1800" aria-describedby="ins-hint"></div></div>
+<div class="two"><div class="field"><label for="condo">شارژ ماهانه کاندو (دلار کانادا)</label><span class="hint" id="condo-hint">اگر خانه کاندو نیست، صفر بگذارید.</span><input id="condo" name="condo" type="number" inputmode="decimal" min="0" step="1000" value="0" aria-describedby="condo-hint"></div><div class="field"><label for="heat">هزینه ماهانه گرمایش (دلار کانادا)</label><span class="hint" id="heat-hint">میانگین ماهانه گرمایش خانه؛ در نسبت هزینه مسکن حساب می‌شود.</span><input id="heat" name="heat" type="number" inputmode="decimal" min="0" step="1000" value="150" aria-describedby="heat-hint"></div></div>
+<div class="field"><label for="income">درآمد ماهانه خانوار، اختیاری (دلار کانادا)</label><span class="hint" id="income-hint">درآمد پیش از مالیات؛ فقط برای تست فشار بدهی است و جایی ذخیره نمی‌شود.</span><input id="income" name="income" type="number" inputmode="decimal" min="0" step="1000" value="" aria-describedby="income-hint"></div>
+<p class="note bad" id="err" role="alert" hidden></p>
+</section>
+<section class="card" aria-label="جمع هزینه ماهانه خانه" aria-live="polite"><h2>جمع هزینه ماهانه خانه</h2><p class="sub">سهم هر بخش از جمع ماهانه در نوار و فهرست زیر دیده می‌شود.</p>
+<div class="total"><div class="cap">جمع همه هزینه‌های ماهانه</div><div class="num" id="total">—</div></div>
+<div class="bar" aria-hidden="true"><i id="b-mortgage" style="background:#2C2868;width:0%"></i><i id="b-tax" style="background:#57509E;width:0%"></i><i id="b-insurance" style="background:#8F86C9;width:0%"></i><i id="b-condo" style="background:#B9B2E0;width:0%"></i><i id="b-heat" style="background:#D8D3F2;width:0%"></i></div>
+<ul class="rows"><li><span class="dot" style="background:#2C2868"></span><span class="nm">قسط ماهانه وام</span><span class="vl" id="v-mortgage">—</span><span class="sh" id="s-mortgage">—</span></li><li><span class="dot" style="background:#57509E"></span><span class="nm">مالیات ملک، ماهانه</span><span class="vl" id="v-tax">—</span><span class="sh" id="s-tax">—</span></li><li><span class="dot" style="background:#8F86C9"></span><span class="nm">بیمه خانه، ماهانه</span><span class="vl" id="v-insurance">—</span><span class="sh" id="s-insurance">—</span></li><li><span class="dot" style="background:#B9B2E0"></span><span class="nm">شارژ کاندو</span><span class="vl" id="v-condo">—</span><span class="sh" id="s-condo">—</span></li><li><span class="dot" style="background:#D8D3F2"></span><span class="nm">گرمایش</span><span class="vl" id="v-heat">—</span><span class="sh" id="s-heat">—</span></li>
+<li><span class="nm">مبلغ وام</span><span class="vl" id="loan">—</span><span class="sh"></span></li></ul>
+<p class="note" id="mindown"></p><p class="note" id="gds" hidden></p>
+<p class="src">منبع و تاریخ بررسی: قاعده حداقل پیش‌پرداخت از <a href="https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html?p=7915" target="_blank" rel="noopener">دولت کانادا</a> و نسبت هزینه مسکن از <a href="https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/debt-service-calculator" target="_blank" rel="noopener">CMHC</a>؛ بررسی‌شده در دسامبر ۲۰۲۶. این حساب برآورد آموزشی است، با فرض ترکیب نیم‌ساله بهره در وام ثابت کانادایی؛ نرخ واقعی، بیمه وام و تأیید وام فقط با بررسی کامل پرونده مشخص می‌شود.</p><div class="guides"><a href="../guide-preapproval-fhsa.html">راهنمای پیش‌تأیید وام و FHSA</a><a href="../guide-closing-costs.html">راهنمای هزینه تحویل کلید</a><a href="../index.html#ai">از دستیار FarsiNest بپرسید</a></div>
+</section></div></main>
+<footer><img src="../assets/brand/svg/lockup-stacked-dark.svg" alt="FarsiNest">
+<p>آشیانه فارسی شما در کانادا · <a href="https://wa.me/mobomas" target="_blank" rel="noopener">طراحی از @mobomas</a></p></footer>
+<script>
+window.FNCalc={
+ minDown:function(price){return price<=500000?price*0.05:25000+(price-500000)*0.10},
+ monthly:function(loan,ratePct,years){var n=years*12;if(loan<=0)return 0;var r=Math.pow(1+ratePct/100/2,2/12)-1;return r>0?loan*r/(1-Math.pow(1+r,-n)):loan/n},
+ compute:function(v){var loan=Math.max(0,v.price-v.down);var m=this.monthly(loan,v.rate,v.years);
+  var tax=v.taxYear/12,ins=v.insYear/12,condo=v.condo,heat=v.heat;var total=m+tax+ins+condo+heat;
+  var gdsCost=m+tax+heat+condo/2;
+  return{loan:loan,mortgage:m,tax:tax,insurance:ins,condo:condo,heat:heat,total:total,
+   minDown:this.minDown(v.price),gdsCost:gdsCost,
+   gds:v.income>0?gdsCost/v.income*100:null,burden:v.income>0?total/v.income*100:null}}
+};
+(function(){
+ var lang=document.documentElement.lang==='en'?'en':'fa';
+ var T={fa:{cur:' دلار کانادا',pct:'٪',below:'پیش‌پرداخت شما از حداقل قانونی این قیمت کمتر است؛ حداقل لازم: ',minok:'حداقل پیش‌پرداخت قانونی برای این قیمت: ',ins20:'پیش‌پرداخت کمتر از ۲۰٪ معمولاً بیمه وام مسکن می‌خواهد و حق بیمه در این حساب نیست.',cap:'برای قیمت ۱٫۵ میلیون دلار و بالاتر، بیمه وام مسکن در دسترس نیست و وام‌دهنده معمولاً دست‌کم ۲۰٪ پیش‌پرداخت می‌خواهد؛ عدد حداقل بالا فقط فرمول پایه است.',
+  gdsA:'نسبت هزینه مسکن به درآمد (به روش GDS): ',gdsB:'٪ از درآمد ماهانه شما. در این نسبت، قسط و مالیات و گرمایش و نصف شارژ کاندو حساب شده و بیمه خانه حساب نشده است. راهنمای عمومی CMHC حداکثر ۳۲٪ است و سقف بیمه وام ۳۹٪؛ این عدد تأیید وام نیست.',
+  burden:'جمع همه هزینه‌های ماهانه خانه ',burdenB:'٪ درآمد شماست.',
+  lvlOk:'در محدوده راهنمای عمومی است؛ با این حال تأیید وام به درآمد، بدهی‌های دیگر و نرخ آزمون وام‌دهنده بستگی دارد.',
+  lvlWarn:'از راهنمای عمومی ۳۲٪ بالاتر است؛ فشار ماهانه را جدی بگیرید و پیش از تصمیم با مشاور وام صحبت کنید.',
+  lvlBad:'از سقف ۳۹٪ بیمه وام هم بالاتر است؛ این ترکیب برای بیشتر وام‌دهنده‌ها سنگین است و تأیید وام از این حساب به دست نمی‌آید.',
+  err:'عددها را درست وارد کنید: قیمت خانه و نرخ و مدت باید معتبر باشند و پیش‌پرداخت کمتر از قیمت خانه باشد.'},
+ en:{cur:' CAD',pct:'%',below:'Your down payment is below the legal minimum for this price; minimum required: ',minok:'Legal minimum down payment for this price: ',ins20:'A down payment under 20% usually requires mortgage loan insurance; the premium is not included here.',cap:'At $1.5 million and above, mortgage loan insurance is not available and lenders usually require at least 20% down; the minimum above is only the base formula.',
+  gdsA:'Housing-cost-to-income ratio (GDS method): ',gdsB:'% of your monthly income. It counts the mortgage payment, property tax, heating and half of condo fees; home insurance is excluded. CMHC general guidance is 32% and the insured-mortgage cap is 39%; this is not a mortgage approval.',
+  burden:'All monthly home costs together are ',burdenB:'% of your income.',
+  lvlOk:'Within general guidance; approval still depends on income, other debts and the lender qualifying rate.',
+  lvlWarn:'Above the 32% general guidance; take the monthly pressure seriously and speak with a mortgage advisor before deciding.',
+  lvlBad:'Above even the 39% insured-mortgage cap; this combination is heavy for most lenders and no approval follows from this calculation.',
+  err:'Enter valid numbers: price, rate and amortization must be valid and the down payment must be less than the price.'}}[lang];
+ var fmt=function(x){return Math.round(x).toLocaleString(lang==='fa'?'fa-IR':'en-CA')};
+ var pct=function(x){return (Math.round(x*10)/10).toLocaleString(lang==='fa'?'fa-IR':'en-CA')};
+ var years=25;
+ var seg=document.querySelectorAll('.seg button');
+ seg.forEach(function(b){b.addEventListener('click',function(){years=+b.dataset.years;seg.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});run()})});
+ function val(id){var el=document.getElementById(id);return{el:el,n:el.value===''?NaN:Number(el.value)}}
+ function run(){
+  var price=val('price'),down=val('down'),rate=val('rate'),tax=val('tax'),ins=val('ins'),condo=val('condo'),heat=val('heat'),income=val('income');
+  var bad=false;
+  [[price,10000,50000000],[down,0,49999999],[rate,0,20],[tax,0,1000000],[ins,0,1000000],[condo,0,100000],[heat,0,100000]].forEach(function(f){
+   var b=!isFinite(f[0].n)||f[0].n<f[1]||f[0].n>f[2];f[0].el.setAttribute('aria-invalid',b?'true':'false');if(b)bad=true});
+  if(isFinite(price.n)&&isFinite(down.n)&&down.n>=price.n){down.el.setAttribute('aria-invalid','true');bad=true}
+  var err=document.getElementById('err');
+  if(bad){err.hidden=false;err.textContent=T.err;return} err.hidden=true;
+  var r=window.FNCalc.compute({price:price.n,down:down.n,rate:rate.n,years:years,taxYear:tax.n,insYear:ins.n,condo:condo.n,heat:heat.n,income:isFinite(income.n)?income.n:0});
+  document.getElementById('total').textContent=fmt(r.total)+T.cur;
+  var parts=[['mortgage',r.mortgage],['tax',r.tax],['insurance',r.insurance],['condo',r.condo],['heat',r.heat]];
+  parts.forEach(function(p){var share=r.total>0?p[1]/r.total*100:0;
+   document.getElementById('v-'+p[0]).textContent=fmt(p[1])+T.cur;
+   document.getElementById('s-'+p[0]).textContent=pct(share)+T.pct;
+   document.getElementById('b-'+p[0]).style.width=share+'%'});
+  document.getElementById('loan').textContent=fmt(r.loan)+T.cur;
+  var md=document.getElementById('mindown');
+  md.className='note '+(down.n<r.minDown?'warn':'ok');
+  md.textContent=(down.n<r.minDown?T.below:T.minok)+fmt(r.minDown)+T.cur+'. '+(down.n<price.n*0.2?T.ins20:'')+(price.n>=1500000?' '+T.cap:'');
+  var g=document.getElementById('gds');
+  if(r.gds===null){g.hidden=true}else{g.hidden=false;
+   var lvl=r.gds<=32?T.lvlOk:(r.gds<=39?T.lvlWarn:T.lvlBad);
+   g.className='note '+(r.gds<=32?'ok':(r.gds<=39?'warn':'bad'));
+   g.textContent=T.gdsA+pct(r.gds)+T.gdsB+' '+T.burden+pct(r.burden)+T.burdenB+' '+lvl}
+ }
+ document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',run)});
+ run();
+})();
+</script>
+<script src="../assets/measure.js"></script><script>window.fnEvent&&fnEvent('advisor_calculator_view');</script></body></html>
