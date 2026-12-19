@@ -130,4 +130,62 @@ window.FNCalc={
  run();
 })();
 </script>
-<script src="assets/measure.js"></script></body></html>
+<script src="assets/measure.js"></script>
+<style id="fn-easy-css">
+.fn-easy{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.fn-easy button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid #C9C3E6;background:#fff;color:#2C2868;font:inherit;font-weight:700;cursor:pointer}
+.fn-easy button[aria-pressed=true]{background:#2C2868;color:#fff;border-color:#2C2868}
+.fn-easy input[type=range]{flex:1 1 100%;width:100%;min-height:44px;accent-color:#2C2868;padding:0;border:0;background:transparent}
+.fn-exact{font-size:.85rem;color:#57509E;margin-top:2px}
+</style>
+<script id="fn-easy-js">
+(function(){
+var fa=document.documentElement.lang.indexOf('fa')===0;
+function fmtK(v){return v>=1000000?((v/1000000).toString().replace(/\.0$/,'')+(fa?' میلیون':'M')):Math.round(v/1000)+(fa?' هزار':'k')}
+var CFG={
+ price:{chips:[400000,600000,800000,1000000,1250000,1500000],label:fmtK,min:200000,max:2000000,step:10000},
+ down:{pct:[5,10,15,20,25,35],min:0,max:600000,step:5000},
+ rate:{chips:[3.5,4,4.5,5,5.5],label:function(v){return v+'%'},min:2,max:8,step:0.05},
+ tax:{chips:[2400,3600,4800,7200,9600],label:fmtK,min:0,max:15000,step:100},
+ ins:{chips:[1200,1800,2400,3600],label:fmtK,min:0,max:6000,step:50},
+ condo:{chips:[0,300,500,800],label:function(v){return v===0?(fa?'ندارد':'None'):v},min:0,max:1500,step:25},
+ heat:{chips:[0,100,150,250],label:function(v){return v===0?(fa?'ندارد':'None'):v},min:0,max:500,step:10},
+ income:{chips:[6000,8000,10000,15000],label:fmtK,min:0,max:20000,step:250,clear:true}
+};
+Object.keys(CFG).forEach(function(id){
+ var input=document.getElementById(id); if(!input) return;
+ var c=CFG[id], box=document.createElement('div'); box.className='fn-easy'; box.dataset.field=id;
+ var btns=[];
+ function setVal(v){input.value=v; input.dispatchEvent(new Event('input',{bubbles:true})); sync();}
+ function sync(){
+   var v=parseFloat(input.value);
+   btns.forEach(function(b){
+     var on=false;
+     if(b.dataset.pct){var p=parseFloat(document.getElementById('price').value); on=p>0&&Math.abs(v-p*parseFloat(b.dataset.pct)/100)<1;}
+     else if(b.dataset.clear){on=input.value==='';}
+     else on=Math.abs(v-parseFloat(b.dataset.val))<0.001;
+     b.setAttribute('aria-pressed',on?'true':'false');
+   });
+   if(slider&&!isNaN(v)) slider.value=Math.min(c.max,Math.max(c.min,v));
+ }
+ if(c.pct){c.pct.forEach(function(p){var b=document.createElement('button');b.type='button';b.dataset.pct=p;b.textContent=p+'%';b.setAttribute('aria-pressed','false');
+   b.addEventListener('click',function(){var price=parseFloat(document.getElementById('price').value)||0;setVal(Math.round(price*p/100));});box.appendChild(b);btns.push(b);});}
+ else{c.chips.forEach(function(v){var b=document.createElement('button');b.type='button';b.dataset.val=v;b.textContent=c.label(v);b.setAttribute('aria-pressed','false');
+   b.addEventListener('click',function(){setVal(v);});box.appendChild(b);btns.push(b);});
+  if(c.clear){var b=document.createElement('button');b.type='button';b.dataset.clear='1';b.textContent=fa?'بدون درآمد':'No income';b.setAttribute('aria-pressed','false');
+   b.addEventListener('click',function(){input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));sync();});box.appendChild(b);btns.push(b);}}
+ var slider=document.createElement('input');slider.type='range';slider.min=c.min;slider.max=c.max;slider.step=c.step;
+ slider.setAttribute('aria-label',input.getAttribute('aria-label')||id);
+ slider.addEventListener('input',function(){setVal(slider.value);});
+ box.appendChild(slider);
+ input.parentNode.insertBefore(box,input);
+ var exact=document.createElement('div');exact.className='fn-exact';
+ exact.textContent=fa?'عدد دقیق را هم می‌توانید اینجا تغییر دهید:':'Exact number (editable):';
+ input.parentNode.insertBefore(exact,input);
+ input.addEventListener('input',sync);
+ if(id==='down'){var pr=document.getElementById('price'); if(pr) pr.addEventListener('input',sync);}
+ sync();
+});
+})();
+</script>
+</body></html>
