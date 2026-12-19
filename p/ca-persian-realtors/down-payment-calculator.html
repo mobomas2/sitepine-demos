@@ -62,7 +62,7 @@ footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}foot
 <h1>تغییر پیش‌پرداخت یا نرخ وام چه اثری دارد؟</h1><p class="lead">سناریوهای مختلف را با ورودی‌های خودتان مقایسه کنید.</p>
 <div class="layout">
 <section class="card"><h2>ورودی‌ها</h2>
-<p class="sub">گزینه آماده انتخاب کنید؛ عدد دقیق هم قابل ویرایش است. خالی گذاشتن یعنی نامعلوم، نه صفر.</p>
+<p class="sub">گزینه آماده انتخاب کنید؛ عدد دقیق هم قابل ویرایش است.</p>
 <div class="field"><label for="price">قیمت خرید خانه</label><input id="price" name="price" type="number" inputmode="decimal" step="any" value="800000" data-easy='{"chips": [400000, 600000, 800000, 1000000, 1250000, 1500000], "clear": false, "money": true, "suffix": "", "min": 200000, "max": 2000000, "step": 10000}'></div><div class="field"><label for="downA">پیش‌پرداخت سناریو A (٪)</label><input id="downA" name="downA" type="number" inputmode="decimal" step="any" value="5" data-easy='{"chips": [5, 10, 15, 20, 25, 35], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 60, "step": 1}'></div><div class="field"><label for="rateA">نرخ سناریو A (٪)</label><input id="rateA" name="rateA" type="number" inputmode="decimal" step="any" value="4.5" data-easy='{"chips": [3.5, 4, 4.5, 5, 5.5], "clear": false, "money": false, "suffix": "%", "min": 2, "max": 8, "step": 0.05}'></div><div class="field"><label for="downB">پیش‌پرداخت سناریو B (٪)</label><input id="downB" name="downB" type="number" inputmode="decimal" step="any" value="20" data-easy='{"chips": [5, 10, 15, 20, 25, 35], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 60, "step": 1}'></div><div class="field"><label for="rateB">نرخ سناریو B (٪)</label><input id="rateB" name="rateB" type="number" inputmode="decimal" step="any" value="4.5" data-easy='{"chips": [3.5, 4, 4.5, 5, 5.5], "clear": false, "money": false, "suffix": "%", "min": 2, "max": 8, "step": 0.05}'></div><div class="field"><label for="downC">پیش‌پرداخت سناریو C (٪)</label><input id="downC" name="downC" type="number" inputmode="decimal" step="any" value="20" data-easy='{"chips": [5, 10, 15, 20, 25, 35], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 60, "step": 1}'></div><div class="field"><label for="rateC">نرخ سناریو C (٪)</label><input id="rateC" name="rateC" type="number" inputmode="decimal" step="any" value="5.5" data-easy='{"chips": [3.5, 4, 4.5, 5, 5.5, 6], "clear": false, "money": false, "suffix": "%", "min": 2, "max": 8, "step": 0.05}'></div><div class="field"><label for="years">دوره بازپرداخت (سال)</label><input id="years" name="years" type="number" inputmode="decimal" step="any" value="25" data-easy='{"chips": [15, 20, 25, 30], "clear": false, "money": false, "suffix": "", "min": 5, "max": 35, "step": 1}'></div><div class="field"><label for="term">مدت قرارداد وام (سال)</label><input id="term" name="term" type="number" inputmode="decimal" step="any" value="5" data-easy='{"chips": [1, 2, 3, 5], "clear": false, "money": false, "suffix": "", "min": 1, "max": 10, "step": 1}'></div>
 <p class="note">این نتیجه یک برآورد آموزشی بر اساس اطلاعات و فرض‌های انتخابی شماست؛ تأیید وام، پیشنهاد نرخ، ارزش‌گذاری ملک یا مشاوره مالی و حقوقی شخصی محسوب نمی‌شود. اطلاعات مالی شما در مرورگرتان پردازش می‌شود و ذخیره نمی‌شود.</p></section>
 <section class="card"><h2>خلاصه نتیجه</h2>
@@ -70,21 +70,17 @@ footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}foot
 <ul class="rows" id="rows"></ul>
 <div id="yearly"></div>
 <div class="note" id="status"></div>
-<div class="src"><h3>محدوده اعتبار و منابع</h3>
-<p>قواعد استانی، بیمه وام و تخفیف‌ها تا ثبت منبع رسمی و تاریخ بررسی فعال نمی‌شوند و نامعلوم می‌مانند. تاریخ آخرین بررسی مستقل: نامعلوم.</p>
-<table><tr><th>ID</th><th>منبع</th><th>وضعیت</th></tr><tr><td>SRC-FCAC-01/02</td><td>FCAC – Mortgages / Down payment</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-CMHC-01</td><td>CMHC – mortgage loan insurance</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-FIN-01</td><td>Department of Finance Canada</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-ON-01</td><td>Ontario Land Transfer Tax</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-TOR-01</td><td>City of Toronto MLTT</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-BC-01</td><td>BC Property Transfer Tax</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-QC-01</td><td>LégisQuébec</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-MTL-01</td><td>Ville de Montréal</td><td>نامعلوم؛ وریفای نشده</td></tr><tr><td>SRC-AB-01</td><td>Alberta Land Titles</td><td>نامعلوم؛ وریفای نشده</td></tr></table></div>
 </section></div>
 <section class="card"><h2>گزارش تصمیم</h2>
-<p>این گزارش بر اساس اطلاعاتی تهیه شده که خودتان وارد کرده‌اید. مواردی که مشخص نیستند، جداگانه نمایش داده شده‌اند و به‌عنوان هزینه صفر در نظر گرفته نشده‌اند.</p>
-<p><strong>موارد نامعلوم:</strong> <span id="report-missing">—</span></p>
-<p class="sub">نسخه موتور محاسبه: astra-3.4-2026-12-19 · ترکیب بهره نیم‌ساله وام ثابت کانادایی · محاسبه در مرورگر شما</p>
+<p>این گزارش بر اساس اطلاعاتی تهیه شده که خودتان وارد کرده‌اید. هزینه‌هایی که وارد نکرده‌اید در جمع نیامده‌اند.</p>
+<p><strong>هزینه‌های واردنشده:</strong> <span id="report-missing">—</span></p>
+<p class="sub">محاسبه در مرورگر شما انجام می‌شود و اطلاعاتی ذخیره نمی‌شود.</p>
 <button class="btn" type="button" onclick="window.print()">ذخیره یا چاپ گزارش</button>
 <div class="guides"><a href="guide-preapproval-fhsa.html">راهنمای پیش‌تأیید وام و FHSA</a><a href="calculator.html">هزینه واقعی ماهانه خانه</a><a href="closing-cost-calculator.html">هزینه نهایی خرید</a><a href="rent-vs-buy-calculator.html">اجاره یا خرید</a><a href="mortgage-renewal-calculator.html">تمدید وام</a><a href="tools.html">همه محاسبه‌گرها</a><a href="index.html#ai">از دستیار FarsiNest بپرسید</a><a href="index.html#directory">مشاوران</a></div>
 </section>
 </main>
 <script>
 window.FNFin={
- version:'astra-3.4-2026-12-19',
  pmt:function(L,j,n){if(L<=0)return 0;if(n<=0)return null;var i=Math.expm1((2/12)*Math.log1p(j/2));return i===0?L/n:L*i/(-Math.expm1(-n*Math.log1p(i)))},
  bal:function(L,j,n,k){if(L<=0)return 0;var m=this.pmt(L,j,n),i=Math.expm1((2/12)*Math.log1p(j/2));
    if(i===0)return Math.max(0,L-k*m);return L*Math.pow(1+i,k)-m*(Math.pow(1+i,k)-1)/i},
@@ -125,8 +121,8 @@ window.FNFin={
 (function(){
  var fa=document.documentElement.lang.indexOf('fa')===0;
  window.FN={fa:fa,
-  fmt:function(x){return x===null||x===undefined||!isFinite(x)?(fa?'نامعلوم':'Unknown'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')+(fa?' دلار کانادا':' CAD')},
-  num:function(x){return x===null||!isFinite(x)?(fa?'نامعلوم':'Unknown'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')},
+  fmt:function(x){return x===null||x===undefined||!isFinite(x)?(fa?'—':'—'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')+(fa?' دلار کانادا':' CAD')},
+  num:function(x){return x===null||!isFinite(x)?(fa?'—':'—'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')},
   pct:function(x){return (Math.round(x*10)/10).toLocaleString(fa?'fa-IR':'en-CA')+(fa?'٪':'%')},
   val:function(id){var e=document.getElementById(id);if(!e)return null;var s=(e.value||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)}).replace(/,/g,'').trim();
    if(s==='')return null;var n=Number(s);return isFinite(n)?n:null},
@@ -134,9 +130,9 @@ window.FNFin={
    return '<li><span class="nm">'+r[0]+'</span><span class="vl">'+r[1]+'</span></li>'}).join('')},
   status:function(missing,extra){
    var el=document.getElementById('status');
-   if(missing.length){el.className='note warn';el.textContent=(fa?'نتیجه ناقص است؛ این موارد نامعلوم‌اند و صفر حساب نشده‌اند: ':'Partial result; these items are unknown and were not counted as zero: ')+missing.join(fa?'، ':', ')+'. '+(extra||'')}
+   if(missing.length){el.className='note warn';el.textContent=(fa?'برای کامل شدن نتیجه، این هزینه‌ها را وارد کنید: ':'To complete the result, please enter: ')+missing.join(fa?'، ':', ')+'. '+(extra||'')}
    else{el.className='note ok';el.textContent=(fa?'همه ورودی‌های ضروری این سناریو وارد شده‌اند. نتیجه همچنان به اعتبار فرض‌ها و اطلاعات واقعی ملک وابسته است. ':'All required inputs for this scenario have been provided. The estimate still depends on your assumptions and actual property information. ')+(extra||'')}
-   document.getElementById('report-missing').textContent=missing.length?missing.join(fa?'، ':', '):(fa?'مورد نامعلومی نیست.':'No unknown items.');
+   document.getElementById('report-missing').textContent=missing.length?missing.join(fa?'، ':', '):(fa?'همه هزینه‌ها وارد شده‌اند.':'All costs entered.');
   }
  };
  // easy choose-don't-type
@@ -152,7 +148,7 @@ window.FNFin={
    if(v===0&&c.zeroLabel)b.textContent=c.zeroLabel;
    b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){setVal(v)});box.appendChild(b);btns.push(b)});
   if(c.clear){var b=document.createElement('button');b.type='button';b.dataset.clear='1';
-   b.textContent=fa?'نامعلوم':'Unknown';b.setAttribute('aria-pressed','false');
+   b.textContent=fa?'نمی‌دانم':'Not sure';b.setAttribute('aria-pressed','false');
    b.addEventListener('click',function(){setVal(null)});box.appendChild(b);btns.push(b)}
   var slider=null;
   if(c.min!==undefined){slider=document.createElement('input');slider.type='range';slider.min=c.min;slider.max=c.max;slider.step=c.step||1;
@@ -175,17 +171,17 @@ function run(){var price=FN.val('price'),years=FN.val('years'),term=FN.val('term
   out[s]={down:down,ltv:price?L/price*100:0,L:L,m:FNFin.pmt(L,rate/100,n),
    interest:FNFin.interest(L,rate/100,n,k),bal:FNFin.bal(L,rate/100,n,k)}});
  document.getElementById('total').textContent=out.B?FN.fmt(out.B.m):FN.fmt(null);
- var rows=[[FN.fa?'حداقل پیش‌پرداخت مرجع قانونی (ساختار ۱۵ دسامبر ۲۰۲۴، نیازمند وریفای جاری)':'Reference legal minimum down payment (Dec 15, 2024 structure, current verification required)',FN.fmt(price!==null?FNFin.minDownRef(price):null)]];
+ var rows=[[FN.fa?'حداقل پیش‌پرداخت':'Minimum down payment',FN.fmt(price!==null?FNFin.minDownRef(price):null)]];
  ['A','B','C'].forEach(function(s){var o=out[s];
   rows.push([names[s]+(FN.fa?' — پیش‌پرداخت و نسبت وام به ارزش':' — down payment and LTV'),o?FN.fmt(o.down)+' · '+FN.pct(o.ltv):FN.fmt(null)]);
   rows.push([names[s]+(FN.fa?' — مبلغ وام پایه (بدون بیمه)':' — base mortgage (without insurance)'),o?FN.fmt(o.L):FN.fmt(null)]);
   rows.push([names[s]+(FN.fa?' — پرداخت ماهانه':' — monthly payment'),o?FN.fmt(o.m):FN.fmt(null)]);
   rows.push([names[s]+(FN.fa?' — بهره دوره قرارداد و مانده پایان قرارداد':' — term interest and end-of-term balance'),o?FN.fmt(o.interest)+' · '+FN.fmt(o.bal):FN.fmt(null)]);
-  rows.push([names[s]+(FN.fa?' — نقدینگی اولیه (پیش‌پرداخت؛ مالیات بیمه نامعلوم)':' — initial cash (down payment; insurance tax unknown)'),o?FN.fmt(o.down):FN.fmt(null)]);});
+  rows.push([names[s]+(FN.fa?' — نقدینگی اولیه (پیش‌پرداخت)':' — initial cash (down payment)'),o?FN.fmt(o.down):FN.fmt(null)]);});
  if(out.A&&out.B)rows.push([FN.fa?'تفاوت پرداخت B نسبت به A (ماهانه / سالانه)':'Payment difference B vs A (monthly / annual)',
   FN.fmt(out.B.m-out.A.m)+' · '+FN.fmt(12*(out.B.m-out.A.m))]);
  FN.rows(rows);
- FN.status(miss.concat([FN.fa?'حق بیمه وام مسکن و مالیات آن (جدول وریفای‌شده نیست)':'Mortgage insurance premium and its tax (no verified table)']),
+ FN.status(miss.concat([FN.fa?'حق بیمه وام مسکن و مالیات آن':'Mortgage insurance premium and its tax']),
   FN.fa?'این خروجی به معنی واجد شرایط بودن وام نیست و نرخ‌ها ورودی شماست.':'This does not mean you qualify for a mortgage; rates are your inputs.');
  if(window.fnEvent)fnEvent('calculator_complete');
 }
