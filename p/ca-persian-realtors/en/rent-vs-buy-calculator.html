@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent or buy: what do your numbers show? | FarsiNest</title><meta name="description" content="Compare costs and net assets under your selected assumptions.">
+<link rel="canonical" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/en/rent-vs-buy-calculator.html"><link rel="alternate" hreflang="fa" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/rent-vs-buy-calculator.html">
+<meta property="og:title" content="Rent or buy: what do your numbers show? | FarsiNest"><meta property="og:description" content="Compare costs and net assets under your selected assumptions.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/en/rent-vs-buy-calculator.html">
+<meta name="theme-color" content="#2C2868">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml"><link rel="manifest" href="../assets/brand/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F7F6FC;color:#1E1B3A;font-family:Vazirmatn,Inter,system-ui,sans-serif;line-height:1.9}
+a{color:#2C2868}nav.main{position:relative;display:flex;align-items:center;min-height:68px;padding:10px 22px;background:#fff;border-bottom:1px solid #E6E2F4}
+nav .links{display:flex;gap:16px;flex-wrap:wrap;max-width:46%}nav .links a{text-decoration:none;font-weight:600;font-size:15px}
+nav .brand{position:absolute;left:50%;transform:translateX(-50%)}nav .brand img{height:42px;display:block}
+nav .lang{margin-inline-start:auto;border:1.5px solid #C9C3E6;border-radius:999px;padding:6px 18px;text-decoration:none;font-weight:700;background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 70px}.crumb{font-size:14px;color:#57509E}.crumb a{text-decoration:none;font-weight:600}
+.eyebrow{color:#57509E;font-weight:700;font-size:14px;margin-top:14px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.55;margin:6px 0 10px;color:#2C2868;font-weight:800}
+.lead{max-width:800px;color:#45406E;font-size:17px;margin:0 0 24px}
+.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+.card{background:#fff;border:1px solid #E6E2F4;border-radius:24px;padding:26px;box-shadow:0 14px 40px rgba(44,40,104,.06);margin-bottom:22px}
+.card h2{margin:0 0 6px;color:#2C2868;font-size:22px;line-height:1.6}.sub{color:#5A558F;font-size:14px;margin:0 0 18px}
+.field{margin:0 0 16px}label{display:block;font-weight:700;color:#2C2868;margin-bottom:2px}
+.hint{display:block;color:#6B66A0;font-size:13px;line-height:1.8;margin-bottom:6px}
+input,select{width:100%;border:1.5px solid #C9C3E6;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;background:#FBFAFF;color:#1E1B3A;min-height:50px}
+input:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #8F86C9;outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.fn-easy{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.fn-easy button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid #C9C3E6;background:#fff;color:#2C2868;font:inherit;font-weight:700;cursor:pointer}
+.fn-easy button[aria-pressed=true]{background:#2C2868;color:#fff;border-color:#2C2868}
+.fn-easy input[type=range]{flex:1 1 100%;width:100%;min-height:44px;accent-color:#2C2868;padding:0;border:0;background:transparent}
+.fn-exact{font-size:.85rem;color:#57509E;margin-top:2px}
+.total{background:#2C2868;color:#fff;border-radius:20px;padding:22px;text-align:center;margin-bottom:18px}
+.total .cap{color:#CFC9EC;font-size:14px}.total .num{font-size:clamp(30px,4.6vw,42px);font-weight:800;line-height:1.4}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #EEEAF8}
+.rows .nm{flex:1}.rows .vl{font-weight:800;color:#2C2868;white-space:nowrap}
+.note{background:#ECEAF6;border-radius:16px;padding:14px 16px;font-size:14.5px;margin-top:16px}
+.warn{background:#FFF4E5;border:1px solid #F0D9AE;color:#6B4A00}.ok{background:#EAF4EC;border:1px solid #BFDCC6;color:#1E5631}
+.src{font-size:13.5px;color:#5A558F;margin-top:18px}.src table{width:100%;border-collapse:collapse}.src td,.src th{border-bottom:1px solid #EEEAF8;padding:6px 4px;text-align:start}
+.guides{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.guides a{border:1.5px solid #C9C3E6;background:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.btn{border:0;background:#2C2868;color:#fff;border-radius:999px;padding:12px 26px;font:inherit;font-weight:800;cursor:pointer;min-height:50px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tool{background:#fff;border:1px solid #E6E2F4;border-radius:22px;padding:22px;text-decoration:none;display:block}
+.tool h2{color:#2C2868;font-size:20px;margin:0 0 6px}.tool p{color:#45406E;margin:0 0 10px}.tool .st{font-size:13px;font-weight:700;color:#57509E}
+table.yr{width:100%;border-collapse:collapse;font-size:14px}table.yr td,table.yr th{border-bottom:1px solid #EEEAF8;padding:6px 4px;text-align:end}table.yr td:first-child,table.yr th:first-child{text-align:start}
+footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}footer img{height:74px}footer a{color:#fff}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav .links{display:none}nav{min-height:62px}}
+@media(max-width:560px){.two,.three{grid-template-columns:1fr}.card{padding:20px}.wrap{padding:28px 14px 56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{nav,footer,.guides,.btn{display:none}}
+</style></head>
+<body>
+<nav class="main"><div class="links"><a href="index.html">Home</a><a href="tools.html">Calculators</a><a href="index.html#directory">Professionals</a><a href="index.html#guides">Guides</a><a href="about.html">About</a></div>
+<a class="brand" href="index.html"><img src="../assets/brand/png/lockup-horizontal-640.png" alt="FarsiNest" width="152"></a>
+<a class="lang" href="../rent-vs-buy-calculator.html">فارسی</a></nav>
+
+<main class="wrap">
+<p class="crumb"><a href="index.html">Home</a> ← <a href="tools.html">Calculators</a> ← Renting vs. buying</p>
+<p class="eyebrow">Home buying decision tools</p>
+<h1>Rent or buy: what do your numbers show?</h1><p class="lead">Compare costs and net assets under your selected assumptions.</p>
+<div class="layout">
+<section class="card"><h2>Inputs</h2>
+<p class="sub">Choose a preset; the exact number stays editable. Leaving a field empty means unknown, not zero.</p>
+<div class="field"><label for="price">Purchase price</label><input id="price" name="price" type="number" inputmode="decimal" step="any" value="800000" data-easy='{"chips": [400000, 600000, 800000, 1000000, 1250000, 1500000], "clear": false, "money": true, "suffix": "", "min": 200000, "max": 2000000, "step": 10000}'></div><div class="field"><label for="down">Down payment</label><input id="down" name="down" type="number" inputmode="decimal" step="any" value="160000" data-easy='{"chips": [40000, 80000, 120000, 160000, 200000], "clear": false, "money": true, "suffix": "", "min": 0, "max": 600000, "step": 5000}'></div><div class="field"><label for="closing">Closing costs</label><input id="closing" name="closing" type="number" inputmode="decimal" step="any" value="15000" data-easy='{"chips": [0, 5000, 15000, 30000], "clear": true, "money": true, "suffix": "", "min": 0, "max": 100000, "step": 1000}'></div><div class="field"><label for="rate">Annual mortgage rate (%)</label><input id="rate" name="rate" type="number" inputmode="decimal" step="any" value="4.5" data-easy='{"chips": [3.5, 4, 4.5, 5, 5.5], "clear": false, "money": false, "suffix": "%", "min": 2, "max": 8, "step": 0.05}'></div><div class="field"><label for="years">Amortization (years)</label><input id="years" name="years" type="number" inputmode="decimal" step="any" value="25" data-easy='{"chips": [15, 20, 25, 30], "clear": false, "money": false, "suffix": "", "min": 5, "max": 35, "step": 1}'></div><div class="field"><label for="taxYear">Annual property tax</label><input id="taxYear" name="taxYear" type="number" inputmode="decimal" step="any" value="4800" data-easy='{"chips": [2400, 3600, 4800, 7200], "clear": true, "money": true, "suffix": "", "min": 0, "max": 20000, "step": 100}'></div><div class="field"><label for="insurance">Monthly home insurance</label><input id="insurance" name="insurance" type="number" inputmode="decimal" step="any" value="150" data-easy='{"chips": [0, 100, 150, 250], "clear": true, "money": false, "suffix": "", "min": 0, "max": 1000, "step": 10}'></div><div class="field"><label for="condo">Monthly condo fees</label><input id="condo" name="condo" type="number" inputmode="decimal" step="any" value="0" data-easy='{"chips": [0, 300, 500, 800], "clear": true, "money": false, "suffix": "", "min": 0, "max": 2000, "step": 25, "zeroLabel": "ندارد / None"}'></div><div class="field"><label for="maintenance">Expected monthly maintenance</label><input id="maintenance" name="maintenance" type="number" inputmode="decimal" step="any" value="200" data-easy='{"chips": [0, 100, 200, 400], "clear": true, "money": false, "suffix": "", "min": 0, "max": 2000, "step": 25}'></div><div class="field"><label for="utilities">Owner monthly utilities</label><input id="utilities" name="utilities" type="number" inputmode="decimal" step="any" value="200" data-easy='{"chips": [0, 100, 200, 350], "clear": true, "money": false, "suffix": "", "min": 0, "max": 1000, "step": 10}'></div><div class="field"><label for="rent">Monthly rent</label><input id="rent" name="rent" type="number" inputmode="decimal" step="any" value="2500" data-easy='{"chips": [1500, 2000, 2500, 3000, 4000], "clear": false, "money": true, "suffix": "", "min": 0, "max": 8000, "step": 50}'></div><div class="field"><label for="tenantIns">Monthly tenant insurance</label><input id="tenantIns" name="tenantIns" type="number" inputmode="decimal" step="any" value="30" data-easy='{"chips": [0, 25, 30, 50], "clear": true, "money": false, "suffix": "", "min": 0, "max": 300, "step": 5}'></div><div class="field"><label for="renterUtil">Renter monthly utilities</label><input id="renterUtil" name="renterUtil" type="number" inputmode="decimal" step="any" value="100" data-easy='{"chips": [0, 50, 100, 200], "clear": true, "money": false, "suffix": "", "min": 0, "max": 1000, "step": 10}'></div><div class="field"><label for="rentUpfront">Non-refundable renter upfront costs</label><input id="rentUpfront" name="rentUpfront" type="number" inputmode="decimal" step="any" value="0" data-easy='{"chips": [0, 500, 1000], "clear": true, "money": true, "suffix": "", "min": 0, "max": 10000, "step": 100}'></div><div class="field"><label for="rentDeposit">Refundable renter deposit</label><input id="rentDeposit" name="rentDeposit" type="number" inputmode="decimal" step="any" value="0" data-easy='{"chips": [0, 1000, 2500], "clear": true, "money": true, "suffix": "", "min": 0, "max": 10000, "step": 100}'></div><div class="field"><label for="horizon">Comparison horizon (years)</label><input id="horizon" name="horizon" type="number" inputmode="decimal" step="any" value="7" data-easy='{"chips": [3, 5, 7, 10, 15], "clear": false, "money": false, "suffix": "", "min": 1, "max": 30, "step": 1}'></div><div class="field"><label for="homeGrowth">Assumed annual home value growth (%)</label><input id="homeGrowth" name="homeGrowth" type="number" inputmode="decimal" step="any" value="3" data-easy='{"chips": [-2, 0, 2, 3, 5], "clear": false, "money": false, "suffix": "%", "min": -5, "max": 10, "step": 0.5}'></div><div class="field"><label for="rentGrowth">Assumed annual rent growth (%)</label><input id="rentGrowth" name="rentGrowth" type="number" inputmode="decimal" step="any" value="3" data-easy='{"chips": [0, 2, 3, 5], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 10, "step": 0.5}'></div><div class="field"><label for="costGrowth">Assumed ownership cost growth (%)</label><input id="costGrowth" name="costGrowth" type="number" inputmode="decimal" step="any" value="2" data-easy='{"chips": [0, 2, 3], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 10, "step": 0.5}'></div><div class="field"><label for="invest">Assumed net investment return (%)</label><input id="invest" name="invest" type="number" inputmode="decimal" step="any" value="4" data-easy='{"chips": [0, 2, 4, 6], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 12, "step": 0.5}'></div><div class="field"><label for="sellingPct">Future selling costs (% of value)</label><input id="sellingPct" name="sellingPct" type="number" inputmode="decimal" step="any" value="5" data-easy='{"chips": [0, 3, 5, 7], "clear": false, "money": false, "suffix": "%", "min": 0, "max": 15, "step": 0.5}'></div><div class="field"><label for="saleTax">Applicable sale taxes</label><input id="saleTax" name="saleTax" type="number" inputmode="decimal" step="any" value="0" data-easy='{"chips": [0, 5000, 20000], "clear": true, "money": true, "suffix": "", "min": 0, "max": 200000, "step": 1000, "zeroLabel": "ندارد / None"}'></div><div class="field"><label for="salePenalty">Applicable penalties</label><input id="salePenalty" name="salePenalty" type="number" inputmode="decimal" step="any" value="0" data-easy='{"chips": [0, 5000, 15000], "clear": true, "money": true, "suffix": "", "min": 0, "max": 100000, "step": 1000, "zeroLabel": "ندارد / None"}'></div>
+<p class="note">This is an educational estimate based on your inputs and assumptions. It is not a mortgage approval, rate offer, property appraisal, or personalized financial or legal advice. Your financial inputs are processed in your browser and are not stored.</p></section>
+<section class="card"><h2>Result summary</h2>
+<div class="total"><div class="cap">Main result</div><div class="num" id="total" data-calc-result>—</div></div>
+<ul class="rows" id="rows"></ul>
+<div id="yearly"></div>
+<div class="note" id="status"></div>
+<div class="src"><h3>Scope and sources</h3>
+<p>Provincial, insurance and rebate rules stay inactive and unknown until an official source and review date are recorded. Last independent review date: unknown.</p>
+<table><tr><th>ID</th><th>Source</th><th>Status</th></tr><tr><td>SRC-FCAC-01/02</td><td>FCAC – Mortgages / Down payment</td><td>Unknown; not verified</td></tr><tr><td>SRC-CMHC-01</td><td>CMHC – mortgage loan insurance</td><td>Unknown; not verified</td></tr><tr><td>SRC-FIN-01</td><td>Department of Finance Canada</td><td>Unknown; not verified</td></tr><tr><td>SRC-ON-01</td><td>Ontario Land Transfer Tax</td><td>Unknown; not verified</td></tr><tr><td>SRC-TOR-01</td><td>City of Toronto MLTT</td><td>Unknown; not verified</td></tr><tr><td>SRC-BC-01</td><td>BC Property Transfer Tax</td><td>Unknown; not verified</td></tr><tr><td>SRC-QC-01</td><td>LégisQuébec</td><td>Unknown; not verified</td></tr><tr><td>SRC-MTL-01</td><td>Ville de Montréal</td><td>Unknown; not verified</td></tr><tr><td>SRC-AB-01</td><td>Alberta Land Titles</td><td>Unknown; not verified</td></tr></table></div>
+</section></div>
+<section class="card"><h2>Decision report</h2>
+<p>This report is based on the information you provided. Missing items are listed separately and have not been treated as zero-cost items.</p>
+<p><strong>Unknown items:</strong> <span id="report-missing">—</span></p>
+<p class="sub">Engine version: astra-3.4-2026-12-19 · Canadian fixed-mortgage semi-annual compounding · calculated in your browser</p>
+<button class="btn" type="button" onclick="window.print()">Save or print report</button>
+<div class="guides"><a href="guide-real-monthly-home-cost.html">Real monthly home cost guide</a><a href="calculator.html">Monthly homeownership cost</a><a href="closing-cost-calculator.html">Closing costs</a><a href="down-payment-calculator.html">Down payment and rate scenarios</a><a href="mortgage-renewal-calculator.html">Mortgage renewal</a><a href="tools.html">All calculators</a><a href="index.html#ai">Ask the FarsiNest assistant</a><a href="index.html#directory">Professionals</a></div>
+</section>
+</main>
+<script>
+window.FNFin={
+ version:'astra-3.4-2026-12-19',
+ pmt:function(L,j,n){if(L<=0)return 0;if(n<=0)return null;var i=Math.expm1((2/12)*Math.log1p(j/2));return i===0?L/n:L*i/(-Math.expm1(-n*Math.log1p(i)))},
+ bal:function(L,j,n,k){if(L<=0)return 0;var m=this.pmt(L,j,n),i=Math.expm1((2/12)*Math.log1p(j/2));
+   if(i===0)return Math.max(0,L-k*m);return L*Math.pow(1+i,k)-m*(Math.pow(1+i,k)-1)/i},
+ interest:function(L,j,n,k){var m=this.pmt(L,j,n);return k*m-(L-this.bal(L,j,n,k))},
+ progressiveTax:function(v,b){return b.reduce(function(t,x){var u=x.to===null?Infinity:x.to;return t+Math.max(0,Math.min(v,u)-x.from)*x.rate},0)},
+ minDownRef:function(p){return p<=500000?p*0.05:(p<1500000?25000+(p-500000)*0.10:p*0.20)},
+ rentBuy:function(v){
+  var L=Math.max(0,v.price-v.down),n=v.years*12,m=this.pmt(L,v.rate/100,n);
+  var gm=Math.pow(1+v.homeGrowth/100,1/12)-1,rm=Math.pow(1+v.invest/100,1/12)-1;
+  var initOwn=v.down+v.closing,initRent=v.rentUpfront+v.rentDeposit;
+  var common=Math.max(initOwn,initRent),ownPort=common-initOwn,rentPort=common-initRent;
+  var home=v.price,rent=v.rent,tax=v.taxYear/12,ownOther=v.insurance+v.condo+v.maintenance+v.utilities;
+  var rentOther=v.tenantIns+v.renterUtil,cumRent=0,cumOwnUnrec=0,yearly=[],cross=[];
+  var prevDiff=null,T=v.horizon*12;
+  for(var t=1;t<=T;t++){
+   home*=1+gm;
+   var ownOut=(t<=n?m:0)+tax*Math.pow(1+v.costGrowth/100,(t-1)/12)+ownOther*Math.pow(1+v.costGrowth/100,(t-1)/12);
+   var rentOut=rent*Math.pow(1+v.rentGrowth/100,(t-1)/12)+rentOther;
+   cumRent+=rentOut;cumOwnUnrec+=ownOut-(t<=n?m:0);
+   var budget=Math.max(ownOut,rentOut);
+   ownPort=ownPort*(1+rm)+(budget-ownOut);rentPort=rentPort*(1+rm)+(budget-rentOut);
+   var balT=t<n?this.bal(L,v.rate/100,n,t):0;
+   var sell=home*v.sellingPct/100;
+   var ownNet=home-sell-balT-v.saleTax-v.salePenalty+ownPort;
+   var rentNet=rentPort+v.rentDeposit;
+   var diff=ownNet-rentNet;
+   if(prevDiff!==null&&Math.sign(diff)!==Math.sign(prevDiff)&&diff!==0)cross.push(t);
+   prevDiff=diff;
+   if(t%12===0)yearly.push({year:t/12,home:home,bal:balT,ownNet:ownNet,rentNet:rentNet,diff:diff});
+  }
+  var balEnd=T<n?this.bal(L,v.rate/100,n,T):0,sellEnd=home*v.sellingPct/100;
+  var ownNetEnd=home-sellEnd-balEnd-v.saleTax-v.salePenalty+ownPort,rentNetEnd=rentPort+v.rentDeposit;
+  return{payment:m,homeEnd:home,balEnd:balEnd,interest:this.interest(L,v.rate/100,n,Math.min(T,n)),
+   principalPaid:L-balEnd,ownUnrecoverable:cumOwnUnrec,cumRent:cumRent,ownPort:ownPort,rentPort:rentPort,
+   selling:sellEnd,ownNet:ownNetEnd,rentNet:rentNetEnd,diff:ownNetEnd-rentNetEnd,yearly:yearly,cross:cross};
+ }
+};
+(function(){
+ var fa=document.documentElement.lang.indexOf('fa')===0;
+ window.FN={fa:fa,
+  fmt:function(x){return x===null||x===undefined||!isFinite(x)?(fa?'نامعلوم':'Unknown'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')+(fa?' دلار کانادا':' CAD')},
+  num:function(x){return x===null||!isFinite(x)?(fa?'نامعلوم':'Unknown'):Math.round(x).toLocaleString(fa?'fa-IR':'en-CA')},
+  pct:function(x){return (Math.round(x*10)/10).toLocaleString(fa?'fa-IR':'en-CA')+(fa?'٪':'%')},
+  val:function(id){var e=document.getElementById(id);if(!e)return null;var s=(e.value||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)}).replace(/,/g,'').trim();
+   if(s==='')return null;var n=Number(s);return isFinite(n)?n:null},
+  rows:function(list){document.getElementById('rows').innerHTML=list.map(function(r){
+   return '<li><span class="nm">'+r[0]+'</span><span class="vl">'+r[1]+'</span></li>'}).join('')},
+  status:function(missing,extra){
+   var el=document.getElementById('status');
+   if(missing.length){el.className='note warn';el.textContent=(fa?'نتیجه ناقص است؛ این موارد نامعلوم‌اند و صفر حساب نشده‌اند: ':'Partial result; these items are unknown and were not counted as zero: ')+missing.join(fa?'، ':', ')+'. '+(extra||'')}
+   else{el.className='note ok';el.textContent=(fa?'همه ورودی‌های ضروری این سناریو وارد شده‌اند. نتیجه همچنان به اعتبار فرض‌ها و اطلاعات واقعی ملک وابسته است. ':'All required inputs for this scenario have been provided. The estimate still depends on your assumptions and actual property information. ')+(extra||'')}
+   document.getElementById('report-missing').textContent=missing.length?missing.join(fa?'، ':', '):(fa?'مورد نامعلومی نیست.':'No unknown items.');
+  }
+ };
+ // easy choose-don't-type
+ document.querySelectorAll('[data-easy]').forEach(function(input){
+  var c=JSON.parse(input.dataset.easy),box=document.createElement('div');box.className='fn-easy';var btns=[];
+  function setVal(v){input.value=v===null?'':v;input.dispatchEvent(new Event('input',{bubbles:true}));sync()}
+  function sync(){var v=window.FN.val(input.id);
+   btns.forEach(function(b){var on=b.dataset.clear?v===null:(v!==null&&Math.abs(v-parseFloat(b.dataset.val))<0.001);
+    b.setAttribute('aria-pressed',on?'true':'false')});
+   if(slider&&v!==null)slider.value=Math.min(c.max,Math.max(c.min,v));}
+  (c.chips||[]).forEach(function(v){var b=document.createElement('button');b.type='button';b.dataset.val=v;
+   b.textContent=c.money&&v>=1000?(v>=1000000?((v/1000000)+(fa?' میلیون':'M')):Math.round(v/1000)+(fa?' هزار':'k')):(v+(c.suffix||''));
+   if(v===0&&c.zeroLabel)b.textContent=c.zeroLabel;
+   b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){setVal(v)});box.appendChild(b);btns.push(b)});
+  if(c.clear){var b=document.createElement('button');b.type='button';b.dataset.clear='1';
+   b.textContent=fa?'نامعلوم':'Unknown';b.setAttribute('aria-pressed','false');
+   b.addEventListener('click',function(){setVal(null)});box.appendChild(b);btns.push(b)}
+  var slider=null;
+  if(c.min!==undefined){slider=document.createElement('input');slider.type='range';slider.min=c.min;slider.max=c.max;slider.step=c.step||1;
+   slider.setAttribute('aria-label',input.id);slider.addEventListener('input',function(){setVal(slider.value)});box.appendChild(slider)}
+  input.parentNode.insertBefore(box,input);
+  var exact=document.createElement('div');exact.className='fn-exact';
+  exact.textContent=fa?'عدد دقیق را هم می‌توانید اینجا تغییر دهید:':'Exact number (editable):';
+  input.parentNode.insertBefore(exact,input);
+  input.addEventListener('input',sync);sync();
+ });
+})();
+</script>
+<script>
+function run(){var ids=['price','down','closing','rate','years','taxYear','insurance','condo','maintenance','utilities','rent','tenantIns','renterUtil','rentUpfront','rentDeposit','horizon','homeGrowth','rentGrowth','costGrowth','invest','sellingPct','saleTax','salePenalty'];
+ var v={},miss=[];
+ ids.forEach(function(id){v[id]=FN.val(id);if(v[id]===null)miss.push(document.querySelector('label[for="'+id+'"]').textContent)});
+ ids.forEach(function(id){if(v[id]===null)v[id]=0});
+ var r=FNFin.rentBuy(v);
+ document.getElementById('total').textContent=FN.fmt(r.diff);
+ var verdict=r.diff>0.5?(FN.fa?'در این سناریو و با فرض‌های انتخاب‌شده، دارایی خالص برآوردی مسیر خرید بیشتر است.':'In this scenario, estimated net assets are higher on the buying path.')
+  :(r.diff<-0.5?(FN.fa?'در این سناریو و با فرض‌های انتخاب‌شده، دارایی خالص برآوردی مسیر اجاره بیشتر است.':'In this scenario, estimated net assets are higher on the renting path.')
+  :(FN.fa?'در این سناریو، تفاوت دارایی خالص دو مسیر در حد دقت محاسبه ناچیز است.':'In this scenario, the net-asset difference is negligible.'));
+ FN.rows([
+  [FN.fa?'پرداخت ماهانه وام':'Monthly mortgage payment',FN.fmt(r.payment)],
+  [FN.fa?'ارزش فرضی ملک در پایان افق':'Assumed home value at horizon',FN.fmt(r.homeEnd)],
+  [FN.fa?'مانده وام در پایان افق':'Mortgage balance at horizon',FN.fmt(r.balEnd)],
+  [FN.fa?'بهره تجمعی و اصل بازپرداخت‌شده':'Cumulative interest and principal paid',FN.fmt(r.interest)+' · '+FN.fmt(r.principalPaid)],
+  [FN.fa?'هزینه مالکیت غیرقابل برگشت':'Unrecoverable ownership costs',FN.fmt(r.ownUnrecoverable)],
+  [FN.fa?'اجاره و هزینه تجمعی مستأجر':'Cumulative renter outflow',FN.fmt(r.cumRent)],
+  [FN.fa?'ارزش سرمایه‌گذاری مسیر خرید / اجاره':'Investment value, buy / rent path',FN.fmt(r.ownPort)+' · '+FN.fmt(r.rentPort)],
+  [FN.fa?'هزینه فروش فرضی':'Assumed selling costs',FN.fmt(r.selling)],
+  [FN.fa?'دارایی خالص نهایی مسیر خرید':'Owner net assets',FN.fmt(r.ownNet)],
+  [FN.fa?'دارایی خالص نهایی مسیر اجاره':'Renter net assets',FN.fmt(r.rentNet)],
+  [FN.fa?'نقاط تغییر برتری (ماه)':'Break-even crossing months',r.cross.length?r.cross.map(function(x){return FN.num(x)}).join(FN.fa?'، ':', '):(FN.fa?'در افق انتخابی نیست':'None in horizon')]
+ ]);
+ document.getElementById('yearly').innerHTML='<table class="yr"><tr><th>'+(FN.fa?'سال':'Year')+'</th><th>'+(FN.fa?'ارزش ملک':'Home value')+'</th><th>'+(FN.fa?'مانده وام':'Balance')+'</th><th>'+(FN.fa?'دارایی خرید':'Buy net')+'</th><th>'+(FN.fa?'دارایی اجاره':'Rent net')+'</th><th>'+(FN.fa?'تفاوت':'Difference')+'</th></tr>'+
+  r.yearly.map(function(y){return '<tr><td>'+FN.num(y.year)+'</td><td>'+FN.num(y.home)+'</td><td>'+FN.num(y.bal)+'</td><td>'+FN.num(y.ownNet)+'</td><td>'+FN.num(y.rentNet)+'</td><td>'+FN.num(y.diff)+'</td></tr>'}).join('')+'</table>';
+ FN.status(miss,verdict+' '+(FN.fa?'هزینه‌های غیرمالی و ثبات سکونت لحاظ نشده‌اند و نرخ‌های آینده فرض شماست، نه پیش‌بینی.':'Non-financial costs and housing stability are excluded; future rates are your assumptions, not forecasts.'));
+ if(window.fnEvent)fnEvent('calculator_complete');
+}
+
+document.querySelectorAll('input,select').forEach(function(el){el.addEventListener('input',run)});run();
+</script>
+<footer><img src="../assets/brand/svg/lockup-stacked.svg" alt="FarsiNest">
+<p>© FarsiNest · <a href="tools.html">Calculators</a> · <a href="services.html">Subscription services</a> · <a href="privacy.html">Privacy</a></p></footer>
+<script src="../assets/measure.js"></script>
+</body></html>

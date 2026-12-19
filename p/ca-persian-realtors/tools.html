@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ابزارهای تصمیم‌گیری خرید خانه | FarsiNest</title><meta name="description" content="محاسبه‌ها را با اعداد خودتان انجام دهید، فرض‌ها را تغییر دهید و تفاوت سناریوها را ببینید.">
+<link rel="canonical" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/tools.html"><link rel="alternate" hreflang="en" href="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/en/tools.html">
+<meta property="og:title" content="ابزارهای تصمیم‌گیری خرید خانه | FarsiNest"><meta property="og:description" content="محاسبه‌ها را با اعداد خودتان انجام دهید، فرض‌ها را تغییر دهید و تفاوت سناریوها را ببینید.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mobomas2.github.io/sitepine-demos/p/ca-persian-realtors/tools.html">
+<meta name="theme-color" content="#2C2868">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml"><link rel="manifest" href="assets/brand/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F7F6FC;color:#1E1B3A;font-family:Vazirmatn,Inter,system-ui,sans-serif;line-height:1.9}
+a{color:#2C2868}nav.main{position:relative;display:flex;align-items:center;min-height:68px;padding:10px 22px;background:#fff;border-bottom:1px solid #E6E2F4}
+nav .links{display:flex;gap:16px;flex-wrap:wrap;max-width:46%}nav .links a{text-decoration:none;font-weight:600;font-size:15px}
+nav .brand{position:absolute;left:50%;transform:translateX(-50%)}nav .brand img{height:42px;display:block}
+nav .lang{margin-inline-start:auto;border:1.5px solid #C9C3E6;border-radius:999px;padding:6px 18px;text-decoration:none;font-weight:700;background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 70px}.crumb{font-size:14px;color:#57509E}.crumb a{text-decoration:none;font-weight:600}
+.eyebrow{color:#57509E;font-weight:700;font-size:14px;margin-top:14px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.55;margin:6px 0 10px;color:#2C2868;font-weight:800}
+.lead{max-width:800px;color:#45406E;font-size:17px;margin:0 0 24px}
+.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+.card{background:#fff;border:1px solid #E6E2F4;border-radius:24px;padding:26px;box-shadow:0 14px 40px rgba(44,40,104,.06);margin-bottom:22px}
+.card h2{margin:0 0 6px;color:#2C2868;font-size:22px;line-height:1.6}.sub{color:#5A558F;font-size:14px;margin:0 0 18px}
+.field{margin:0 0 16px}label{display:block;font-weight:700;color:#2C2868;margin-bottom:2px}
+.hint{display:block;color:#6B66A0;font-size:13px;line-height:1.8;margin-bottom:6px}
+input,select{width:100%;border:1.5px solid #C9C3E6;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;background:#FBFAFF;color:#1E1B3A;min-height:50px}
+input:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #8F86C9;outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.fn-easy{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.fn-easy button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid #C9C3E6;background:#fff;color:#2C2868;font:inherit;font-weight:700;cursor:pointer}
+.fn-easy button[aria-pressed=true]{background:#2C2868;color:#fff;border-color:#2C2868}
+.fn-easy input[type=range]{flex:1 1 100%;width:100%;min-height:44px;accent-color:#2C2868;padding:0;border:0;background:transparent}
+.fn-exact{font-size:.85rem;color:#57509E;margin-top:2px}
+.total{background:#2C2868;color:#fff;border-radius:20px;padding:22px;text-align:center;margin-bottom:18px}
+.total .cap{color:#CFC9EC;font-size:14px}.total .num{font-size:clamp(30px,4.6vw,42px);font-weight:800;line-height:1.4}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #EEEAF8}
+.rows .nm{flex:1}.rows .vl{font-weight:800;color:#2C2868;white-space:nowrap}
+.note{background:#ECEAF6;border-radius:16px;padding:14px 16px;font-size:14.5px;margin-top:16px}
+.warn{background:#FFF4E5;border:1px solid #F0D9AE;color:#6B4A00}.ok{background:#EAF4EC;border:1px solid #BFDCC6;color:#1E5631}
+.src{font-size:13.5px;color:#5A558F;margin-top:18px}.src table{width:100%;border-collapse:collapse}.src td,.src th{border-bottom:1px solid #EEEAF8;padding:6px 4px;text-align:start}
+.guides{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.guides a{border:1.5px solid #C9C3E6;background:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.btn{border:0;background:#2C2868;color:#fff;border-radius:999px;padding:12px 26px;font:inherit;font-weight:800;cursor:pointer;min-height:50px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tool{background:#fff;border:1px solid #E6E2F4;border-radius:22px;padding:22px;text-decoration:none;display:block}
+.tool h2{color:#2C2868;font-size:20px;margin:0 0 6px}.tool p{color:#45406E;margin:0 0 10px}.tool .st{font-size:13px;font-weight:700;color:#57509E}
+table.yr{width:100%;border-collapse:collapse;font-size:14px}table.yr td,table.yr th{border-bottom:1px solid #EEEAF8;padding:6px 4px;text-align:end}table.yr td:first-child,table.yr th:first-child{text-align:start}
+footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}footer img{height:74px}footer a{color:#fff}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav .links{display:none}nav{min-height:62px}}
+@media(max-width:560px){.two,.three{grid-template-columns:1fr}.card{padding:20px}.wrap{padding:28px 14px 56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{nav,footer,.guides,.btn{display:none}}
+</style></head>
+<body>
+<nav class="main"><div class="links"><a href="index.html">خانه</a><a href="tools.html">محاسبه‌گرها</a><a href="index.html#directory">مشاوران</a><a href="index.html#guides">راهنما</a><a href="about.html">درباره</a></div>
+<a class="brand" href="index.html"><img src="assets/brand/png/lockup-horizontal-640.png" alt="FarsiNest" width="152"></a>
+<a class="lang" href="en/tools.html">English</a></nav>
+
+<main class="wrap">
+<p class="crumb"><a href="index.html">خانه</a> ← محاسبه‌گرها</p>
+<h1>ابزارهای تصمیم‌گیری خرید خانه</h1><p class="lead">محاسبه‌ها را با اعداد خودتان انجام دهید، فرض‌ها را تغییر دهید و تفاوت سناریوها را ببینید.</p>
+<section class="card"><h2>از نیازتان شروع کنید</h2>
+<div class="guides"><a href="down-payment-calculator.html">برای اولین بار خانه می‌خرم</a><a href="calculator.html">می‌خواهم هزینه واقعی خانه را بدانم</a><a href="rent-vs-buy-calculator.html">بین اجاره و خرید مرددم</a><a href="down-payment-calculator.html">درباره پیش‌پرداخت سؤال دارم</a><a href="mortgage-renewal-calculator.html">وامم به زمان تمدید نزدیک شده است</a><a href="closing-cost-calculator.html">هزینه نهایی خرید چقدر است؟</a></div></section>
+<div class="tools"><a class="tool" href="calculator.html"><h2>هزینه واقعی ماهانه خانه</h2><p>قسط وام تنها بخشی از هزینه مالکیت است. سایر هزینه‌های ماهانه را هم وارد کنید.</p><span class="st">فعال</span></a><a class="tool" href="closing-cost-calculator.html"><h2>هزینه نهایی خرید</h2><p>هزینه‌های اولیه را جدا از پیش‌پرداخت بررسی کنید.</p><span class="st">ورودی دستی برای قواعد وریفای‌نشده</span></a><a class="tool" href="down-payment-calculator.html"><h2>پیش‌پرداخت و نرخ وام</h2><p>سناریوهای مختلف را با ورودی‌های خودتان مقایسه کنید.</p><span class="st">فعال</span></a><a class="tool" href="rent-vs-buy-calculator.html"><h2>اجاره یا خرید</h2><p>هزینه و دارایی خالص دو مسیر را با فرض‌های انتخابی مقایسه کنید.</p><span class="st">فعال</span></a><a class="tool" href="mortgage-renewal-calculator.html"><h2>تمدید وام</h2><p>مانده وام و دوره بازپرداخت باقی‌مانده را وارد کنید.</p><span class="st">فعال</span></a></div>
+<section class="card"><h2>روش محاسبه و اعتماد</h2>
+<p>این نتیجه یک برآورد آموزشی بر اساس اطلاعات و فرض‌های انتخابی شماست؛ تأیید وام، پیشنهاد نرخ، ارزش‌گذاری ملک یا مشاوره مالی و حقوقی شخصی محسوب نمی‌شود. اطلاعات مالی شما در مرورگرتان پردازش می‌شود و ذخیره نمی‌شود.</p>
+<p>نامعلوم صفر حساب نمی‌شود. قواعد استانی و بیمه وام تا وریفای منبع رسمی و تاریخ بررسی فعال نمی‌شوند.</p>
+<div class="guides"><a href="index.html#ai">از دستیار FarsiNest بپرسید</a>
+<a href="index.html#directory">مشاوران</a>
+<a href="guide-real-monthly-home-cost.html">راهنمای هزینه واقعی ماهانه خانه</a></div>
+</section></main>
+<footer><img src="assets/brand/svg/lockup-stacked.svg" alt="FarsiNest">
+<p>© FarsiNest · <a href="tools.html">محاسبه‌گرها</a> · <a href="fa/services.html">خدمات اشتراک</a> · <a href="fa/privacy.html">حریم خصوصی</a></p></footer>
+<script src="assets/measure.js"></script>
+</body></html>
