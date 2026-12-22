@@ -80,7 +80,7 @@ footer{background:#2C2868;color:#ECEAF6;text-align:center;padding:38px 20px}foot
 <p>آشیانه فارسی شما در کانادا · <a href="https://wa.me/mobomas" target="_blank" rel="noopener">طراحی از @mobomas</a></p></footer>
 <script>
 window.FNCalc={
- minDown:function(price){return price<=500000?price*0.05:25000+(price-500000)*0.10},
+ minDown:function(price){return price<=500000?price*0.05:(price<1500000?25000+(price-500000)*0.10:price*0.20)},
  monthly:function(loan,ratePct,years){var n=years*12;if(loan<=0)return 0;var r=Math.pow(1+ratePct/100/2,2/12)-1;return r>0?loan*r/(1-Math.pow(1+r,-n)):loan/n},
  compute:function(v){var loan=Math.max(0,v.price-v.down);var m=this.monthly(loan,v.rate,v.years);
   var tax=v.taxYear/12,ins=v.insYear/12,condo=v.condo,heat=v.heat;var total=m+tax+ins+condo+heat;
